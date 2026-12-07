@@ -1,0 +1,2530 @@
+{
+ "criterion": "<2% new unique in last 100 screened",
+ "criterion_evaluation": "Criterion '<2% new unique in last 100 screened' did NOT fire. In frame 2, 21 passes examined >=100 records each; their new-unique rates ran from 0.0 to 0.155 with a median of 0.0374. Five of those passes fell below 2% (round-2 backward snowball 1.9% over 1,498 referenced works; the NeurIPS, ICLR and ICML 'EEG foundation model' venue sweeps at 0.0-0.9%, which are duplicate-heavy because the same works are returned by several venue queries; IEEE TBME 1.7%), but no two sub-2% passes were consecutive, and the rule requires two consecutive. The last pass of the frame returned 0.0234. Cumulative over both frames: 3361 new unique records from 17446 examined (0.1927). Saturation is NOT declared for cluster_05. || FRAME 3: criterion '<2% new unique in last 100 screened' again did NOT fire. 36 passes logged (arXiv 22, OpenAlex 10, Europe PMC 4); 3 returned 0 records (named-entity lookups with no hits, not transport failures - arXiv responded normally in this frame). 13 passes examined >=100 records; their rates ran 1.0% to 10.0%, median 4.0%. Two passes sat at 1.0% but were never consecutive, and the rule requires two consecutive sub-2% passes. The final pass of the frame returned 3.0%. Cumulative across three frames: 3424 new unique from 19014 records examined (0.1801). Saturation is NOT declared for cluster_05. Frame 4: 21 further passes over 1,034 records yielded 56 screened-in new uniques (5.4%); nine rolling windows of at least 100 records ranged 0.71%-13%, with only one window below 2% and no two consecutive. The criterion has now failed to fire across four frames.",
+ "final_window_new_unique_rate": 0.02,
+ "fired": false,
+ "frame_5": {
+  "criterion": "<2% new unique in last 100 screened, must hold in two consecutive passes",
+  "denominator_note": "Authoritative denominator is the per-pass sum: 677 records examined, 23 new unique relevant, 0.0340. The ordered per-record stream used for the rolling windows contains 667 entries because 10 OpenAlex results carried no DOI and could not be keyed for dedup; they are counted as examined but could not be placed in the window stream. Window rates below are therefore computed over the 667 keyed records.",
+  "fired": false,
+  "frame_5_rate": 0.034,
+  "new_unique_relevant_frame_5": 23,
+  "non_overlapping_windows_of_100": [
+   {
+    "new_unique_relevant": 7,
+    "rate": 0.07,
+    "start": 0
+   },
+   {
+    "new_unique_relevant": 0,
+    "rate": 0.0,
+    "start": 100
+   },
+   {
+    "new_unique_relevant": 1,
+    "rate": 0.01,
+    "start": 200
+   },
+   {
+    "new_unique_relevant": 5,
+    "rate": 0.05,
+    "start": 300
+   },
+   {
+    "new_unique_relevant": 2,
+    "rate": 0.02,
+    "start": 400
+   },
+   {
+    "new_unique_relevant": 8,
+    "rate": 0.08,
+    "start": 500
+   }
+  ],
+  "note": "Two consecutive non-overlapping windows of 100 screened records fell below 2% mid-frame (0% and 1%), but the rate rebounded to 5%, 2% and 8% in the three following windows, and the final 100 screened records yielded 8 new uniques. The criterion therefore does not hold at the exit point and saturation is NOT declared. Frame-level rates across the cluster: f1 50.5% (final window), f2 3.7%, f3 4.0%, f4 5.4%, f5 3.45% - still flat in the 3-6% band, not decaying toward 2%.",
+  "passes": [
+   {
+    "already_issued_in_prior_frame": true,
+    "db": "arxiv",
+    "new_unique_rate": 0.0909,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"scaling law\"",
+    "records_examined": 11
+   },
+   {
+    "already_issued_in_prior_frame": true,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"prompt tuning\"",
+    "records_examined": 1
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.3636,
+    "new_unique_relevant": 4,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"vector quantization\" AND all:\"tokenizer\"",
+    "records_examined": 11
+   },
+   {
+    "already_issued_in_prior_frame": true,
+    "db": "arxiv",
+    "new_unique_rate": 0.0909,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"iEEG\" AND all:\"foundation model\"",
+    "records_examined": 11
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"adapter\" AND all:\"fine-tuning\"",
+    "records_examined": 60
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"domain generalization\" AND all:\"pretrained\"",
+    "records_examined": 2
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 1.0,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"neural signal\" AND all:\"self-supervised\" AND all:\"benchmark\"",
+    "records_examined": 1
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"model collapse\"",
+    "records_examined": 0
+   },
+   {
+    "already_issued_in_prior_frame": true,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"continual pretraining\"",
+    "records_examined": 0
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"zero-shot\" AND all:\"foundation model\"",
+    "records_examined": 13
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "EEG foundation model parameter-efficient fine-tuning adapter",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "intracranial EEG foundation model pretraining",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.02,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "EEG tokenizer vector quantization pretraining transformer",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "EEG self-supervised scaling compute pretraining corpus",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.08,
+    "new_unique_relevant": 4,
+    "pass_type": "keyword",
+    "query_or_method": "EEG pretrained model seizure detection cross-dataset generalization",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.02,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "EEG masked modelling sleep staging foundation",
+    "records_examined": 50
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "europe_pmc",
+    "new_unique_rate": 0.0149,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "(EEG AND \"foundation model\") AND (seizure OR epilepsy)",
+    "records_examined": 67
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "europe_pmc",
+    "new_unique_rate": 0.01,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "(EEG AND \"self-supervised\") AND (\"linear probe\" OR \"fine-tuning\")",
+    "records_examined": 100
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "europe_pmc",
+    "new_unique_rate": 0.08,
+    "new_unique_relevant": 8,
+    "pass_type": "keyword",
+    "query_or_method": "(EEG AND (\"pretraining\" OR \"pre-training\")) AND (\"cross-subject\")",
+    "records_examined": 100
+   }
+  ],
+  "records_examined_frame_5": 677,
+  "rolling_windows_of_100_screened_records_stride_50": [
+   {
+    "new_unique_rate": 0.07,
+    "new_unique_relevant": 7,
+    "records": 100,
+    "window_start_index": 0
+   },
+   {
+    "new_unique_rate": 0.01,
+    "new_unique_relevant": 1,
+    "records": 100,
+    "window_start_index": 50
+   },
+   {
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "records": 100,
+    "window_start_index": 100
+   },
+   {
+    "new_unique_rate": 0.01,
+    "new_unique_relevant": 1,
+    "records": 100,
+    "window_start_index": 150
+   },
+   {
+    "new_unique_rate": 0.01,
+    "new_unique_relevant": 1,
+    "records": 100,
+    "window_start_index": 200
+   },
+   {
+    "new_unique_rate": 0.04,
+    "new_unique_relevant": 4,
+    "records": 100,
+    "window_start_index": 250
+   },
+   {
+    "new_unique_rate": 0.05,
+    "new_unique_relevant": 5,
+    "records": 100,
+    "window_start_index": 300
+   },
+   {
+    "new_unique_rate": 0.02,
+    "new_unique_relevant": 2,
+    "records": 100,
+    "window_start_index": 350
+   },
+   {
+    "new_unique_rate": 0.02,
+    "new_unique_relevant": 2,
+    "records": 100,
+    "window_start_index": 400
+   },
+   {
+    "new_unique_rate": 0.01,
+    "new_unique_relevant": 1,
+    "records": 100,
+    "window_start_index": 450
+   },
+   {
+    "new_unique_rate": 0.08,
+    "new_unique_relevant": 8,
+    "records": 100,
+    "window_start_index": 500
+   },
+   {
+    "new_unique_rate": 0.08,
+    "new_unique_relevant": 8,
+    "records": 100,
+    "window_start_index": 550
+   }
+  ]
+ },
+ "frame_6": {
+  "criterion_evaluation": "Criterion \"<2% new unique in last 100 screened\" did NOT fire at frame-6 exit. Keyword screen: windows 3,7,6,4,1,1,6,5.3%; two consecutive sub-2% windows (5,6) were followed by 6%, and the trailing 100 records gave 7%. Manual screen: windows 0,0,1,0,1,1,3,0% (last window 19 records); sub-2% for six consecutive windows mid-frame, but the final full window and the trailing 100 records gave 3%. Saturation is not declared.",
+  "frame_rate_keyword_screen": 0.0403,
+  "frame_rate_manual_screen": 0.0083,
+  "new_unique_keyword_screen": 29,
+  "new_unique_manual_screen": 6,
+  "passes": [
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"sleep\"",
+    "records_examined": 41,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.0357,
+    "new_unique_relevant": 3,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"clinical\"",
+    "records_examined": 84,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.05,
+    "new_unique_relevant": 2,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"interpretability\"",
+    "records_examined": 40,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"pretrained\" AND all:\"emotion recognition\" AND all:\"cross-dataset\"",
+    "records_examined": 4,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"federated\"",
+    "records_examined": 0,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.1429,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"text\" AND all:\"contrastive\" AND all:\"alignment\" AND all:\"pretraining\"",
+    "records_examined": 7,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "db": "arxiv",
+    "new_unique_rate": 0.05,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"flow matching\"",
+    "records_examined": 20,
+    "retry_attempts": 1,
+    "status": "ok_on_retry"
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "arxiv",
+    "new_unique_rate": 0.0135,
+    "new_unique_relevant": 1,
+    "pass_type": "keyword",
+    "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"channel\"",
+    "records_examined": 74
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.08,
+    "new_unique_relevant": 8,
+    "pass_type": "keyword",
+    "query_or_method": "EEG foundation model Alzheimer schizophrenia depression detection",
+    "records_examined": 100
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.06,
+    "new_unique_relevant": 6,
+    "pass_type": "keyword",
+    "query_or_method": "large EEG model quantization edge deployment pretrained",
+    "records_examined": 100
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "openalex",
+    "new_unique_rate": 0.05,
+    "new_unique_relevant": 5,
+    "pass_type": "keyword",
+    "query_or_method": "EEG pretrained transformer speech decoding",
+    "records_examined": 100
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "europe_pmc",
+    "new_unique_rate": 0.0,
+    "new_unique_relevant": 0,
+    "pass_type": "keyword",
+    "query_or_method": "(EEG AND \"foundation model\") AND (Alzheimer OR dementia OR depression OR schizophrenia)",
+    "records_examined": 85
+   },
+   {
+    "already_issued_in_prior_frame": false,
+    "db": "europe_pmc",
+    "new_unique_rate": 0.0312,
+    "new_unique_relevant": 2,
+    "pass_type": "keyword",
+    "query_or_method": "(EEG AND \"contrastive\" AND (\"pretrain*\" OR \"pre-train*\"))",
+    "records_examined": 64
+   }
+  ],
+  "records_examined": 719,
+  "screen_note": "keyword screen (EEG/brain-signal term AND SSL/pretraining term in title+abstract) is the frames-1-5 definition and is primary; the manual screen additionally removes off-topic and duplicate hits (e.g. FoME arXiv record duplicating a pool journal DOI) and is reported for transparency only",
+  "trailing_100": {
+   "keyword_screen": 0.07,
+   "manual_screen": 0.03
+  },
+  "windows_of_100": [
+   {
+    "new_unique_keyword_screen": 3,
+    "new_unique_manual_screen": 0,
+    "rate_keyword": 0.03,
+    "rate_manual": 0.0,
+    "records": 100,
+    "window": 1
+   },
+   {
+    "new_unique_keyword_screen": 7,
+    "new_unique_manual_screen": 0,
+    "rate_keyword": 0.07,
+    "rate_manual": 0.0,
+    "records": 100,
+    "window": 2
+   },
+   {
+    "new_unique_keyword_screen": 6,
+    "new_unique_manual_screen": 1,
+    "rate_keyword": 0.06,
+    "rate_manual": 0.01,
+    "records": 100,
+    "window": 3
+   },
+   {
+    "new_unique_keyword_screen": 4,
+    "new_unique_manual_screen": 0,
+    "rate_keyword": 0.04,
+    "rate_manual": 0.0,
+    "records": 100,
+    "window": 4
+   },
+   {
+    "new_unique_keyword_screen": 1,
+    "new_unique_manual_screen": 1,
+    "rate_keyword": 0.01,
+    "rate_manual": 0.01,
+    "records": 100,
+    "window": 5
+   },
+   {
+    "new_unique_keyword_screen": 1,
+    "new_unique_manual_screen": 1,
+    "rate_keyword": 0.01,
+    "rate_manual": 0.01,
+    "records": 100,
+    "window": 6
+   },
+   {
+    "new_unique_keyword_screen": 6,
+    "new_unique_manual_screen": 3,
+    "rate_keyword": 0.06,
+    "rate_manual": 0.03,
+    "records": 100,
+    "window": 7
+   },
+   {
+    "new_unique_keyword_screen": 1,
+    "new_unique_manual_screen": 0,
+    "rate_keyword": 0.0526,
+    "rate_manual": 0.0,
+    "records": 19,
+    "window": 8
+   }
+  ]
+ },
+ "frames": [
+  {
+   "final_window_new_unique_rate": 0.5047,
+   "frame": 1,
+   "new_unique": 2369,
+   "overall_new_unique_rate": 0.6555,
+   "records_examined": 3614
+  },
+  {
+   "frame": 2,
+   "live_passes": 49,
+   "max_consecutive_sub_2pct_passes": 1,
+   "median_pass_rate": 0.0374,
+   "min_pass_rate": 0.0,
+   "min_rate_among_passes_with_at_least_100_records": 0.0,
+   "new_unique_after_key_normalisation": 992,
+   "new_unique_raw": 1258,
+   "note": "pass-level new_unique_relevant counts in frame 2 were computed against DOI-form keys; the frame-1 seen list stores arXiv papers as 'arXiv:ID', so a post-hoc key normalisation removed 269 records that had already been seen in frame 1. Both the raw and the corrected totals are reported; the corrected rate is the honest one.",
+   "overall_new_unique_rate_corrected": 0.0717,
+   "overall_new_unique_rate_raw": 0.0909,
+   "pass_level_rates_for_passes_with_at_least_100_records": [
+    0.0618,
+    0.1209,
+    0.0194,
+    0.094,
+    0.0508,
+    0.0,
+    0.0374,
+    0.0089,
+    0.0381,
+    0.0071,
+    0.0246,
+    0.0667,
+    0.05,
+    0.0167,
+    0.14,
+    0.03,
+    0.055,
+    0.0222,
+    0.155,
+    0.0286,
+    0.0234
+   ],
+   "passes_with_at_least_100_records": 21,
+   "records_examined": 13832,
+   "window_method_note": "no record-level rolling window was computed: the per-record order within a pass is not recoverable from the API responses, and constructing a synthetic stream would manufacture runs of zeros. The pass-level rate over passes examining >=100 records is used instead, as in frame 1."
+  },
+  {
+   "frame": 3,
+   "live_passes": 33,
+   "logged_passes_total": 36,
+   "max_consecutive_sub_2pct_passes": 1,
+   "median_pass_rate": 0.04,
+   "min_pass_rate": 0.01,
+   "new_unique": 63,
+   "note": "frame 3 reissued the arXiv queries that frame 2 lost to rate limiting (they returned records this time and yielded 0 new unique), ran 15 new arXiv topical passes, 10 new OpenAlex passes and the 4 Europe PMC clinical-SSL passes listed in passes_remaining. Dedup used case-insensitive keys ('arxiv:ID' lowercased) against the frame-2 seen list, which fixes the case mismatch noted in frame 2.",
+   "overall_new_unique_rate": 0.0402,
+   "pass_level_rates_for_passes_with_at_least_100_records": [
+    0.01,
+    0.05,
+    0.07,
+    0.01,
+    0.02,
+    0.04,
+    0.1,
+    0.04,
+    0.04,
+    0.05,
+    0.03,
+    0.02,
+    0.03
+   ],
+   "passes_with_at_least_100_records": 13,
+   "records_examined": 1568,
+   "window_method_note": "per-record ordering within a pass is not recoverable from the API responses, so the criterion is evaluated at pass level over passes examining >=100 records, as in frames 1 and 2.",
+   "zero_record_passes": 3
+  },
+  {
+   "fired": false,
+   "frame": 4,
+   "frame_rate": 0.0542,
+   "max_consecutive_sub_2pct_windows": 1,
+   "note": "Frame-4 new-unique rate 5.4% per 100 screened records. One rolling window of 140 records fell below 2% (0.71%); the two-consecutive-window rule was never met, so the saturation criterion did not fire in frame 4 either.",
+   "passes": 32,
+   "records_examined": 1034,
+   "rolling_windows_ge_100_records": [
+    {
+     "examined": 191,
+     "new_unique_relevant": 18,
+     "rate": 0.0942,
+     "window_passes": [
+      "arxiv:all:\"EEG\" AND all:\"emotion recognition\" AND all:\"pretrained model\"",
+      "arxiv:all:\"EEG\" AND all:\"speech decoding\" AND all:\"self-supervised\"",
+      "arxiv:all:\"EEG\" AND all:\"graph\" AND all:\"self-supervised\"",
+      "arxiv:all:\"EEG\" AND all:\"federated\" AND all:\"pretraining\"",
+      "arxiv:all:\"ear-EEG\" OR all:\"wearable EEG\" AND all:\"foundation model\"",
+      "arxiv:all:\"EEG\" AND all:\"calibration-free\" AND all:\"deep learning\"",
+      "arxiv:all:\"EEG\" AND all:\"augmentation\" AND all:\"contrastive\"",
+      "arxiv:all:\"EEG\" AND all:\"state space model\" AND all:\"pretraining\"",
+      "arxiv:all:\"EEG\" AND all:\"generative pretraining\" AND all:\"decoding\"",
+      "arxiv:all:\"neural data\" AND all:\"scaling\" AND all:\"transformer\" AND all:\"EEG\"",
+      "openalex:EEG foundation model emotion recognition fine-tuning"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 3,
+     "rate": 0.03,
+     "window_passes": [
+      "openalex:self-supervised EEG augmentation invariance"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 9,
+     "rate": 0.09,
+     "window_passes": [
+      "openalex:EEG pretrained model motor imagery calibration-free"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 13,
+     "rate": 0.13,
+     "window_passes": [
+      "openalex:EEG foundation model efficiency distillation deployment"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 4,
+     "rate": 0.04,
+     "window_passes": [
+      "openalex:EEG self-supervised graph neural network representation"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 2,
+     "rate": 0.02,
+     "window_passes": [
+      "openalex:EEG foundation model reproducibility open weights"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 4,
+     "rate": 0.04,
+     "window_passes": [
+      "europe_pmc:(EEG AND \"self-supervised\") AND (emotion OR affective)"
+     ]
+    },
+    {
+     "examined": 140,
+     "new_unique_relevant": 1,
+     "rate": 0.0071,
+     "window_passes": [
+      "europe_pmc:(EEG AND (\"foundation model\" OR \"pretrained transformer\")) AND (sleep OR \"sleep staging\")",
+      "europe_pmc:(EEG AND \"masked autoencoder\")"
+     ]
+    },
+    {
+     "examined": 100,
+     "new_unique_relevant": 2,
+     "rate": 0.02,
+     "window_passes": [
+      "europe_pmc:(\"brain-computer interface\" AND \"self-supervised\" AND deep)"
+     ]
+    }
+   ],
+   "screened_in_new_unique": 56
+  }
+ ],
+ "live_passes": 33,
+ "live_passes_below_criterion": [
+  {
+   "new_unique_rate": 0.0,
+   "query": "all:\"Uni-NTFM\"",
+   "records_examined": 1
+  },
+  {
+   "new_unique_rate": 0.0,
+   "query": "all:\"EEG\" AND all:\"knowledge distillation\" AN",
+   "records_examined": 3
+  }
+ ],
+ "live_passes_by_db": {
+  "arxiv": 21,
+  "openalex": 12
+ },
+ "logged_passes_by_db": {
+  "arxiv": 47,
+  "openalex": 12
+ },
+ "logged_passes_total": 91,
+ "min_live_pass_rate": 0.0,
+ "min_live_pass_rate_note": "Two live passes are at 0.0 new-unique: all:\"Uni-NTFM\" (1 record examined) and all:\"EEG\" AND all:\"knowledge distillation\" AND all:\"pretrain\" (3 records). Both are named-entity lookups whose single hit was already in the pool; neither examines enough records to evaluate a criterion defined over the last 100 screened.",
+ "min_rate_among_passes_with_at_least_100_records": 0.188,
+ "min_rolling_window_rate": 0.1921,
+ "overall_new_unique_rate": 0.169,
+ "passes": [
+  {
+   "cumulative_records_examined": 100,
+   "cumulative_unique": 100,
+   "db": "arxiv",
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 100,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG foundation model\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_records_examined": 200,
+   "cumulative_unique": 183,
+   "db": "arxiv",
+   "new_unique_rate": 0.83,
+   "new_unique_relevant": 83,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"self-supervised\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_records_examined": 205,
+   "cumulative_unique": 185,
+   "db": "arxiv",
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"masked modeling\"",
+   "records_examined": 5
+  },
+  {
+   "cumulative_records_examined": 305,
+   "cumulative_unique": 263,
+   "db": "arxiv",
+   "new_unique_rate": 0.78,
+   "new_unique_relevant": 78,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"contrastive learning\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_records_examined": 405,
+   "cumulative_unique": 305,
+   "db": "arxiv",
+   "new_unique_rate": 0.42,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"pretraining\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_records_examined": 418,
+   "cumulative_unique": 307,
+   "db": "arxiv",
+   "new_unique_rate": 0.1538,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"JEPA\"",
+   "records_examined": 13
+  },
+  {
+   "cumulative_records_examined": 431,
+   "cumulative_unique": 314,
+   "db": "arxiv",
+   "new_unique_rate": 0.5385,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"LoRA\"",
+   "records_examined": 13
+  },
+  {
+   "cumulative_records_examined": 457,
+   "cumulative_unique": 319,
+   "db": "arxiv",
+   "new_unique_rate": 0.1923,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"linear probing\"",
+   "records_examined": 26
+  },
+  {
+   "cumulative_records_examined": 460,
+   "cumulative_unique": 322,
+   "db": "arxiv",
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"brain signal foundation model\"",
+   "records_examined": 3
+  },
+  {
+   "cumulative_records_examined": 463,
+   "cumulative_unique": 322,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"knowledge distillation\" AND all:\"pretrain\"",
+   "records_examined": 3
+  },
+  {
+   "cumulative_records_examined": 463,
+   "cumulative_unique": 322,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"transfer learning\" AND all:\"random initialization\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 484,
+   "cumulative_unique": 331,
+   "db": "arxiv",
+   "new_unique_rate": 0.4286,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"representation learning\" AND all:\"cross-subject\"",
+   "records_examined": 21
+  },
+  {
+   "cumulative_records_examined": 491,
+   "cumulative_unique": 334,
+   "db": "arxiv",
+   "new_unique_rate": 0.4286,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"BENDR\"",
+   "records_examined": 7
+  },
+  {
+   "cumulative_records_examined": 495,
+   "cumulative_unique": 337,
+   "db": "arxiv",
+   "new_unique_rate": 0.75,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"BIOT\" AND all:\"biosignal\"",
+   "records_examined": 4
+  },
+  {
+   "cumulative_records_examined": 521,
+   "cumulative_unique": 343,
+   "db": "arxiv",
+   "new_unique_rate": 0.2308,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"LaBraM\"",
+   "records_examined": 26
+  },
+  {
+   "cumulative_records_examined": 527,
+   "cumulative_unique": 345,
+   "db": "arxiv",
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGPT\"",
+   "records_examined": 6
+  },
+  {
+   "cumulative_records_examined": 548,
+   "cumulative_unique": 347,
+   "db": "arxiv",
+   "new_unique_rate": 0.0952,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"CBraMod\"",
+   "records_examined": 21
+  },
+  {
+   "cumulative_records_examined": 565,
+   "cumulative_unique": 349,
+   "db": "arxiv",
+   "new_unique_rate": 0.1176,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"REVE\" AND all:\"EEG\"",
+   "records_examined": 17
+  },
+  {
+   "cumulative_records_examined": 575,
+   "cumulative_unique": 353,
+   "db": "arxiv",
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"LUNA\" AND all:\"EEG\"",
+   "records_examined": 10
+  },
+  {
+   "cumulative_records_examined": 575,
+   "cumulative_unique": 353,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGDINO\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 576,
+   "cumulative_unique": 354,
+   "db": "arxiv",
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"ZUNA\" AND all:\"EEG\"",
+   "records_examined": 1
+  },
+  {
+   "cumulative_records_examined": 578,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"CodeBrain\"",
+   "records_examined": 2
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"Uni-NTFM\"",
+   "records_examined": 1
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"NeuroLM\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG2Rep\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"Brant\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"MOABB\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"parameter-efficient fine-tuning\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"scaling law\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"masked autoencoder\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"vector quantization\" AND all:\"pretrain\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG Foundation Challenge\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGDINO\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"NeuroLM\" AND all:\"EEG\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG2Rep\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"Brant\" AND all:\"neural signal\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"MOABB\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"parameter-efficient\" AND abs:\"EEG\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"scaling\" AND abs:\"EEG foundation\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"masked autoencoder\" AND abs:\"EEG\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"tokenizer\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG Foundation Challenge\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"HBN\" AND abs:\"challenge\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"sleep staging\" AND abs:\"self-supervised\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"seizure\" AND abs:\"foundation model\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"domain generalization\" AND abs:\"pretrained\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 579,
+   "cumulative_unique": 355,
+   "db": "arxiv",
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGDINO\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_records_examined": 979,
+   "cumulative_unique": 755,
+   "db": "openalex",
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 400,
+   "pass_type": "keyword",
+   "query_or_method": "EEG foundation model",
+   "records_examined": 400
+  },
+  {
+   "cumulative_records_examined": 1379,
+   "cumulative_unique": 1101,
+   "db": "openalex",
+   "new_unique_rate": 0.865,
+   "new_unique_relevant": 346,
+   "pass_type": "keyword",
+   "query_or_method": "self-supervised EEG",
+   "records_examined": 400
+  },
+  {
+   "cumulative_records_examined": 1779,
+   "cumulative_unique": 1363,
+   "db": "openalex",
+   "new_unique_rate": 0.655,
+   "new_unique_relevant": 262,
+   "pass_type": "keyword",
+   "query_or_method": "EEG pretraining",
+   "records_examined": 400
+  },
+  {
+   "cumulative_records_examined": 2036,
+   "cumulative_unique": 1513,
+   "db": "openalex",
+   "new_unique_rate": 0.5837,
+   "new_unique_relevant": 150,
+   "pass_type": "keyword",
+   "query_or_method": "masked EEG modeling",
+   "records_examined": 257
+  },
+  {
+   "cumulative_records_examined": 2387,
+   "cumulative_unique": 1785,
+   "db": "openalex",
+   "new_unique_rate": 0.7749,
+   "new_unique_relevant": 272,
+   "pass_type": "keyword",
+   "query_or_method": "contrastive learning EEG representation",
+   "records_examined": 351
+  },
+  {
+   "cumulative_records_examined": 2552,
+   "cumulative_unique": 1833,
+   "db": "openalex",
+   "new_unique_rate": 0.2909,
+   "new_unique_relevant": 48,
+   "pass_type": "keyword",
+   "query_or_method": "EEG transformer pretrained",
+   "records_examined": 165
+  },
+  {
+   "cumulative_records_examined": 2952,
+   "cumulative_unique": 2052,
+   "db": "openalex",
+   "new_unique_rate": 0.5475,
+   "new_unique_relevant": 219,
+   "pass_type": "keyword",
+   "query_or_method": "brain foundation model EEG",
+   "records_examined": 400
+  },
+  {
+   "cumulative_records_examined": 3297,
+   "cumulative_unique": 2275,
+   "db": "openalex",
+   "new_unique_rate": 0.6464,
+   "new_unique_relevant": 223,
+   "pass_type": "keyword",
+   "query_or_method": "EEG representation learning transfer",
+   "records_examined": 345
+  },
+  {
+   "cumulative_records_examined": 3357,
+   "cumulative_unique": 2287,
+   "db": "openalex",
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "self-supervised sleep staging EEG",
+   "records_examined": 60
+  },
+  {
+   "cumulative_records_examined": 3474,
+   "cumulative_unique": 2309,
+   "db": "openalex",
+   "new_unique_rate": 0.188,
+   "new_unique_relevant": 22,
+   "pass_type": "keyword",
+   "query_or_method": "EEG large-scale pretraining",
+   "records_examined": 117
+  },
+  {
+   "cumulative_records_examined": 3532,
+   "cumulative_unique": 2348,
+   "db": "openalex",
+   "new_unique_rate": 0.6724,
+   "new_unique_relevant": 39,
+   "pass_type": "keyword",
+   "query_or_method": "parameter-efficient fine-tuning EEG",
+   "records_examined": 58
+  },
+  {
+   "cumulative_records_examined": 3614,
+   "cumulative_unique": 2369,
+   "db": "openalex",
+   "new_unique_rate": 0.2561,
+   "new_unique_relevant": 21,
+   "pass_type": "keyword",
+   "query_or_method": "EEG self-supervised motor imagery",
+   "records_examined": 82
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 85,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"foundation model\" AND all:\"benchmark\"",
+   "records_examined": 85
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.875,
+   "new_unique_relevant": 63,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"adapter\" AND abs:\"fine-tuning\"",
+   "records_examined": 72
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"relative positioning\" AND all:\"self-supervised\"",
+   "records_examined": 2
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"MAEEG\"",
+   "records_examined": 42
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"BrainBERT\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"Neuro-GPT\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGFormer\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 47,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"BrainWave\" AND all:\"EEG\"",
+   "records_examined": 47
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"prompt tuning\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"intracranial\" AND all:\"foundation model\" AND all:\"pretraining\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"masked prediction\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"zero-shot\" AND abs:\"pretrained\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG/EMG Foundation Challenge\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"HBN-EEG\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"channel-agnostic\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"multimodal pretraining\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"linear probe\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"SeqCLR\" AND all:\"EEG\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"SimCLR\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"pretraining data\" AND abs:\"scaling\"",
+   "records_examined": 6
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0618,
+   "new_unique_relevant": 95,
+   "pass_type": "snowball_round_1_backward",
+   "query_or_method": "referenced_works of top-38 seeds",
+   "records_examined": 1538
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.1209,
+   "new_unique_relevant": 303,
+   "pass_type": "snowball_round_1_forward",
+   "query_or_method": "cites: top-38 seeds (<=200/seed)",
+   "records_examined": 2506
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0194,
+   "new_unique_relevant": 29,
+   "pass_type": "snowball_round_2_backward",
+   "query_or_method": "referenced_works of top-50 round-1 additions",
+   "records_examined": 1498
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.094,
+   "new_unique_relevant": 426,
+   "pass_type": "snowball_round_2_forward",
+   "query_or_method": "cites: top-50 round-1 additions (<=100/seed)",
+   "records_examined": 4533
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0508,
+   "new_unique_relevant": 6,
+   "pass_type": "venue_sweep",
+   "query_or_method": "Neural Information Processing Systems | EEG self-supervised",
+   "records_examined": 118
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_sweep",
+   "query_or_method": "Neural Information Processing Systems | EEG foundation model",
+   "records_examined": 184
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_sweep",
+   "query_or_method": "Neural Information Processing Systems | EEG pretraining representation",
+   "records_examined": 97
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0374,
+   "new_unique_relevant": 4,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Learning Representations | EEG self-supervised",
+   "records_examined": 107
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0089,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Learning Representations | EEG foundation model",
+   "records_examined": 112
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Learning Representations | EEG pretraining representation",
+   "records_examined": 94
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0381,
+   "new_unique_relevant": 4,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Machine Learning | EEG self-supervised",
+   "records_examined": 105
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0071,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Machine Learning | EEG foundation model",
+   "records_examined": 140
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_sweep",
+   "query_or_method": "International Conference on Machine Learning | EEG pretraining representation",
+   "records_examined": 84
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0714,
+   "new_unique_relevant": 6,
+   "pass_type": "venue_sweep",
+   "query_or_method": "AAAI Conference on Artificial Intelligence | EEG self-supervised",
+   "records_examined": 84
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0246,
+   "new_unique_relevant": 3,
+   "pass_type": "venue_sweep",
+   "query_or_method": "AAAI Conference on Artificial Intelligence | EEG foundation model",
+   "records_examined": 122
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_sweep",
+   "query_or_method": "AAAI Conference on Artificial Intelligence | EEG pretraining representation",
+   "records_examined": 45
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0667,
+   "new_unique_relevant": 12,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Neural Systems and Rehabilitation Engineering | EEG self-supervised",
+   "records_examined": 180
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Neural Systems and Rehabilitation Engineering | EEG foundation model",
+   "records_examined": 200
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0222,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Neural Systems and Rehabilitation Engineering | EEG pretraining representation",
+   "records_examined": 45
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0217,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Biomedical Engineering | EEG self-supervised",
+   "records_examined": 46
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0167,
+   "new_unique_relevant": 2,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Biomedical Engineering | EEG foundation model",
+   "records_examined": 120
+  },
+  {
+   "db": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0588,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_sweep",
+   "query_or_method": "IEEE Transactions on Biomedical Engineering | EEG pretraining representation",
+   "records_examined": 17
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 28,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"self-supervised\") AND (FIRST_PDATE:[2019-01-01 TO 2026-12-31])",
+   "records_examined": 200
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"foundation model\")",
+   "records_examined": 200
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.055,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND pretraining AND transformer)",
+   "records_examined": 200
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.0222,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"contrastive learning\" AND sleep)",
+   "records_examined": 135
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.155,
+   "new_unique_relevant": 31,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"transfer learning\" AND \"cross-subject\" AND deep)",
+   "records_examined": 200
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 2,
+   "new_unique_rate": 0.0345,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(\"resting-state EEG\" AND \"deep learning\" AND biomarker AND pretrained)",
+   "records_examined": 29
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"intracranial\" AND all:\"foundation model\" AND all:\"pretraining\"",
+   "records_examined": 8
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"masked prediction\"",
+   "records_examined": 5
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.2632,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"zero-shot\" AND abs:\"pretrained\"",
+   "records_examined": 19
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG Foundation Challenge\" AND all:\"2025\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"HBN-EEG\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 1.0,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"channel-agnostic\"",
+   "records_examined": 2
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"multimodal pretraining\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.1154,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"linear probe\"",
+   "records_examined": 26
+  },
+  {
+   "db": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"SimCLR\"",
+   "records_examined": 1
+  },
+  {
+   "db": "anchor_forward_corpus",
+   "frame": 2,
+   "new_unique_rate": 0.0286,
+   "new_unique_relevant": 9,
+   "pass_type": "shared_substrate",
+   "query_or_method": "records with provisional_clusters containing cluster_05, or verdict=uncertain",
+   "records_examined": 315
+  },
+  {
+   "db": "anchor_backward_corpus",
+   "frame": 2,
+   "new_unique_rate": 0.0234,
+   "new_unique_relevant": 6,
+   "pass_type": "shared_substrate",
+   "query_or_method": "256 baseline records 2010-2018",
+   "records_examined": 256
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG/EMG Foundation Challenge\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"HBN-EEG\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"SimCLR\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"multimodal pretraining\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"LUNA\" AND all:\"EEG\" AND all:\"foundation\"",
+   "records_examined": 8
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"Uni-NTFM\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEGDINO\" OR all:\"EEG-DINO\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0366,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG foundation model\" AND abs:\"evaluation\"",
+   "records_examined": 82
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"burst suppression\" AND all:\"foundation model\"",
+   "records_examined": 2
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"biosignal foundation model\"",
+   "records_examined": 3
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"frozen\" AND abs:\"linear probe\"",
+   "records_examined": 6
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"neural tokenizer\" AND all:\"EEG\"",
+   "records_examined": 5
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"iEEG\" AND all:\"foundation model\"",
+   "records_examined": 11
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0256,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"sleep\" AND abs:\"foundation model\" AND abs:\"EEG\"",
+   "records_examined": 39
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"pretraining corpus\"",
+   "records_examined": 4
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.75,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"self-distillation\"",
+   "records_examined": 4
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"subject identity\"",
+   "records_examined": 11
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"continual pretraining\"",
+   "records_examined": 0
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"mixture of experts\" AND all:\"pretraining\"",
+   "records_examined": 4
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"benchmark\" AND abs:\"foundation models\"",
+   "records_examined": 79
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "all:\"EEG\" AND all:\"LoRA\" AND all:\"subject-adaptive\"",
+   "records_examined": 1
+  },
+  {
+   "db": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:\"EEG\" AND abs:\"cross-dataset\" AND abs:\"pretrained\"",
+   "records_examined": 4
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "EEG foundation model evaluation benchmark",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "EEG LoRA fine-tuning adapter",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "self-supervised seizure detection EEG",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "EEG foundation model clinical validation",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "brain signal pretraining tokenizer",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "EEGDINO self-distillation EEG",
+   "records_examined": 1
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG pretrained model subject identity confound",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG masked autoencoder sleep staging",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "foundation model intracranial EEG pretraining",
+   "records_examined": 100
+  },
+  {
+   "db": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG self-supervised data augmentation benchmark",
+   "records_examined": 100
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 3,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"self-supervised\") AND (paediatric OR pediatric OR neonatal)",
+   "records_examined": 100
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 3,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"foundation model\" OR pretrained)) AND (ICU OR \"intensive care\" OR \"burst suppression\")",
+   "records_examined": 100
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 3,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"self-supervised\" OR \"foundation model\")) AND (Alzheimer OR dementia OR Parkinson)",
+   "records_examined": 100
+  },
+  {
+   "db": "europe_pmc",
+   "frame": 3,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"representation learning\") AND (epilepsy OR seizure) AND (pretrained OR \"self-supervised\")",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2650,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"emotion recognition\" AND all:\"pretrained model\"",
+   "records_examined": 2
+  },
+  {
+   "cumulative_screened_in": 2650,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"speech decoding\" AND all:\"self-supervised\"",
+   "records_examined": 2
+  },
+  {
+   "cumulative_screened_in": 2652,
+   "new_unique_rate": 0.1667,
+   "new_unique_raw": 2,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"graph\" AND all:\"self-supervised\"",
+   "records_examined": 12
+  },
+  {
+   "cumulative_screened_in": 2652,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"federated\" AND all:\"pretraining\"",
+   "records_examined": 1
+  },
+  {
+   "cumulative_screened_in": 2655,
+   "new_unique_rate": 0.0882,
+   "new_unique_raw": 29,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"ear-EEG\" OR all:\"wearable EEG\" AND all:\"foundation model\"",
+   "records_examined": 34
+  },
+  {
+   "cumulative_screened_in": 2657,
+   "new_unique_rate": 0.2857,
+   "new_unique_raw": 6,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"calibration-free\" AND all:\"deep learning\"",
+   "records_examined": 7
+  },
+  {
+   "cumulative_screened_in": 2662,
+   "new_unique_rate": 0.2,
+   "new_unique_raw": 7,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"augmentation\" AND all:\"contrastive\"",
+   "records_examined": 25
+  },
+  {
+   "cumulative_screened_in": 2663,
+   "new_unique_rate": 0.25,
+   "new_unique_raw": 1,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"state space model\" AND all:\"pretraining\"",
+   "records_examined": 4
+  },
+  {
+   "cumulative_screened_in": 2663,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"EEG\" AND all:\"generative pretraining\" AND all:\"decoding\"",
+   "records_examined": 1
+  },
+  {
+   "cumulative_screened_in": 2663,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "arxiv:all:\"neural data\" AND all:\"scaling\" AND all:\"transformer\" AND all:\"EEG\"",
+   "records_examined": 3
+  },
+  {
+   "cumulative_screened_in": 2668,
+   "new_unique_rate": 0.05,
+   "new_unique_raw": 51,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:EEG foundation model emotion recognition fine-tuning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2671,
+   "new_unique_rate": 0.03,
+   "new_unique_raw": 47,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:self-supervised EEG augmentation invariance",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2680,
+   "new_unique_rate": 0.09,
+   "new_unique_raw": 45,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:EEG pretrained model motor imagery calibration-free",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2693,
+   "new_unique_rate": 0.13,
+   "new_unique_raw": 52,
+   "new_unique_relevant": 13,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:EEG foundation model efficiency distillation deployment",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2697,
+   "new_unique_rate": 0.04,
+   "new_unique_raw": 69,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:EEG self-supervised graph neural network representation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2699,
+   "new_unique_rate": 0.02,
+   "new_unique_raw": 35,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:EEG foundation model reproducibility open weights",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2703,
+   "new_unique_rate": 0.04,
+   "new_unique_raw": 52,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_f4",
+   "query_or_method": "europe_pmc:(EEG AND \"self-supervised\") AND (emotion OR affective)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2704,
+   "new_unique_rate": 0.0102,
+   "new_unique_raw": 73,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_f4",
+   "query_or_method": "europe_pmc:(EEG AND (\"foundation model\" OR \"pretrained transformer\")) AND (sleep OR \"sleep staging\")",
+   "records_examined": 98
+  },
+  {
+   "cumulative_screened_in": 2704,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 21,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "europe_pmc:(EEG AND \"masked autoencoder\")",
+   "records_examined": 42
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.02,
+   "new_unique_raw": 42,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_f4",
+   "query_or_method": "europe_pmc:(\"brain-computer interface\" AND \"self-supervised\" AND deep)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:Journal of Neural Engineering | EEG self-supervised pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:IEEE Journal of Biomedical and Health Informatics | EEG self-supervised foundation model",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:Nature Communications | EEG foundation model pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Journal of Neural Engineering | EEG self-supervised pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=IEEE Journal of Biomedical and Health Informatics | EEG self-supervised foundation model",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Nature Communications | EEG foundation model pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Journal of Neural Engineering | EEG self-supervised pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=IEEE Journal of Biomedical and Health Informatics | EEG self-supervised foundation model",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Nature Communications | EEG foundation model pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Journal of Neural Engineering | EEG self-supervised pretraining",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=IEEE Journal of Biomedical and Health Informatics | EEG self-supervised foundation model",
+   "records_examined": 3
+  },
+  {
+   "cumulative_screened_in": 2706,
+   "new_unique_rate": 0.0,
+   "new_unique_raw": 0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_f4",
+   "query_or_method": "openalex:venue=Nature Communications | EEG foundation model pretraining",
+   "records_examined": 0
+  }
+ ],
+ "rolling_windows_of_at_least_100_records": [
+  {
+   "new_unique": 100,
+   "passes": 1,
+   "rate": 1.0,
+   "records": 100
+  },
+  {
+   "new_unique": 83,
+   "passes": 1,
+   "rate": 0.83,
+   "records": 100
+  },
+  {
+   "new_unique": 80,
+   "passes": 2,
+   "rate": 0.7619,
+   "records": 105
+  },
+  {
+   "new_unique": 42,
+   "passes": 1,
+   "rate": 0.42,
+   "records": 100
+  },
+  {
+   "new_unique": 38,
+   "passes": 10,
+   "rate": 0.3276,
+   "records": 116
+  },
+  {
+   "new_unique": 412,
+   "passes": 33,
+   "rate": 0.8996,
+   "records": 458
+  },
+  {
+   "new_unique": 346,
+   "passes": 1,
+   "rate": 0.865,
+   "records": 400
+  },
+  {
+   "new_unique": 262,
+   "passes": 1,
+   "rate": 0.655,
+   "records": 400
+  },
+  {
+   "new_unique": 150,
+   "passes": 1,
+   "rate": 0.5837,
+   "records": 257
+  },
+  {
+   "new_unique": 272,
+   "passes": 1,
+   "rate": 0.7749,
+   "records": 351
+  },
+  {
+   "new_unique": 48,
+   "passes": 1,
+   "rate": 0.2909,
+   "records": 165
+  },
+  {
+   "new_unique": 219,
+   "passes": 1,
+   "rate": 0.5475,
+   "records": 400
+  },
+  {
+   "new_unique": 223,
+   "passes": 1,
+   "rate": 0.6464,
+   "records": 345
+  },
+  {
+   "new_unique": 34,
+   "passes": 2,
+   "rate": 0.1921,
+   "records": 177
+  },
+  {
+   "new_unique": 60,
+   "passes": 2,
+   "rate": 0.4286,
+   "records": 140
+  }
+ ],
+ "total_new_unique": 3509,
+ "total_records_examined": 20767,
+ "zero_record_passes": 26,
+ "zero_record_passes_note": "26 logged passes returned 0 records because the arXiv API began rejecting requests (HTTP 301 on the http endpoint, then connection failures under rate limiting). Their new_unique_rate of 0.0 is a transport failure, not a screening observation, and must not be read as a saturation signal. The affected queries are listed in passes_remaining of the search state."
+}

@@ -1,0 +1,31 @@
+{
+  "manifest_sha256": "e2bb939fb10e79983d9f1d68f43942d85ee48aa74ab3a614a2cea0772357003a",
+  "note_on_pinning": "Version ids resolved from the artifact store and filtered to this session's root frame; identical skill filenames saved by a prior pilot session exist in this project and are deliberately excluded.",
+  "pipeline_version": "30",
+  "skill_version_ids": {
+    "comprev-citation-validator": "772e8b39-cb39-478e-97b4-fdf0ac442c2b",
+    "comprev-critic": "8dcc6d58-3d1c-4ee9-924b-1b55c7db0c42",
+    "comprev-curation-validator": "07d9d7ff-39c0-452b-8750-23aff1f75f99",
+    "comprev-dataml-phases": "208b7a6c-500d-4491-99ea-0341f4027bf4",
+    "comprev-deploy-polish": "a81d4f37-f77b-496b-aaa7-1eb2aa08e12f",
+    "comprev-evidence-gathering": "867ae359-6bea-446e-a327-8cfc1b80b362",
+    "comprev-evidence-validator": "65aa69a8-9290-42d9-990a-7ca7aba6148b",
+    "comprev-figure-audit": "b6994db0-4c16-4c9e-a7f7-aac1525edaff",
+    "comprev-figure-construction": "100a9fd3-337a-47ae-be76-20f275658d3b",
+    "comprev-fix-execution": "3dc53e0a-f54c-4646-84db-379456e762af",
+    "comprev-integration": "4a3b2f43-90d2-453f-9edf-6b81260a5063",
+    "comprev-myst-validator": "315b9c3f-e11a-490b-9f6b-9b70e0bb738d",
+    "comprev-orchestrator": "3e21b9d3-dbe1-49a3-a06b-227b8ff856dd",
+    "comprev-reviewer-agent": "cc125527-92ad-4ba4-aa71-2d961c7761f0",
+    "comprev-scaffold": "fb432bae-8c9a-411b-887b-0ffe93679e69",
+    "comprev-scoping": "010c1a5b-4d7b-4af7-9a57-e53c2bc53660",
+    "comprev-scoping-validator": "7974e416-3074-4838-8a3f-ceb0e1638806",
+    "comprev-section-writing": "e0ff6cf5-a9aa-44e4-9c03-f502627cee89",
+    "comprev-triples-validator": "29406535-2f9c-4da0-aa08-716fdfd604b3",
+    "comprev-verification": "8c7711fe-f910-407d-ae9d-ecd530e4cfaa",
+    "comprev-writing-style": "d640aad0-b8bd-4f80-b22f-20f80bed5ec9"
+  },
+  "template_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "template_repo": "https://github.com/NeuroTechX/ComputationalReviewDLEEG",
+  "template_tag": "d31b516"
+}

@@ -1,0 +1,919 @@
+[
+ {
+  "cumulative_screened_in": 194,
+  "cumulative_unique": 1020,
+  "new_unique_rate": 0.805,
+  "new_unique_relevant": 161,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:EEGNet compact convolutional neural network EEG decoding",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 206,
+  "cumulative_unique": 1028,
+  "new_unique_rate": 0.5714,
+  "new_unique_relevant": 8,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:ShallowConvNet DeepConvNet braindecode EEG architecture comparison",
+  "records_examined": 14
+ },
+ {
+  "cumulative_screened_in": 393,
+  "cumulative_unique": 1175,
+  "new_unique_rate": 0.735,
+  "new_unique_relevant": 147,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:convolutional recurrent hybrid LSTM EEG classification",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 557,
+  "cumulative_unique": 1309,
+  "new_unique_rate": 0.67,
+  "new_unique_relevant": 134,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:graph neural network EEG electrode montage classification",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 751,
+  "cumulative_unique": 1444,
+  "new_unique_rate": 0.675,
+  "new_unique_relevant": 135,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:transformer attention architecture EEG decoding",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 869,
+  "cumulative_unique": 1543,
+  "new_unique_rate": 0.495,
+  "new_unique_relevant": 99,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:state space model Mamba long sequence EEG",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 1026,
+  "cumulative_unique": 1652,
+  "new_unique_rate": 0.545,
+  "new_unique_relevant": 109,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:benchmark fair comparison deep learning motor imagery EEG baselines",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 1204,
+  "cumulative_unique": 1783,
+  "new_unique_rate": 0.655,
+  "new_unique_relevant": 131,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:architecture ablation study EEG deep learning gains",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 1383,
+  "cumulative_unique": 1892,
+  "new_unique_rate": 0.545,
+  "new_unique_relevant": 109,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:model capacity dataset size scaling EEG neural network",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 1559,
+  "cumulative_unique": 1997,
+  "new_unique_rate": 0.525,
+  "new_unique_relevant": 105,
+  "pass_type": "keyword",
+  "query_or_method": "openalex:temporal convolutional network attention EEG inception",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 1656,
+  "cumulative_unique": 2061,
+  "new_unique_rate": 0.64,
+  "new_unique_relevant": 64,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"transformer\"",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 1711,
+  "cumulative_unique": 2108,
+  "new_unique_rate": 0.8545,
+  "new_unique_relevant": 47,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"graph neural network\"",
+  "records_examined": 55
+ },
+ {
+  "cumulative_screened_in": 1745,
+  "cumulative_unique": 2126,
+  "new_unique_rate": 0.5294,
+  "new_unique_relevant": 18,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"state space model\"",
+  "records_examined": 34
+ },
+ {
+  "cumulative_screened_in": 1783,
+  "cumulative_unique": 2146,
+  "new_unique_rate": 0.5263,
+  "new_unique_relevant": 20,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"EEG decoding\" AND all:\"convolutional\"",
+  "records_examined": 38
+ },
+ {
+  "cumulative_screened_in": 1872,
+  "cumulative_unique": 2210,
+  "new_unique_rate": 0.7111,
+  "new_unique_relevant": 64,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"benchmark\" AND all:\"deep learning\"",
+  "records_examined": 90
+ },
+ {
+  "cumulative_screened_in": 1961,
+  "cumulative_unique": 2254,
+  "new_unique_rate": 0.4681,
+  "new_unique_relevant": 44,
+  "pass_type": "keyword",
+  "query_or_method": "arxiv:all:\"motor imagery\" AND all:\"architecture\"",
+  "records_examined": 94
+ },
+ {
+  "cumulative_screened_in": 2043,
+  "cumulative_unique": 2313,
+  "new_unique_rate": 0.59,
+  "new_unique_relevant": 59,
+  "pass_type": "keyword",
+  "query_or_method": "europepmc:(EEG AND \"convolutional neural network\" AND (architecture OR",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 2132,
+  "cumulative_unique": 2360,
+  "new_unique_rate": 0.47,
+  "new_unique_relevant": 47,
+  "pass_type": "keyword",
+  "query_or_method": "europepmc:(EEG AND transformer AND decoding) AND (FIRST_PDATE:[2019-01",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 2208,
+  "cumulative_unique": 2414,
+  "new_unique_rate": 0.54,
+  "new_unique_relevant": 54,
+  "pass_type": "keyword",
+  "query_or_method": "europepmc:(EEG AND \"graph neural network\") AND (FIRST_PDATE:[2019-01-0",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 2268,
+  "cumulative_unique": 2453,
+  "new_unique_rate": 0.39,
+  "new_unique_relevant": 39,
+  "pass_type": "keyword",
+  "query_or_method": "europepmc:(EEG AND \"recurrent neural network\" AND hybrid) AND (FIRST_P",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 2343,
+  "cumulative_unique": 2499,
+  "new_unique_rate": 0.46,
+  "new_unique_relevant": 46,
+  "pass_type": "keyword",
+  "query_or_method": "europepmc:(\"brain-computer interface\" AND \"deep learning\" AND (compari",
+  "records_examined": 100
+ },
+ {
+  "cumulative_screened_in": 2376,
+  "cumulative_unique": 2524,
+  "new_unique_rate": 0.125,
+  "new_unique_relevant": 25,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:Neural Information Processing Systems",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 2405,
+  "cumulative_unique": 2544,
+  "new_unique_rate": 0.122,
+  "new_unique_relevant": 20,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:International Conference on Learning Representations",
+  "records_examined": 164
+ },
+ {
+  "cumulative_screened_in": 2424,
+  "cumulative_unique": 2558,
+  "new_unique_rate": 0.0814,
+  "new_unique_relevant": 14,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:International Conference on Machine Learning",
+  "records_examined": 172
+ },
+ {
+  "cumulative_screened_in": 2464,
+  "cumulative_unique": 2588,
+  "new_unique_rate": 0.1734,
+  "new_unique_relevant": 30,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:AAAI Conference on Artificial Intelligence",
+  "records_examined": 173
+ },
+ {
+  "cumulative_screened_in": 2595,
+  "cumulative_unique": 2674,
+  "new_unique_rate": 0.43,
+  "new_unique_relevant": 86,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 2686,
+  "cumulative_unique": 2750,
+  "new_unique_rate": 0.38,
+  "new_unique_relevant": 76,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:IEEE Transactions on Biomedical Engineering",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 2813,
+  "cumulative_unique": 2844,
+  "new_unique_rate": 0.47,
+  "new_unique_relevant": 94,
+  "pass_type": "venue_filter",
+  "query_or_method": "openalex_venue:Journal of Neural Engineering",
+  "records_examined": 200
+ },
+ {
+  "cumulative_screened_in": 2817,
+  "cumulative_unique": 2846,
+  "new_unique_rate": 0.5,
+  "new_unique_relevant": 2,
+  "pass_type": "keyword",
+  "query_or_method": "semanticscholar:EEG AND (transformer OR \"graph neural network\" OR ",
+  "records_examined": 4
+ },
+ {
+  "cumulative_screened_in": 2826,
+  "cumulative_unique": 2851,
+  "new_unique_rate": 0.5556,
+  "new_unique_relevant": 5,
+  "pass_type": "keyword",
+  "query_or_method": "semanticscholar:\"motor imagery\" AND (EEGNet OR \"convolutional neur",
+  "records_examined": 9
+ },
+ {
+  "cumulative_screened_in": 2835,
+  "cumulative_unique": 2858,
+  "new_unique_rate": 0.7778,
+  "new_unique_relevant": 7,
+  "pass_type": "keyword",
+  "query_or_method": "semanticscholar:EEG AND \"deep learning\" AND (\"cross-subject\" OR \"w",
+  "records_examined": 9
+ },
+ {
+  "cumulative_screened_in": 3260,
+  "cumulative_unique": 3227,
+  "new_unique_rate": 0.3103,
+  "new_unique_relevant": 369,
+  "pass_type": "snowball_round_1",
+  "query_or_method": "backward refs of top-50 seeds",
+  "records_examined": 1189
+ },
+ {
+  "cumulative_screened_in": 6344,
+  "cumulative_unique": 4626,
+  "new_unique_rate": 0.2798,
+  "new_unique_relevant": 1399,
+  "pass_type": "snowball_round_1",
+  "query_or_method": "forward cited-by of top-50 seeds",
+  "records_examined": 5000
+ },
+ {
+  "cumulative_screened_in": 6580,
+  "cumulative_unique": 4761,
+  "new_unique_rate": 0.1134,
+  "new_unique_relevant": 135,
+  "pass_type": "snowball_round_2",
+  "query_or_method": "backward refs of round-2 top-50 seeds",
+  "records_examined": 1190
+ },
+ {
+  "cumulative_screened_in": 9227,
+  "cumulative_unique": 5301,
+  "new_unique_rate": 0.108,
+  "new_unique_relevant": 540,
+  "pass_type": "snowball_round_2",
+  "query_or_method": "forward cited-by of round-2 top-50 seeds",
+  "records_examined": 5000
+ },
+ {
+  "cumulative_screened_in": 10172,
+  "cumulative_unique": 5696,
+  "new_unique_rate": 0.418,
+  "new_unique_relevant": 395,
+  "pass_type": "expansion_1",
+  "query_or_method": "openalex: 6 architecture-subtopic expansion queries",
+  "records_examined": 945
+ },
+ {
+  "new_unique_rate": 0.169,
+  "new_unique_relevant": 24,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:spatio-temporal graph convolutional network EEG adjacency emotion recognition",
+  "records_examined": 142
+ },
+ {
+  "new_unique_rate": 0.3667,
+  "new_unique_relevant": 22,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:vision transformer patch embedding EEG spectrogram classification",
+  "records_examined": 60
+ },
+ {
+  "new_unique_rate": 0.3066,
+  "new_unique_relevant": 42,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:seizure detection deep learning architecture comparison scalp EEG",
+  "records_examined": 137
+ },
+ {
+  "new_unique_rate": 0.4752,
+  "new_unique_relevant": 48,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:sleep staging deep learning sequence model architecture comparison",
+  "records_examined": 101
+ },
+ {
+  "new_unique_rate": 0.4265,
+  "new_unique_relevant": 29,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:cross-subject generalisation leave-one-subject-out evaluation EEG deep network",
+  "records_examined": 68
+ },
+ {
+  "new_unique_rate": 0.25,
+  "new_unique_relevant": 11,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:training budget matched hyperparameter comparison deep learning EEG reproducibility",
+  "records_examined": 44
+ },
+ {
+  "new_unique_rate": 0.4054,
+  "new_unique_relevant": 15,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:lightweight parameter efficient neural network embedded brain computer interface",
+  "records_examined": 37
+ },
+ {
+  "new_unique_rate": 0.2988,
+  "new_unique_relevant": 49,
+  "pass_type": "expansion_2",
+  "query_or_method": "openalex:squeeze excitation attention module convolutional EEG network",
+  "records_examined": 164
+ },
+ {
+  "new_unique_rate": 0.3608,
+  "new_unique_relevant": 35,
+  "pass_type": "expansion_2",
+  "query_or_method": "pubmed:(EEG[Title/Abstract]) AND (transformer[Title/Abstract]) AND (\"2019\"[PD",
+  "records_examined": 97
+ },
+ {
+  "new_unique_rate": 0.39,
+  "new_unique_relevant": 39,
+  "pass_type": "expansion_2",
+  "query_or_method": "pubmed:(EEG[Title/Abstract]) AND (\"graph neural network\"[Title/Abstract] OR \"",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.3367,
+  "new_unique_relevant": 33,
+  "pass_type": "expansion_2",
+  "query_or_method": "pubmed:(EEG[Title/Abstract]) AND (\"deep learning\"[Title/Abstract]) AND (bench",
+  "records_examined": 98
+ },
+ {
+  "new_unique_rate": 0.4556,
+  "new_unique_relevant": 41,
+  "pass_type": "expansion_2",
+  "query_or_method": "pubmed:(\"brain-computer interface\"[Title/Abstract]) AND (\"convolutional neura",
+  "records_examined": 90
+ },
+ {
+  "new_unique_rate": 0.3103,
+  "new_unique_relevant": 9,
+  "pass_type": "expansion_2",
+  "query_or_method": "semanticscholar:EEG transformer architecture decoding benchmark",
+  "records_examined": 29
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_2",
+  "query_or_method": "semanticscholar:EEG graph neural network electrode montage",
+  "records_examined": 2
+ },
+ {
+  "new_unique_rate": 0.05,
+  "new_unique_relevant": 1,
+  "pass_type": "expansion_2",
+  "query_or_method": "semanticscholar:EEG state space model Mamba sequence",
+  "records_examined": 20
+ },
+ {
+  "cumulative_new_unique_relevant": 36,
+  "cumulative_screened": 200,
+  "new_unique_rate": 0.135,
+  "new_unique_raw": 36,
+  "new_unique_relevant": 27,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:EEG conformer convolutional transformer motor imagery decoding",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 160,
+  "cumulative_screened": 400,
+  "new_unique_rate": 0.145,
+  "new_unique_raw": 124,
+  "new_unique_relevant": 29,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:EEG deep learning hyperparameter sensitivity reproducibility replication study",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 216,
+  "cumulative_screened": 600,
+  "new_unique_rate": 0.16,
+  "new_unique_raw": 56,
+  "new_unique_relevant": 32,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:learnable adjacency graph convolution EEG channel attention decoding",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 309,
+  "cumulative_screened": 800,
+  "new_unique_rate": 0.33,
+  "new_unique_raw": 93,
+  "new_unique_relevant": 66,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:neural architecture search EEG classification",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 427,
+  "cumulative_screened": 1000,
+  "new_unique_rate": 0.18,
+  "new_unique_raw": 118,
+  "new_unique_relevant": 36,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:P300 ERP deep learning architecture comparison single trial",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 537,
+  "cumulative_screened": 1200,
+  "new_unique_rate": 0.04,
+  "new_unique_raw": 110,
+  "new_unique_relevant": 8,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:Mamba selective state space EEG classification",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 631,
+  "cumulative_screened": 1400,
+  "new_unique_rate": 0.16,
+  "new_unique_raw": 94,
+  "new_unique_relevant": 32,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:Riemannian geometry versus deep learning EEG comparison baseline",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 706,
+  "cumulative_screened": 1600,
+  "new_unique_rate": 0.25,
+  "new_unique_raw": 75,
+  "new_unique_relevant": 50,
+  "pass_type": "expansion_3",
+  "query_or_method": "openalex:EEG speech decoding deep neural network architecture comparison",
+  "records_examined": 200
+ },
+ {
+  "cumulative_new_unique_relevant": 713,
+  "cumulative_screened": 1700,
+  "new_unique_rate": 0.07,
+  "new_unique_raw": 45,
+  "new_unique_relevant": 7,
+  "pass_type": "expansion_3",
+  "query_or_method": "europepmc:(EEG AND (\"seizure detection\" OR \"seizure prediction\") AND (\"deep lear",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 718,
+  "cumulative_screened": 1800,
+  "new_unique_rate": 0.05,
+  "new_unique_raw": 64,
+  "new_unique_relevant": 5,
+  "pass_type": "expansion_3",
+  "query_or_method": "europepmc:(EEG AND \"sleep staging\" AND (\"deep learning\" OR transformer OR \"seque",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 732,
+  "cumulative_screened": 1900,
+  "new_unique_rate": 0.14,
+  "new_unique_raw": 39,
+  "new_unique_relevant": 14,
+  "pass_type": "expansion_3",
+  "query_or_method": "europepmc:(EEG AND \"emotion recognition\" AND (\"graph convolutional\" OR transform",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 740,
+  "cumulative_screened": 2000,
+  "new_unique_rate": 0.08,
+  "new_unique_raw": 33,
+  "new_unique_relevant": 8,
+  "pass_type": "expansion_3",
+  "query_or_method": "europepmc:(EEG AND (\"cross-subject\" OR \"leave-one-subject-out\") AND (\"deep learn",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 740,
+  "cumulative_screened": 2034,
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 11,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_3",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"state space model\"",
+  "records_examined": 34
+ },
+ {
+  "cumulative_new_unique_relevant": 769,
+  "cumulative_screened": 2134,
+  "new_unique_rate": 0.29,
+  "new_unique_raw": 57,
+  "new_unique_relevant": 29,
+  "pass_type": "expansion_3",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"foundation model\"",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 796,
+  "cumulative_screened": 2234,
+  "new_unique_rate": 0.27,
+  "new_unique_raw": 60,
+  "new_unique_relevant": 27,
+  "pass_type": "expansion_3",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"attention\" AND all:\"classification\"",
+  "records_examined": 100
+ },
+ {
+  "cumulative_new_unique_relevant": 808,
+  "cumulative_screened": 2334,
+  "new_unique_rate": 0.12,
+  "new_unique_raw": 37,
+  "new_unique_relevant": 12,
+  "pass_type": "expansion_3",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"architecture\" AND all:\"benchmark\"",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.17,
+  "new_unique_raw": 67,
+  "new_unique_relevant": 34,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:hybrid CNN LSTM EEG classification comparison recurrent convolutional",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.305,
+  "new_unique_raw": 123,
+  "new_unique_relevant": 61,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:compute budget matched training comparison deep learning EEG model size",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.49,
+  "new_unique_raw": 110,
+  "new_unique_relevant": 98,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:auditory attention decoding deep neural network EEG architecture",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.285,
+  "new_unique_raw": 63,
+  "new_unique_relevant": 57,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:subject independent EEG transformer domain generalization decoding",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.24,
+  "new_unique_raw": 63,
+  "new_unique_relevant": 48,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:EEG deep learning interpretability ablation channel importance architecture",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.435,
+  "new_unique_raw": 115,
+  "new_unique_relevant": 87,
+  "pass_type": "expansion_4",
+  "query_or_method": "openalex:SSVEP deep learning architecture comparison convolutional network",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.35,
+  "new_unique_raw": 48,
+  "new_unique_relevant": 35,
+  "pass_type": "expansion_4",
+  "query_or_method": "europepmc:(EEG AND (\"brain-computer interface\") AND (benchmark OR reproducib* OR",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.25,
+  "new_unique_raw": 49,
+  "new_unique_relevant": 25,
+  "pass_type": "expansion_4",
+  "query_or_method": "europepmc:(EEG AND (\"event-related potential\" OR P300) AND (\"deep learning\" OR \"",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.3,
+  "new_unique_raw": 60,
+  "new_unique_relevant": 30,
+  "pass_type": "expansion_4",
+  "query_or_method": "europepmc:(EEG AND (\"auditory attention\" OR \"speech envelope\") AND (\"deep learni",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.24,
+  "new_unique_raw": 30,
+  "new_unique_relevant": 24,
+  "pass_type": "expansion_4",
+  "query_or_method": "europepmc:(EEG AND (SSVEP OR \"steady-state visual evoked\") AND (\"convolutional\" ",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.7636,
+  "new_unique_raw": 42,
+  "new_unique_relevant": 42,
+  "pass_type": "expansion_4",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"graph neural network\"",
+  "records_examined": 55
+ },
+ {
+  "new_unique_rate": 0.3889,
+  "new_unique_raw": 7,
+  "new_unique_relevant": 7,
+  "pass_type": "expansion_4",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"hybrid\" AND all:\"recurrent\"",
+  "records_examined": 18
+ },
+ {
+  "new_unique_rate": 0.62,
+  "new_unique_raw": 62,
+  "new_unique_relevant": 62,
+  "pass_type": "expansion_4",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"decoding\" AND all:\"baseline\"",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_4",
+  "query_or_method": "semanticscholar[rate_limited_after_backoff]:EEG decoding neural network venues=['NeurIPS', 'ICLR', 'ICML', 'AAAI']",
+  "records_examined": 0
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_4",
+  "query_or_method": "semanticscholar[rate_limited_after_backoff]:EEG transformer representation learning",
+  "records_examined": 0
+ },
+ {
+  "new_unique_rate": 0.265,
+  "new_unique_raw": 53,
+  "new_unique_relevant": 53,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:sleep staging sequence model transformer architecture comparison EEG",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.185,
+  "new_unique_raw": 37,
+  "new_unique_relevant": 37,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:temporal convolutional network clinical EEG Temple University abnormal detection",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.17,
+  "new_unique_raw": 34,
+  "new_unique_relevant": 34,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:lightweight edge deployment convolutional network EEG wearable classification",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.18,
+  "new_unique_raw": 36,
+  "new_unique_relevant": 36,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:cross-dataset transfer generalisation EEG deep neural network evaluation",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.175,
+  "new_unique_raw": 35,
+  "new_unique_relevant": 35,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:spiking neural network EEG classification energy efficient",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.135,
+  "new_unique_raw": 27,
+  "new_unique_relevant": 27,
+  "pass_type": "expansion_5",
+  "query_or_method": "openalex:multimodal EEG fusion deep learning architecture benchmark",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.5,
+  "new_unique_raw": 50,
+  "new_unique_relevant": 50,
+  "pass_type": "expansion_5",
+  "query_or_method": "europepmc:(EEG AND (neonatal OR \"intensive care\" OR ICU) AND (\"deep learning\" OR",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.32,
+  "new_unique_raw": 32,
+  "new_unique_relevant": 32,
+  "pass_type": "expansion_5",
+  "query_or_method": "europepmc:(EEG AND (\"mental workload\" OR fatigue OR drowsiness) AND (\"convolutio",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.17,
+  "new_unique_raw": 17,
+  "new_unique_relevant": 17,
+  "pass_type": "expansion_5",
+  "query_or_method": "europepmc:(EEG AND (\"brain-computer interface\") AND (deployment OR \"real-time\" O",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.3235,
+  "new_unique_raw": 11,
+  "new_unique_relevant": 11,
+  "pass_type": "expansion_5",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"state space model\"",
+  "records_examined": 34
+ },
+ {
+  "new_unique_rate": 0.5429,
+  "new_unique_raw": 19,
+  "new_unique_relevant": 19,
+  "pass_type": "expansion_5",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"multimodal\" AND all:\"transformer\"",
+  "records_examined": 35
+ },
+ {
+  "new_unique_rate": 0.4545,
+  "new_unique_raw": 30,
+  "new_unique_relevant": 30,
+  "pass_type": "expansion_5",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"convolutional\" AND all:\"benchmark\"",
+  "records_examined": 66
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_5",
+  "query_or_method": "semanticscholar[http_429_after_backoff]:EEG decoding convolutional network benchmark",
+  "records_examined": 0
+ },
+ {
+  "new_unique_rate": 0.185,
+  "new_unique_raw": 99,
+  "new_unique_relevant": 37,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:pediatric EEG deep learning classification architecture comparison",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.225,
+  "new_unique_raw": 160,
+  "new_unique_relevant": 45,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:depth of anesthesia EEG deep neural network monitoring classification",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.15,
+  "new_unique_raw": 57,
+  "new_unique_relevant": 30,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:dataset size model capacity scaling deep learning EEG training data amount",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.145,
+  "new_unique_raw": 143,
+  "new_unique_relevant": 29,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:ERP speller brain computer interface convolutional neural network character recognition",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.14,
+  "new_unique_raw": 113,
+  "new_unique_relevant": 28,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:contrastive self-supervised pretraining versus supervised baseline EEG classification",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.12,
+  "new_unique_raw": 103,
+  "new_unique_relevant": 24,
+  "pass_type": "expansion_6",
+  "query_or_method": "openalex:deep learning does not outperform traditional machine learning EEG comparison negative result",
+  "records_examined": 200
+ },
+ {
+  "new_unique_rate": 0.06,
+  "new_unique_raw": 49,
+  "new_unique_relevant": 6,
+  "pass_type": "expansion_6",
+  "query_or_method": "europepmc:(EEG AND (pediatric OR children OR neonat*) AND (\"deep learning\" OR \"convolutional\")) AND (FIRST_PDATE:[2019-01-01 TO 2026-12-31])",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.1,
+  "new_unique_raw": 56,
+  "new_unique_relevant": 10,
+  "pass_type": "expansion_6",
+  "query_or_method": "europepmc:(EEG AND (anaesthesia OR anesthesia OR sedation OR \"depth of anesthesia\") AND (\"deep learning\" OR \"neural network\")) AND (FIRST_PDATE:[2019-01-01 TO 2026-12-31])",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.1,
+  "new_unique_raw": 29,
+  "new_unique_relevant": 10,
+  "pass_type": "expansion_6",
+  "query_or_method": "europepmc:(EEG AND (\"ablation study\" OR \"architecture comparison\" OR \"model comparison\") AND \"deep learning\") AND (FIRST_PDATE:[2019-01-01 TO 2026-12-31])",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.16,
+  "new_unique_raw": 34,
+  "new_unique_relevant": 16,
+  "pass_type": "expansion_6",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"foundation model\" AND all:\"scaling\"",
+  "records_examined": 100
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_6",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"graph transformer\"",
+  "records_examined": 6
+ },
+ {
+  "new_unique_rate": 0.0541,
+  "new_unique_raw": 8,
+  "new_unique_relevant": 2,
+  "pass_type": "expansion_6",
+  "query_or_method": "arxiv:all:\"EEG\" AND all:\"self-supervised\" AND all:\"benchmark\"",
+  "records_examined": 37
+ },
+ {
+  "new_unique_rate": 0.0,
+  "new_unique_raw": 0,
+  "new_unique_relevant": 0,
+  "pass_type": "expansion_6",
+  "query_or_method": "semanticscholar[http_429_after_backoff]:EEG graph neural network transformer decoding",
+  "records_examined": 0
+ }
+]

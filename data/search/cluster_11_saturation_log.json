@@ -1,0 +1,4308 @@
+{
+ "cluster_id": "cluster_11",
+ "consecutive_sub2pct_block_pairs": [
+  {
+   "blocks": [
+    65,
+    66
+   ],
+   "rates": [
+    0.0,
+    0.01
+   ],
+   "screened_from": 6401
+  },
+  {
+   "blocks": [
+    66,
+    67
+   ],
+   "rates": [
+    0.01,
+    0.0
+   ],
+   "screened_from": 6501
+  },
+  {
+   "blocks": [
+    75,
+    76
+   ],
+   "rates": [
+    0.01,
+    0.0
+   ],
+   "screened_from": 7401
+  },
+  {
+   "blocks": [
+    76,
+    77
+   ],
+   "rates": [
+    0.0,
+    0.0
+   ],
+   "screened_from": 7501
+  }
+ ],
+ "consecutive_sub2pct_block_pairs_frame3": [
+  {
+   "blocks": [
+    217,
+    218
+   ]
+  },
+  {
+   "blocks": [
+    244,
+    245
+   ]
+  }
+ ],
+ "consecutive_sub2pct_pass_pairs_frame3": [
+  {
+   "passes": [
+    "EEG EMG Foundation Challenge 2026",
+    "Hugging Face EEG foundation model pretra"
+   ]
+  },
+  {
+   "passes": [
+    "all:EEG AND all:\"cross-subject\" AND all:",
+    "EEG AND \"foundation model\" AND (\"linear "
+   ]
+  },
+  {
+   "passes": [
+    "(EEG OR MEG) AND benchmark AND \"statisti",
+    "(\"sleep staging\" OR \"sleep scoring\") AND"
+   ]
+  }
+ ],
+ "criterion": "<2% new unique in last 100",
+ "frame3_criterion_change_note": "Frame-3 inclusion criterion written explicitly (frame-1/2 text not persisted); per-pass rates in frames 1-2 and frame 3 are therefore not strictly comparable.",
+ "frame4": {
+  "failed_passes": [
+   {
+    "cumulative_unique": null,
+    "db": "SemanticScholar",
+    "detail": "noresp",
+    "frame": 4,
+    "pass_type": "keyword_s2",
+    "query_or_method": "EEG foundation model benchmark reproducibility",
+    "status": "failed"
+   },
+   {
+    "cumulative_unique": null,
+    "db": "SemanticScholar",
+    "detail": "noresp",
+    "frame": 4,
+    "pass_type": "keyword_s2",
+    "query_or_method": "brain-computer interface deep learning evaluation protocol cross-subject",
+    "status": "failed"
+   }
+  ],
+  "frame_rate": 0.0615,
+  "llm_screened": 502,
+  "new_unique_keys": 1130,
+  "pass_level_fire_observed": {
+   "consecutive": true,
+   "counts_toward_exit": false,
+   "fired_at_pass_level": true,
+   "floor_met_at_that_time": false,
+   "papers_with_complete_findings_when_observed": 120,
+   "reason": "observed before the 150-paper floor was met (consistent with the frame-2 convention); ordering-dependent: the terminal passes were neural-data-specific while ROUTE-2 passes earlier in the same frame yielded 0.50 and 0.20; per-frame budget prevents a post-floor re-test in this frame"
+  },
+  "records_examined": 1934,
+  "route1_only_diagnostic": "ROUTE-1 (neural-data) includes in frame 4: 10 of 1934 records (0.52%); diagnostic only, not the binding criterion",
+  "screened_in": 119,
+  "screened_in_route1": 10,
+  "screened_in_route2": 109,
+  "terminal_consecutive_sub2pct_passes": [
+   "motor imagery deep learning cross-session evaluation reproducibility open dataset",
+   "EEG dataset standardization BIDS deep learning reproducible pipeline",
+   "intracranial EEG neural decoding benchmark open-source",
+   "P300 ERP deep learning benchmark open datasets evaluation",
+   "all:EEG AND all:\"pretrained\" AND all:\"open-source\" AND all:weights",
+   "all:MEG AND all:decoding AND all:benchmark",
+   "(MEG OR magnetoencephalography) AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+   "EEG AND \"deep learning\" AND (\"baseline\" OR \"baselines\") AND (\"re-implementation\" OR reimplementation OR \"reproduced\")",
+   "brain-computer interface[tiab] AND open-source[tiab] AND deep learning[tiab]"
+  ],
+  "terminal_sub2pct_new": 1,
+  "terminal_sub2pct_records": 630
+ },
+ "frame5": {
+  "consecutive_sub2pct_block_pairs": [],
+  "counted_passes": 15,
+  "failed_passes": 3,
+  "floor_met": true,
+  "new_screened_in": 68,
+  "openalex_unavailable": {
+   "message_head": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request costs $0.001 but you only have $0.0005 remaining. Resets at midnight UTC. Need more? Add funds at https://openalex.org/pricing\",\"reason\":\"daily_budget\",\"retryAfter\":23963,\"costUsd\":0.001,\"dailyRemainingUsd\":0.0005,\"prepaidRe",
+   "observed_frame": 5,
+   "reason": "daily_budget",
+   "retry_after_s": 23963,
+   "status": 429
+  },
+  "papers_with_complete_findings": 200,
+  "pass_level_pairs_counted": false,
+  "pass_level_sub2pct_pairs_observed": [
+   [
+    "(EEG OR electroencephalography) AND \"deep learning\" AND (GitHub OR Zenodo) AND (\"pretrained\" OR checkpoint)",
+    "all:EEG AND all:\"foundation model\" AND all:reproduc*"
+   ],
+   [
+    "all:\"sleep staging\" AND all:benchmark AND all:\"deep learning\"",
+    "\"seizure detection\" AND \"deep learning\" AND (\"cross-patient\" OR \"patient-independent\") AND (benchmark OR reproducib*)"
+   ]
+  ],
+  "reason_not_counted": "each pair contains a pass with <100 records (15 and 16), so neither is a pair of 100-record passes; both pairs are ROUTE-1-only while every adjacent ROUTE-2 pass ran at 4-33%",
+  "records_examined": 969,
+  "route1_new": 12,
+  "route1_records": 625,
+  "route2_new": 56,
+  "route2_records": 344,
+  "route_counts": {
+   "1": 7,
+   "2": 61
+  },
+  "trailing_100_note": "trailing 100 records = tail of ROUTE-1 passes 13-15 (0 new); not a 100-record pass pair and preceded by ROUTE-2 blocks at 0.03-0.13, so not counted as a fire",
+  "trailing_100_rate": 0.0
+ },
+ "frame6": {
+  "consecutive_sub2pct_block_pairs": [
+   [
+    284,
+    285
+   ],
+   [
+    287,
+    288
+   ],
+   [
+    288,
+    289
+   ],
+   [
+    289,
+    290
+   ]
+  ],
+  "counted_passes": 20,
+  "failed_passes": 0,
+  "floor_met": true,
+  "new_screened_in": 71,
+  "openalex_unavailable": {
+   "body_head": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request costs $0.001 but you only have $0.0005 remaining. Resets at midnight UTC. Need more? Add funds at https://openalex.org/pricing\",\"reason\":\"daily_budget\",\"retryAfter\":22441,\"costUsd\":0.001,\"dailyRemainingUsd\":0.0005,\"prepaidRe",
+   "count": null,
+   "status": 429,
+   "time_utc": "2026-11-28T17:45:59Z"
+  },
+  "papers_with_complete_findings": 240,
+  "pass_level_sub2pct_pairs_both_ge100": [],
+  "records_examined": 1610,
+  "route1_pass_new": 14,
+  "route1_pass_records": 1129,
+  "route2_pass_new": 57,
+  "route2_pass_records": 481,
+  "route_counts": {
+   "1": 10,
+   "2": 61
+  },
+  "semantic_scholar": {
+   "body_head": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-k",
+   "status": 429,
+   "time_utc": "2026-11-28T17:45:59Z"
+  },
+  "verdict": "Not fired. Rolling-100 blocks 277-293 = 0.01,0.27,0.01,0.03,0.11,0.01,0.08,0.01,0.0,0.04,0.01,0.0,0.01,0.0,0.08,0.04,0.0. Sub-2% consecutive block pairs (284,285) and (287-290) occurred inside ROUTE-1 query stretches and were broken by the next ROUTE-2 passes (blocks 291-292 at 0.08 and 0.04); no pair of consecutive >=100-record passes was below 2%. ROUTE-1 passes yielded 1.0% overall; ROUTE-2 passes 4-27%. Under the binding ROUTE-1 OR ROUTE-2 criterion the cluster is not saturated; bounding ROUTE 2 remains a coordinator decision."
+ },
+ "last_100_rate": 0.04,
+ "last_pass_rates": {
+  "EuropePMC:\"machine learning\" AND (neuroimaging OR MRI) AND (\"data leak": 0.04,
+  "EuropePMC:EEG AND \"deep learning\" AND (\"hyperparameter\" OR \"hyper-para": 0.0,
+  "PubMed:EEG[tiab] AND transformer[tiab] AND (cross-subject[tiab] OR ": 0.0,
+  "arXiv export API:all:\"motor imagery\" AND all:\"deep learning\" AND all:dataset": 0.0167,
+  "arXiv export API:all:\"statistical significance\" AND all:\"machine learning\" AN": 0.08
+ },
+ "pass_level_criterion_observed": {
+  "consecutive": true,
+  "fired_at_pass_level": true,
+  "floor_met_at_that_time": false,
+  "papers_with_complete_findings_when_observed": 40,
+  "passes": [
+   "snowball_round_2_backward (0.52%)",
+   "snowball_round_2_forward (1.95%)"
+  ]
+ },
+ "passes": [
+  {
+   "cumulative_screened_in": 149,
+   "cumulative_unique": 1875,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0795,
+   "new_unique_relevant": 149,
+   "pass_type": "corpus_rescreen",
+   "previously_seen": 0,
+   "query_or_method": "anchor forward corpus (1938, all provisional clusters)",
+   "records_examined": 1875,
+   "rule_prefilter_excluded": 116
+  },
+  {
+   "cumulative_screened_in": 163,
+   "cumulative_unique": 2111,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0593,
+   "new_unique_relevant": 14,
+   "pass_type": "corpus_rescreen",
+   "previously_seen": 0,
+   "query_or_method": "anchor backward corpus (256)",
+   "records_examined": 236,
+   "rule_prefilter_excluded": 24
+  },
+  {
+   "cumulative_screened_in": 181,
+   "cumulative_unique": 2181,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1895,
+   "new_unique_relevant": 18,
+   "pass_type": "keyword",
+   "previously_seen": 25,
+   "query_or_method": "EEG deep learning reproducibility",
+   "records_examined": 95,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 223,
+   "cumulative_unique": 2263,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.4242,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "previously_seen": 17,
+   "query_or_method": "EEG benchmark open science reproducibility",
+   "records_examined": 99,
+   "rule_prefilter_excluded": 6
+  },
+  {
+   "cumulative_screened_in": 247,
+   "cumulative_unique": 2342,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.2474,
+   "new_unique_relevant": 24,
+   "pass_type": "keyword",
+   "previously_seen": 18,
+   "query_or_method": "MOABB benchmark brain-computer interface",
+   "records_examined": 97,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 266,
+   "cumulative_unique": 2410,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.2043,
+   "new_unique_relevant": 19,
+   "pass_type": "keyword",
+   "previously_seen": 25,
+   "query_or_method": "EEG data leakage cross-validation deep learning",
+   "records_examined": 93,
+   "rule_prefilter_excluded": 4
+  },
+  {
+   "cumulative_screened_in": 291,
+   "cumulative_unique": 2495,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.2577,
+   "new_unique_relevant": 25,
+   "pass_type": "keyword",
+   "previously_seen": 12,
+   "query_or_method": "EEG foundation model benchmark evaluation",
+   "records_examined": 97,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 295,
+   "cumulative_unique": 2564,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0421,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 26,
+   "query_or_method": "EEG deep learning hyperparameter random seed variance",
+   "records_examined": 95,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 307,
+   "cumulative_unique": 2644,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1212,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "previously_seen": 19,
+   "query_or_method": "EEG machine learning reporting guidelines checklist",
+   "records_examined": 99,
+   "rule_prefilter_excluded": 22
+  },
+  {
+   "cumulative_screened_in": 318,
+   "cumulative_unique": 2691,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1447,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "previously_seen": 29,
+   "query_or_method": "braindecode deep learning EEG toolbox",
+   "records_examined": 76,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 322,
+   "cumulative_unique": 2736,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0426,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 49,
+   "query_or_method": "EEG pretrained model open weights code release",
+   "records_examined": 94,
+   "rule_prefilter_excluded": 5
+  },
+  {
+   "cumulative_screened_in": 324,
+   "cumulative_unique": 2815,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0206,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 18,
+   "query_or_method": "brain-computer interface replication deep learning re-implementation",
+   "records_examined": 97,
+   "rule_prefilter_excluded": 3
+  },
+  {
+   "cumulative_screened_in": 326,
+   "cumulative_unique": 2863,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0211,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 47,
+   "query_or_method": "Open EEG Bench foundation models fine-tuning",
+   "records_examined": 95,
+   "rule_prefilter_excluded": 13
+  },
+  {
+   "cumulative_screened_in": 326,
+   "cumulative_unique": 2922,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 2,
+   "query_or_method": "Benchopt benchmark reproducible optimization",
+   "records_examined": 61,
+   "rule_prefilter_excluded": 49
+  },
+  {
+   "cumulative_screened_in": 337,
+   "cumulative_unique": 2989,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1236,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "previously_seen": 22,
+   "query_or_method": "EEG deep learning overestimated accuracy inflated results",
+   "records_examined": 89,
+   "rule_prefilter_excluded": 7
+  },
+  {
+   "cumulative_screened_in": 345,
+   "cumulative_unique": 3052,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0833,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "previously_seen": 33,
+   "query_or_method": "EEG classification subject-independent evaluation pitfalls",
+   "records_examined": 96,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 352,
+   "cumulative_unique": 3098,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0753,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "previously_seen": 47,
+   "query_or_method": "EEG deep learning baseline comparison fair evaluation",
+   "records_examined": 93,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 362,
+   "cumulative_unique": 3181,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1031,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "previously_seen": 14,
+   "query_or_method": "EEG decoding statistical significance multiple comparisons chance level",
+   "records_examined": 97,
+   "rule_prefilter_excluded": 1
+  },
+  {
+   "cumulative_screened_in": 362,
+   "cumulative_unique": 3271,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 8,
+   "query_or_method": "neuroimaging deep learning reproducibility code availability",
+   "records_examined": 98,
+   "rule_prefilter_excluded": 10
+  },
+  {
+   "cumulative_screened_in": 366,
+   "cumulative_unique": 3341,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0404,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 29,
+   "query_or_method": "EEG AND \"deep learning\" AND (reproducibility OR replicability)",
+   "records_examined": 99,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 370,
+   "cumulative_unique": 3401,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0417,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 36,
+   "query_or_method": "EEG AND (\"data leakage\" OR \"information leakage\") AND classification",
+   "records_examined": 96,
+   "rule_prefilter_excluded": 1
+  },
+  {
+   "cumulative_screened_in": 372,
+   "cumulative_unique": 3476,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0202,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 24,
+   "query_or_method": "EEG AND \"deep learning\" AND (checklist OR \"reporting guidelines\")",
+   "records_examined": 99,
+   "rule_prefilter_excluded": 13
+  },
+  {
+   "cumulative_screened_in": 379,
+   "cumulative_unique": 3550,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "previously_seen": 26,
+   "query_or_method": "EEG AND benchmark AND (\"open source\" OR \"open-source\") AND decoding",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 380,
+   "cumulative_unique": 3613,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0101,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 36,
+   "query_or_method": "\"brain-computer interface\" AND reproducibility AND \"machine learning\"",
+   "records_examined": 99,
+   "rule_prefilter_excluded": 6
+  },
+  {
+   "cumulative_screened_in": 381,
+   "cumulative_unique": 3683,
+   "db": "EuropePMC",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0106,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 24,
+   "query_or_method": "EEG AND \"foundation model\" AND benchmark",
+   "records_examined": 94,
+   "rule_prefilter_excluded": 30
+  },
+  {
+   "cumulative_screened_in": 385,
+   "cumulative_unique": 3713,
+   "db": "PubMed",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0714,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 26,
+   "query_or_method": "EEG[tiab] AND deep learning[tiab] AND (reproducib*[tiab] OR replicab*[tiab])",
+   "records_examined": 56,
+   "rule_prefilter_excluded": 4
+  },
+  {
+   "cumulative_screened_in": 386,
+   "cumulative_unique": 3774,
+   "db": "PubMed",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "EEG[tiab] AND (data leakage[tiab] OR cross-validation[tiab]) AND deep learning[tiab]",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 7
+  },
+  {
+   "cumulative_screened_in": 389,
+   "cumulative_unique": 3832,
+   "db": "PubMed",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "previously_seen": 42,
+   "query_or_method": "EEG[tiab] AND benchmark*[tiab] AND deep learning[tiab]",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 391,
+   "cumulative_unique": 3883,
+   "db": "PubMed",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0286,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 19,
+   "query_or_method": "brain-computer interface[tiab] AND reproducib*[tiab]",
+   "records_examined": 70,
+   "rule_prefilter_excluded": 14
+  },
+  {
+   "cumulative_screened_in": 394,
+   "cumulative_unique": 3958,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0361,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_venue",
+   "previously_seen": 8,
+   "query_or_method": "EEG benchmark reproducibility evaluation [venue=NeurIPS]",
+   "records_examined": 83,
+   "rule_prefilter_excluded": 25
+  },
+  {
+   "cumulative_screened_in": 395,
+   "cumulative_unique": 4020,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0152,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_venue",
+   "previously_seen": 4,
+   "query_or_method": "EEG benchmark reproducibility evaluation [venue=ICLR]",
+   "records_examined": 66,
+   "rule_prefilter_excluded": 31
+  },
+  {
+   "cumulative_screened_in": 395,
+   "cumulative_unique": 4060,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_venue",
+   "previously_seen": 2,
+   "query_or_method": "EEG benchmark reproducibility evaluation [venue=ICML]",
+   "records_examined": 42,
+   "rule_prefilter_excluded": 19
+  },
+  {
+   "cumulative_screened_in": 396,
+   "cumulative_unique": 4077,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0588,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_venue",
+   "previously_seen": 0,
+   "query_or_method": "EEG benchmark reproducibility evaluation [venue=AAAI]",
+   "records_examined": 17,
+   "rule_prefilter_excluded": 6
+  },
+  {
+   "cumulative_screened_in": 397,
+   "cumulative_unique": 4093,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0526,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_venue",
+   "previously_seen": 3,
+   "query_or_method": "EEG deep learning reproducibility benchmark open-source evaluation [venue=TNSRE]",
+   "records_examined": 19,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 397,
+   "cumulative_unique": 4100,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_venue",
+   "previously_seen": 1,
+   "query_or_method": "EEG deep learning reproducibility benchmark open-source evaluation [venue=TBME]",
+   "records_examined": 8,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 399,
+   "cumulative_unique": 4147,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0294,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword_venue",
+   "previously_seen": 21,
+   "query_or_method": "EEG deep learning reproducibility benchmark open-source evaluation [venue=JNE]",
+   "records_examined": 68,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 407,
+   "cumulative_unique": 4212,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 35,
+   "query_or_method": "EEG reproducibility deep learning",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 409,
+   "cumulative_unique": 4229,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 83,
+   "query_or_method": "EEG foundation model benchmark",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 416,
+   "cumulative_unique": 4282,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 47,
+   "query_or_method": "EEG data leakage evaluation",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 3
+  },
+  {
+   "cumulative_screened_in": 419,
+   "cumulative_unique": 4326,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 56,
+   "query_or_method": "EEG foundation models linear probing random initialization",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 10
+  },
+  {
+   "cumulative_screened_in": 422,
+   "cumulative_unique": 4409,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 17,
+   "query_or_method": "brain-computer interface benchmark open-source library",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 49
+  },
+  {
+   "cumulative_screened_in": 425,
+   "cumulative_unique": 4443,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 66,
+   "query_or_method": "EEG pretraining evaluation subject split",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 3
+  },
+  {
+   "cumulative_screened_in": 431,
+   "cumulative_unique": 4487,
+   "db": "OpenAlex[arXiv]",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword_arxiv_via_openalex",
+   "previously_seen": 56,
+   "query_or_method": "EEG decoding hyperparameter seed variance benchmark",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 4
+  },
+  {
+   "cumulative_screened_in": 431,
+   "cumulative_unique": 4487,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "required_coverage_lookup",
+   "previously_seen": 1,
+   "query_or_method": "doi:10.5281/zenodo.19698863",
+   "records_examined": 1,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 541,
+   "cumulative_unique": 7529,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0342,
+   "new_unique_relevant": 110,
+   "pass_type": "snowball_round_1_backward",
+   "previously_seen": 178,
+   "query_or_method": "backward refs of top-50 seeds",
+   "records_examined": 3220,
+   "rule_prefilter_excluded": 679
+  },
+  {
+   "cumulative_screened_in": 745,
+   "cumulative_unique": 10877,
+   "db": "OpenAlex",
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 204,
+   "pass_type": "snowball_round_1_forward",
+   "previously_seen": 728,
+   "query_or_method": "forward citers (top-100 by citations per seed) of top-50 seeds",
+   "records_examined": 4076,
+   "rule_prefilter_excluded": 369
+  },
+  {
+   "cumulative_screened_in": 752,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0745,
+   "new_unique_relevant": 7,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 53,
+   "query_or_method": "EEG foundation model weights license release",
+   "records_examined": 94,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 756,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0404,
+   "new_unique_relevant": 4,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 47,
+   "query_or_method": "EEG deep learning preprint peer review reporting practice",
+   "records_examined": 99,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 759,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0316,
+   "new_unique_relevant": 3,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 63,
+   "query_or_method": "EEG deep learning benchmark multiple datasets statistical comparison correction",
+   "records_examined": 95,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 760,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0103,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "neural network training variability random seeds EEG classification",
+   "records_examined": 97,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 760,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 54,
+   "query_or_method": "EEG Foundation Challenge 2025 cross-task cross-subject",
+   "records_examined": 96,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 761,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0196,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 33,
+   "query_or_method": "BEETL benchmark transfer learning EEG competition",
+   "records_examined": 51,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 761,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 23,
+   "query_or_method": "NeuralBench neural decoding benchmark",
+   "records_examined": 24,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 762,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0104,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "MNE-Python open-source MEG EEG analysis software",
+   "records_examined": 96,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 768,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0652,
+   "new_unique_relevant": 6,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 49,
+   "query_or_method": "failure to replicate EEG decoding deep learning results",
+   "records_examined": 92,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 771,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.039,
+   "new_unique_relevant": 3,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 8,
+   "query_or_method": "EEG deep learning reproducibility crisis critique",
+   "records_examined": 77,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 772,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0625,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 3,
+   "query_or_method": "EEG model card datasheet documentation transparency",
+   "records_examined": 16,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 773,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0102,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 52,
+   "query_or_method": "EEG self-supervised pretraining ablation no pretraining baseline",
+   "records_examined": 98,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 791,
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword_arxiv_retry",
+   "previously_seen": 31,
+   "query_or_method": "all:EEG AND all:reproducibility",
+   "records_examined": 100,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 793,
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.1429,
+   "new_unique_relevant": 2,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword_arxiv_retry",
+   "previously_seen": 8,
+   "query_or_method": "all:EEG AND all:\"data leakage\"",
+   "records_examined": 14,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 800,
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0824,
+   "new_unique_relevant": 7,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword_arxiv_retry",
+   "previously_seen": 56,
+   "query_or_method": "all:EEG AND all:benchmark AND all:\"foundation model\"",
+   "records_examined": 85,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 800,
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword_arxiv_retry",
+   "previously_seen": 18,
+   "query_or_method": "all:EEG AND all:\"linear probing\"",
+   "records_examined": 26,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 800,
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword_arxiv_retry",
+   "previously_seen": 2,
+   "query_or_method": "all:EEG AND all:\"random initialization\" AND all:pretraining",
+   "records_examined": 3,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 803,
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0306,
+   "new_unique_relevant": 3,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 54,
+   "query_or_method": "EEG AND (\"code availability\" OR \"publicly available code\" OR github) AND \"deep learning\" AND (reproducib* OR replicat*)",
+   "records_examined": 98,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 804,
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0106,
+   "new_unique_relevant": 1,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 71,
+   "query_or_method": "EEG AND \"foundation model\" AND (licence OR license OR \"open weights\" OR \"model weights\")",
+   "records_examined": 94,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 804,
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "keyword",
+   "previously_seen": 63,
+   "query_or_method": "EEG AND \"deep learning\" AND (\"random seed\" OR \"random seeds\" OR \"hyperparameter tuning\") AND variance",
+   "records_examined": 99,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 818,
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0052,
+   "new_unique_relevant": 14,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "snowball_round_2_backward",
+   "previously_seen": 492,
+   "query_or_method": "backward refs of top-50 unused seeds (round 2)",
+   "records_examined": 2713,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 905,
+   "cumulative_unique": 17257,
+   "db": "OpenAlex",
+   "frame": 2,
+   "llm_screen_failed": null,
+   "new_unique_rate": 0.0195,
+   "new_unique_relevant": 87,
+   "note": "counts as printed by the frame-2 run before a kernel reset; prefilter-excluded and per-pass cumulative-unique values were not printed and are not reconstructed",
+   "pass_type": "snowball_round_2_forward",
+   "previously_seen": 980,
+   "query_or_method": "forward citers (top-100 by citations per seed) of top-50 unused seeds (round 2)",
+   "records_examined": 4451,
+   "rule_prefilter_excluded": null
+  },
+  {
+   "cumulative_screened_in": 905,
+   "cumulative_unique": 17220,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "required_coverage_forward",
+   "previously_seen": 2,
+   "query_or_method": "forward citations of Open EEG Bench (cites:W7155199211)",
+   "records_examined": 2,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 906,
+   "cumulative_unique": 17274,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 46,
+   "query_or_method": "EEG EMG Foundation Challenge 2026",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 11
+  },
+  {
+   "cumulative_screened_in": 906,
+   "cumulative_unique": 17336,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 38,
+   "query_or_method": "Hugging Face EEG foundation model pretrained weights",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 35
+  },
+  {
+   "cumulative_screened_in": 910,
+   "cumulative_unique": 17355,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 81,
+   "query_or_method": "EEG foundation model open-source pretrained checkpoints reproducibility",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 912,
+   "cumulative_unique": 17399,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 56,
+   "query_or_method": "EEG decoding permutation test chance level classification accuracy small sample",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 1
+  },
+  {
+   "cumulative_screened_in": 918,
+   "cumulative_unique": 17460,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "sleep staging deep learning reproducibility benchmark open-source",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 5
+  },
+  {
+   "cumulative_screened_in": 931,
+   "cumulative_unique": 17521,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.13,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "seizure detection deep learning benchmark reproducible evaluation",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 6
+  },
+  {
+   "cumulative_screened_in": 936,
+   "cumulative_unique": 17571,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "previously_seen": 50,
+   "query_or_method": "EEG emotion recognition subject-independent leave-one-subject-out evaluation leakage",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 7
+  },
+  {
+   "cumulative_screened_in": 943,
+   "cumulative_unique": 17602,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "previously_seen": 69,
+   "query_or_method": "MEG decoding deep learning benchmark reproducible",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 7
+  },
+  {
+   "cumulative_screened_in": 992,
+   "cumulative_unique": 17690,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.49,
+   "new_unique_relevant": 49,
+   "pass_type": "keyword",
+   "previously_seen": 12,
+   "query_or_method": "machine learning reproducibility checklist NeurIPS",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 17
+  },
+  {
+   "cumulative_screened_in": 993,
+   "cumulative_unique": 17720,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 70,
+   "query_or_method": "EEG deep learning code availability systematic review reporting quality",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 17
+  },
+  {
+   "cumulative_screened_in": 995,
+   "cumulative_unique": 17728,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 92,
+   "query_or_method": "EEG foundation model linear probing fine-tuning benchmark baselines",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 1
+  },
+  {
+   "cumulative_screened_in": 998,
+   "cumulative_unique": 17806,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "previously_seen": 22,
+   "query_or_method": "brain decoding benchmark open dataset leaderboard",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 46
+  },
+  {
+   "cumulative_screened_in": 1000,
+   "cumulative_unique": 17854,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 52,
+   "query_or_method": "EEG classifier comparison statistical test critical difference multiple datasets",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 5
+  },
+  {
+   "cumulative_screened_in": 1000,
+   "cumulative_unique": 17867,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 87,
+   "query_or_method": "EEG deep learning random seeds variance reported results",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1006,
+   "cumulative_unique": 17880,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "previously_seen": 87,
+   "query_or_method": "EEG transfer learning benchmark cross-dataset evaluation protocol",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1007,
+   "cumulative_unique": 17931,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 49,
+   "query_or_method": "brain-computer interface deep learning open-source code GitHub available",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 19
+  },
+  {
+   "cumulative_screened_in": 1009,
+   "cumulative_unique": 17958,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 73,
+   "query_or_method": "EEG pathology detection TUH abnormal deep learning benchmark",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 1009,
+   "cumulative_unique": 17967,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 91,
+   "query_or_method": "EEG foundation model negative results pretraining does not help",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 3
+  },
+  {
+   "cumulative_screened_in": 1014,
+   "cumulative_unique": 18000,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "previously_seen": 67,
+   "query_or_method": "EEG data leakage window overlap segment-level split inflated accuracy",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 1022,
+   "cumulative_unique": 18069,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "previously_seen": 31,
+   "query_or_method": "replicability neuroimaging machine learning prediction sample size",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 41
+  },
+  {
+   "cumulative_screened_in": 1024,
+   "cumulative_unique": 18121,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 48,
+   "query_or_method": "auditory attention decoding EEG evaluation pitfalls trial split",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 27
+  },
+  {
+   "cumulative_screened_in": 1028,
+   "cumulative_unique": 18154,
+   "db": "OpenAlex",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "previously_seen": 67,
+   "query_or_method": "EEG speech decoding reproducibility evaluation",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 1
+  },
+  {
+   "cumulative_screened_in": 1029,
+   "cumulative_unique": 18156,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 2,
+   "query_or_method": "all:EEG AND all:\"open-source\" AND all:library AND all:\"deep learning\"",
+   "records_examined": 4,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1040,
+   "cumulative_unique": 18210,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1222,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 36,
+   "query_or_method": "all:EEG AND all:benchmark AND all:\"deep learning\"",
+   "records_examined": 90,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1040,
+   "cumulative_unique": 18210,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 0,
+   "query_or_method": "all:\"brain-computer interface\" AND all:benchmark AND all:reproducib*",
+   "records_examined": 0,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1040,
+   "cumulative_unique": 18218,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 31,
+   "query_or_method": "all:EEG AND all:\"foundation models\" AND all:\"fine-tuning\" AND all:evaluation",
+   "records_examined": 39,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1046,
+   "cumulative_unique": 18278,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0667,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 30,
+   "query_or_method": "all:EEG AND all:\"leave-one-subject-out\"",
+   "records_examined": 90,
+   "rule_prefilter_excluded": 2
+  },
+  {
+   "cumulative_screened_in": 1047,
+   "cumulative_unique": 18302,
+   "db": "arXiv export API",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0179,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 32,
+   "query_or_method": "all:EEG AND all:\"cross-subject\" AND all:benchmark",
+   "records_examined": 56,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1047,
+   "cumulative_unique": 18318,
+   "db": "EuropePMC",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 84,
+   "query_or_method": "EEG AND \"foundation model\" AND (\"linear probing\" OR \"fine-tuning\")",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 5
+  },
+  {
+   "cumulative_screened_in": 1049,
+   "cumulative_unique": 18344,
+   "db": "EuropePMC",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 74,
+   "query_or_method": "EEG AND \"deep learning\" AND (\"leave-one-subject-out\" OR \"subject-independent\") AND (reproducib* OR \"open source\")",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 5
+  },
+  {
+   "cumulative_screened_in": 1050,
+   "cumulative_unique": 18380,
+   "db": "EuropePMC",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 64,
+   "query_or_method": "(EEG OR MEG) AND benchmark AND \"statistical significance\" AND \"deep learning\"",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 7
+  },
+  {
+   "cumulative_screened_in": 1051,
+   "cumulative_unique": 18433,
+   "db": "EuropePMC",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "previously_seen": 47,
+   "query_or_method": "(\"sleep staging\" OR \"sleep scoring\") AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 1051,
+   "cumulative_unique": 18439,
+   "db": "PubMed",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 18,
+   "query_or_method": "EEG[tiab] AND foundation model[tiab]",
+   "records_examined": 24,
+   "rule_prefilter_excluded": 0
+  },
+  {
+   "cumulative_screened_in": 1053,
+   "cumulative_unique": 18454,
+   "db": "PubMed",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0465,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "previously_seen": 28,
+   "query_or_method": "EEG[tiab] AND open source[tiab] AND deep learning[tiab]",
+   "records_examined": 43,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 1053,
+   "cumulative_unique": 18458,
+   "db": "PubMed",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "previously_seen": 29,
+   "query_or_method": "EEG[tiab] AND deep learning[tiab] AND leakage[tiab]",
+   "records_examined": 33,
+   "rule_prefilter_excluded": 3
+  },
+  {
+   "cumulative_screened_in": 1065,
+   "cumulative_unique": 18540,
+   "db": "SemanticScholar",
+   "frame": 3,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword_s2",
+   "previously_seen": 18,
+   "query_or_method": "EEG deep learning open-source code release reproducible",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 8
+  },
+  {
+   "cumulative_screened_in": 1067,
+   "cumulative_unique": 18602,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 20,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 38,
+   "query_or_method": "EEG deep learning reporting quality TRIPOD prediction model",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 40,
+   "to_screen": 22,
+   "total_hits": 702
+  },
+  {
+   "cumulative_screened_in": 1068,
+   "cumulative_unique": 18674,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 9,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 28,
+   "query_or_method": "EEG large brain model pretrained open-source release licence",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 62,
+   "to_screen": 10,
+   "total_hits": 101
+  },
+  {
+   "cumulative_screened_in": 1079,
+   "cumulative_unique": 18763,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 18,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 11,
+   "query_or_method": "deep learning random seed sensitivity performance variance reporting",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 60,
+   "to_screen": 29,
+   "total_hits": 69799
+  },
+  {
+   "cumulative_screened_in": 1087,
+   "cumulative_unique": 18858,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 66,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 5,
+   "query_or_method": "hyperparameter tuning budget fair comparison baselines deep learning",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 21,
+   "to_screen": 74,
+   "total_hits": 25784
+  },
+  {
+   "cumulative_screened_in": 1088,
+   "cumulative_unique": 18861,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 1,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 1,
+   "query_or_method": "EEGNet ShallowConvNet baseline reimplementation comparison",
+   "records_examined": 4,
+   "rule_prefilter_excluded": 1,
+   "to_screen": 2,
+   "total_hits": 4
+  },
+  {
+   "cumulative_screened_in": 1089,
+   "cumulative_unique": 18884,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 19,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 77,
+   "query_or_method": "simple baseline outperforms deep learning EEG classification",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 3,
+   "to_screen": 20,
+   "total_hits": 12063
+  },
+  {
+   "cumulative_screened_in": 1095,
+   "cumulative_unique": 18984,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 11,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 0,
+   "query_or_method": "statistical comparison of classifiers over multiple data sets Bayesian",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 83,
+   "to_screen": 17,
+   "total_hits": 211229
+  },
+  {
+   "cumulative_screened_in": 1096,
+   "cumulative_unique": 19021,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 11,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 63,
+   "query_or_method": "EEG deep learning library PyTorch open-source toolbox benchmark models",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 25,
+   "to_screen": 12,
+   "total_hits": 272
+  },
+  {
+   "cumulative_screened_in": 1099,
+   "cumulative_unique": 19080,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 21,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_route1": 3,
+   "pass_type": "keyword",
+   "previously_seen": 41,
+   "query_or_method": "reproduction study EEG classification paper results could not be reproduced",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 35,
+   "to_screen": 24,
+   "total_hits": 3690
+  },
+  {
+   "cumulative_screened_in": 1101,
+   "cumulative_unique": 19159,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 12,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 21,
+   "query_or_method": "EEG foundation models critique overestimated evaluation",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 65,
+   "to_screen": 14,
+   "total_hits": 693
+  },
+  {
+   "cumulative_screened_in": 1109,
+   "cumulative_unique": 19239,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 18,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 20,
+   "query_or_method": "preprint arXiv machine learning peer review reproducibility conference",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 54,
+   "to_screen": 26,
+   "total_hits": 25309
+  },
+  {
+   "cumulative_screened_in": 1159,
+   "cumulative_unique": 19309,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 6,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 50,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 30,
+   "query_or_method": "leakage reproducibility crisis machine learning based science",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 14,
+   "to_screen": 56,
+   "total_hits": 8731
+  },
+  {
+   "cumulative_screened_in": 1179,
+   "cumulative_unique": 19405,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 25,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 20,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword_page2",
+   "previously_seen": 4,
+   "query_or_method": "machine learning reproducibility checklist NeurIPS [page 2]",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 51,
+   "to_screen": 45,
+   "total_hits": 8317
+  },
+  {
+   "cumulative_screened_in": 1183,
+   "cumulative_unique": 19471,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 36,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword_page2",
+   "previously_seen": 34,
+   "query_or_method": "seizure detection deep learning benchmark reproducible evaluation [page 2]",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 26,
+   "to_screen": 40,
+   "total_hits": 4253
+  },
+  {
+   "cumulative_screened_in": 1183,
+   "cumulative_unique": 19502,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 25,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 69,
+   "query_or_method": "motor imagery deep learning cross-session evaluation reproducibility open dataset",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 6,
+   "to_screen": 25,
+   "total_hits": 2123
+  },
+  {
+   "cumulative_screened_in": 1183,
+   "cumulative_unique": 19520,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 7,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 82,
+   "query_or_method": "EEG dataset standardization BIDS deep learning reproducible pipeline",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 11,
+   "to_screen": 7,
+   "total_hits": 502
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19545,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 18,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "pass_type": "keyword",
+   "previously_seen": 75,
+   "query_or_method": "intracranial EEG neural decoding benchmark open-source",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 6,
+   "to_screen": 19,
+   "total_hits": 1085
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19578,
+   "db": "OpenAlex",
+   "frame": 4,
+   "llm_screened_out": 17,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 67,
+   "query_or_method": "P300 ERP deep learning benchmark open datasets evaluation",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 16,
+   "to_screen": 17,
+   "total_hits": 733
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19578,
+   "db": "arXiv export API",
+   "frame": 4,
+   "llm_screened_out": 0,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword_arxiv_page2",
+   "previously_seen": 0,
+   "query_or_method": "all:EEG AND all:benchmark AND all:\"deep learning\" [page 2]",
+   "records_examined": 0,
+   "rule_prefilter_excluded": 0,
+   "to_screen": 0,
+   "total_hits": 90
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19578,
+   "db": "arXiv export API",
+   "frame": 4,
+   "llm_screened_out": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 1,
+   "query_or_method": "all:EEG AND all:\"pretrained\" AND all:\"open-source\" AND all:weights",
+   "records_examined": 1,
+   "rule_prefilter_excluded": 0,
+   "to_screen": 0,
+   "total_hits": 1
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19585,
+   "db": "arXiv export API",
+   "frame": 4,
+   "llm_screened_out": 6,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword_arxiv",
+   "previously_seen": 12,
+   "query_or_method": "all:MEG AND all:decoding AND all:benchmark",
+   "records_examined": 19,
+   "rule_prefilter_excluded": 1,
+   "to_screen": 6,
+   "total_hits": 19
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19633,
+   "db": "EuropePMC",
+   "frame": 4,
+   "llm_screened_out": 21,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 52,
+   "query_or_method": "(MEG OR magnetoencephalography) AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 27,
+   "to_screen": 21,
+   "total_hits": 1095
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19670,
+   "db": "EuropePMC",
+   "frame": 4,
+   "llm_screened_out": 16,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 63,
+   "query_or_method": "EEG AND \"deep learning\" AND (\"baseline\" OR \"baselines\") AND (\"re-implementation\" OR reimplementation OR \"reproduced\")",
+   "records_examined": 100,
+   "rule_prefilter_excluded": 21,
+   "to_screen": 16,
+   "total_hits": 487
+  },
+  {
+   "cumulative_screened_in": 1184,
+   "cumulative_unique": 19670,
+   "db": "PubMed",
+   "frame": 4,
+   "llm_screened_out": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "pass_type": "keyword",
+   "previously_seen": 10,
+   "query_or_method": "brain-computer interface[tiab] AND open-source[tiab] AND deep learning[tiab]",
+   "records_examined": 10,
+   "rule_prefilter_excluded": 0,
+   "to_screen": 0,
+   "total_hits": 10
+  },
+  {
+   "cumulative_unique": null,
+   "db": "SemanticScholar",
+   "detail": "noresp",
+   "frame": 4,
+   "pass_type": "keyword_s2",
+   "query_or_method": "EEG foundation model benchmark reproducibility",
+   "status": "failed"
+  },
+  {
+   "cumulative_unique": null,
+   "db": "SemanticScholar",
+   "detail": "noresp",
+   "frame": 4,
+   "pass_type": "keyword_s2",
+   "query_or_method": "brain-computer interface deep learning evaluation protocol cross-subject",
+   "status": "failed"
+  },
+  {
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 5,
+   "llm_screened": 29,
+   "new_relevant_routes": {
+    "1": 4,
+    "2": 3
+   },
+   "new_unique_keys": 37,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "prefilter_kept": 29,
+   "query_or_method": "EEG classification nested cross-validation hyperparameter selection test set",
+   "records_examined": 100,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "frame": 5,
+   "llm_screened": 37,
+   "new_relevant_routes": {
+    "2": 33
+   },
+   "new_unique_keys": 85,
+   "new_unique_rate": 0.33,
+   "new_unique_relevant": 33,
+   "pass_type": "keyword",
+   "prefilter_kept": 37,
+   "query_or_method": "deep learning nondeterminism GPU reproducibility of training results",
+   "records_examined": 100,
+   "route_tag": 2
+  },
+  {
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 5,
+   "llm_screened": 16,
+   "new_relevant_routes": {},
+   "new_unique_keys": 53,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 16,
+   "query_or_method": "(EEG OR electroencephalography) AND \"deep learning\" AND (GitHub OR Zenodo) AND (\"pretrained\" OR checkpoint)",
+   "records_examined": 100,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 5,
+   "llm_screened": 0,
+   "new_relevant_routes": {},
+   "new_unique_keys": 1,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 0,
+   "query_or_method": "all:EEG AND all:\"foundation model\" AND all:reproduc*",
+   "records_examined": 15,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "PubMed",
+   "frame": 5,
+   "llm_screened": 21,
+   "new_relevant_routes": {
+    "1": 2
+   },
+   "new_unique_keys": 51,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "prefilter_kept": 21,
+   "query_or_method": "EEG[tiab] AND machine learning[tiab] AND (reporting[tiab] OR guideline*[tiab] OR checklist[tiab])",
+   "records_examined": 100,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "detail": "OpenAlex 429",
+   "frame": 5,
+   "query_or_method": "benchmark lottery dataset selection changes model ranking machine learning",
+   "status": "failed"
+  },
+  {
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "detail": "OpenAlex 429",
+   "frame": 5,
+   "query_or_method": "stereo-EEG intracranial deep learning public dataset code release evaluation",
+   "status": "failed"
+  },
+  {
+   "cumulative_unique": null,
+   "db": "OpenAlex",
+   "detail": "OpenAlex 429",
+   "frame": 5,
+   "query_or_method": "medical imaging AI reporting checklist CLAIM adherence deep learning studies",
+   "status": "failed"
+  },
+  {
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 5,
+   "llm_screened": 12,
+   "new_relevant_routes": {},
+   "new_unique_keys": 26,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 12,
+   "query_or_method": "(EEG OR electroencephalogra*) AND \"transfer learning\" AND (\"cross-dataset\" OR \"leave-one-subject-out\") AND benchmark",
+   "records_examined": 100,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 5,
+   "llm_screened": 15,
+   "new_relevant_routes": {
+    "2": 12
+   },
+   "new_unique_keys": 30,
+   "new_unique_rate": 0.3077,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "prefilter_kept": 15,
+   "query_or_method": "all:\"machine learning\" AND all:reproducibility AND all:checklist",
+   "records_examined": 39,
+   "route_tag": 2
+  },
+  {
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 5,
+   "llm_screened": 0,
+   "new_relevant_routes": {},
+   "new_unique_keys": 0,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 0,
+   "query_or_method": "all:\"brain-computer interface\" AND all:\"open-source\" AND all:pretrained",
+   "records_examined": 0,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 5,
+   "llm_screened": 26,
+   "new_relevant_routes": {
+    "2": 4
+   },
+   "new_unique_keys": 80,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "prefilter_kept": 26,
+   "query_or_method": "\"machine learning\" AND (reproducibility OR replicability) AND (\"code availability\" OR \"data availability\") AND neuroimaging",
+   "records_examined": 100,
+   "route_tag": 2
+  },
+  {
+   "cumulative_unique": null,
+   "db": "PubMed",
+   "frame": 5,
+   "llm_screened": 2,
+   "new_relevant_routes": {
+    "2": 1
+   },
+   "new_unique_keys": 4,
+   "new_unique_rate": 0.0625,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "prefilter_kept": 2,
+   "query_or_method": "(magnetoencephalography[tiab] OR MEG[tiab]) AND (machine learning[tiab] OR deep learning[tiab]) AND (benchmark*[tiab] OR reproducib*[tiab])",
+   "records_examined": 16,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 5,
+   "llm_screened": 2,
+   "new_relevant_routes": {
+    "1": 1
+   },
+   "new_unique_keys": 4,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "prefilter_kept": 2,
+   "query_or_method": "all:\"random seeds\" AND all:\"deep learning\" AND all:variance",
+   "records_examined": 5,
+   "route_tag": 2
+  },
+  {
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 5,
+   "llm_screened": 26,
+   "new_relevant_routes": {
+    "2": 2
+   },
+   "new_unique_keys": 50,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "prefilter_kept": 26,
+   "query_or_method": "(ECoG OR \"intracranial EEG\" OR sEEG) AND (\"deep learning\" OR \"machine learning\") AND (\"open source\" OR \"publicly available\") AND decoding",
+   "records_examined": 100,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "PubMed",
+   "frame": 5,
+   "llm_screened": 26,
+   "new_relevant_routes": {
+    "2": 6
+   },
+   "new_unique_keys": 88,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "prefilter_kept": 26,
+   "query_or_method": "machine learning[tiab] AND data leakage[tiab]",
+   "records_examined": 100,
+   "route_tag": 2
+  },
+  {
+   "cumulative_unique": null,
+   "db": "arXiv export API",
+   "frame": 5,
+   "llm_screened": 4,
+   "new_relevant_routes": {},
+   "new_unique_keys": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 4,
+   "query_or_method": "all:\"sleep staging\" AND all:benchmark AND all:\"deep learning\"",
+   "records_examined": 16,
+   "route_tag": 1
+  },
+  {
+   "cumulative_unique": null,
+   "db": "EuropePMC",
+   "frame": 5,
+   "llm_screened": 18,
+   "new_relevant_routes": {},
+   "new_unique_keys": 27,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "prefilter_kept": 18,
+   "query_or_method": "\"seizure detection\" AND \"deep learning\" AND (\"cross-patient\" OR \"patient-independent\") AND (benchmark OR reproducib*)",
+   "records_examined": 78,
+   "route_tag": 1
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 33,
+   "query_or_method": "all:EEG AND all:\"self-supervised\" AND all:benchmark",
+   "records_examined": 37,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 1,
+   "time_utc": "2026-11-28T17:47:30Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 92,
+   "query_or_method": "EEG AND \"foundation model\" AND (PUB_YEAR:[2024 TO 2026])",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 5,
+   "time_utc": "2026-11-28T17:47:43Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 27,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 27,
+   "pass_type": "keyword",
+   "previously_seen": 12,
+   "query_or_method": "all:\"data leakage\" AND all:\"machine learning\" AND all:evaluation",
+   "records_examined": 100,
+   "route_hint": 2,
+   "rule_prefilter_excluded": 37,
+   "time_utc": "2026-11-28T17:47:56Z"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 1,
+   "pass_type": "keyword",
+   "previously_seen": 39,
+   "query_or_method": "EEG[tiab] AND (public dataset*[tiab] OR open dataset*[tiab]) AND deep learning[tiab]",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 9,
+   "time_utc": "2026-11-28T17:48:03Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 10,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 10,
+   "pass_type": "keyword",
+   "previously_seen": 3,
+   "query_or_method": "\"machine learning\" AND (\"reporting guideline\" OR checklist) AND (\"CLAIM\" OR \"TRIPOD-AI\" OR \"CONSORT-AI\" OR \"DOME\")",
+   "records_examined": 100,
+   "route_hint": 2,
+   "rule_prefilter_excluded": 58,
+   "time_utc": "2026-11-28T17:48:16Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.1111,
+   "new_unique_relevant": 4,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 4,
+   "pass_type": "keyword",
+   "previously_seen": 12,
+   "query_or_method": "all:\"brain foundation model\"",
+   "records_examined": 36,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 1,
+   "time_utc": "2026-11-28T17:48:27Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 79,
+   "query_or_method": "\"emotion recognition\" AND EEG AND (\"subject-independent\" OR \"cross-subject\") AND (\"leakage\" OR \"evaluation protocol\" OR \"data partition\")",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 11,
+   "time_utc": "2026-11-28T17:48:32Z"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0988,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 8,
+   "pass_type": "keyword",
+   "previously_seen": 4,
+   "query_or_method": "machine learning[tiab] AND reproducibility[tiab] AND (code[tiab] OR software[tiab]) AND (availability[tiab] OR sharing[tiab])",
+   "records_examined": 81,
+   "route_hint": 2,
+   "rule_prefilter_excluded": 52,
+   "time_utc": "2026-11-28T17:48:40Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 3,
+   "query_or_method": "all:ECoG AND all:\"deep learning\" AND all:decoding",
+   "records_examined": 11,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 1,
+   "time_utc": "2026-11-28T17:48:47Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 64,
+   "query_or_method": "\"brain-computer interface\" AND (\"public dataset\" OR \"open dataset\" OR \"publicly available dataset\") AND \"deep learning\" AND (benchmark OR comparison)",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 12,
+   "time_utc": "2026-11-28T17:49:02Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 33,
+   "query_or_method": "all:EEG AND all:transformer AND all:\"cross-subject\"",
+   "records_examined": 48,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 2,
+   "time_utc": "2026-11-28T17:49:33Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 68,
+   "query_or_method": "EEG AND \"deep learning\" AND (\"random initialization\" OR \"from scratch\" OR \"without pretraining\") AND pretrain*",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 23,
+   "time_utc": "2026-11-28T17:49:43Z"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0426,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 2,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 18,
+   "query_or_method": "electroencephalography[mh] AND deep learning[mh] AND reproducibility of results[mh]",
+   "records_examined": 47,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 8,
+   "time_utc": "2026-11-28T17:49:52Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_route1": 3,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 47,
+   "query_or_method": "all:EEG AND all:\"open-source\"",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 32,
+   "time_utc": "2026-11-28T17:49:58Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 68,
+   "query_or_method": "(EEG OR electroencephalography) AND (\"Temple University Hospital\" OR TUAB OR TUEG) AND \"deep learning\"",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 9,
+   "time_utc": "2026-11-28T17:50:15Z"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "llm_screen_failed": 1,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 49,
+   "query_or_method": "EEG[tiab] AND transformer[tiab] AND (cross-subject[tiab] OR subject-independent[tiab])",
+   "records_examined": 90,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 10,
+   "time_utc": "2026-11-28T17:50:21Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0167,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 28,
+   "query_or_method": "all:\"motor imagery\" AND all:\"deep learning\" AND all:dataset",
+   "records_examined": 60,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 3,
+   "time_utc": "2026-11-28T17:50:31Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 0,
+   "pass_type": "keyword",
+   "previously_seen": 88,
+   "query_or_method": "EEG AND \"deep learning\" AND (\"hyperparameter\" OR \"hyper-parameter\") AND (\"not reported\" OR \"rarely reported\" OR \"reporting\")",
+   "records_examined": 100,
+   "route_hint": 1,
+   "rule_prefilter_excluded": 7,
+   "time_utc": "2026-11-28T17:50:35Z"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 1,
+   "new_unique_relevant_route2": 7,
+   "pass_type": "keyword",
+   "previously_seen": 3,
+   "query_or_method": "all:\"statistical significance\" AND all:\"machine learning\" AND all:benchmark",
+   "records_examined": 100,
+   "route_hint": 2,
+   "rule_prefilter_excluded": 66,
+   "time_utc": "2026-11-28T17:50:46Z"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "llm_screen_failed": 0,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "new_unique_relevant_route1": 0,
+   "new_unique_relevant_route2": 4,
+   "pass_type": "keyword",
+   "previously_seen": 35,
+   "query_or_method": "\"machine learning\" AND (neuroimaging OR MRI) AND (\"data leakage\" OR \"information leakage\")",
+   "records_examined": 100,
+   "route_hint": 2,
+   "rule_prefilter_excluded": 39,
+   "time_utc": "2026-11-28T17:51:06Z"
+  }
+ ],
+ "rescreen_frame3": {
+  "frame2_expected_recovery": 122,
+  "llm_rescreened_route2_subset": 74,
+  "llm_screened_original_pass": 1215,
+  "queue_records": 4771,
+  "rule_prefilter_kept_new_rule": 1219,
+  "screened_in": 96
+ },
+ "rolling_blocks_frame2_summary": {
+  "backward_pass_blocks": {
+   "n": 27,
+   "n_at_or_above_2pct": 5
+  },
+  "block_numbers": "130-216",
+  "blocks": 87,
+  "consecutive_sub2pct_block_pairs": 37,
+  "forward_pass_blocks": {
+   "max_rate": 0.09,
+   "min_rate": 0.0,
+   "n": 45,
+   "n_at_or_above_2pct": 20
+  },
+  "last_100_rate": 0.0,
+  "last_10_blocks": [
+   [
+    207,
+    0.0
+   ],
+   [
+    208,
+    0.02
+   ],
+   [
+    209,
+    0.01
+   ],
+   [
+    210,
+    0.01
+   ],
+   [
+    211,
+    0.05
+   ],
+   [
+    212,
+    0.05
+   ],
+   [
+    213,
+    0.0
+   ],
+   [
+    214,
+    0.06
+   ],
+   [
+    215,
+    0.01
+   ],
+   [
+    216,
+    0.0
+   ]
+  ],
+  "note": "per-block list for frame 2 was lost in a kernel reset; summary statistics above were computed and printed before the reset",
+  "stream_records": "12896-21513 (8,618 records examined in frame 2)"
+ },
+ "rolling_blocks_frame3": [
+  {
+   "block": 217,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame3": 1
+  },
+  {
+   "block": 218,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame3": 101
+  },
+  {
+   "block": 219,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame3": 201
+  },
+  {
+   "block": 220,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 301
+  },
+  {
+   "block": 221,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "records": 100,
+   "stream_offset_frame3": 401
+  },
+  {
+   "block": 222,
+   "new_unique_relevant": 13,
+   "rate": 0.13,
+   "records": 100,
+   "stream_offset_frame3": 501
+  },
+  {
+   "block": 223,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "records": 100,
+   "stream_offset_frame3": 601
+  },
+  {
+   "block": 224,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "records": 100,
+   "stream_offset_frame3": 701
+  },
+  {
+   "block": 225,
+   "new_unique_relevant": 49,
+   "rate": 0.49,
+   "records": 100,
+   "stream_offset_frame3": 801
+  },
+  {
+   "block": 226,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 901
+  },
+  {
+   "block": 227,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame3": 1001
+  },
+  {
+   "block": 228,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame3": 1101
+  },
+  {
+   "block": 229,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 1201
+  },
+  {
+   "block": 230,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame3": 1301
+  },
+  {
+   "block": 231,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "records": 100,
+   "stream_offset_frame3": 1401
+  },
+  {
+   "block": 232,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame3": 1501
+  },
+  {
+   "block": 233,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 1601
+  },
+  {
+   "block": 234,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame3": 1701
+  },
+  {
+   "block": 235,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame3": 1801
+  },
+  {
+   "block": 236,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "records": 100,
+   "stream_offset_frame3": 1901
+  },
+  {
+   "block": 237,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 2001
+  },
+  {
+   "block": 238,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame3": 2101
+  },
+  {
+   "block": 239,
+   "new_unique_relevant": 12,
+   "rate": 0.12,
+   "records": 100,
+   "stream_offset_frame3": 2201
+  },
+  {
+   "block": 240,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "records": 100,
+   "stream_offset_frame3": 2301
+  },
+  {
+   "block": 241,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 2401
+  },
+  {
+   "block": 242,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame3": 2501
+  },
+  {
+   "block": 243,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 2601
+  },
+  {
+   "block": 244,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame3": 2701
+  },
+  {
+   "block": 245,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame3": 2801
+  },
+  {
+   "block": 246,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame3": 2901
+  },
+  {
+   "block": 247,
+   "new_unique_relevant": 12,
+   "rate": 0.1481,
+   "records": 81,
+   "stream_offset_frame3": 3001
+  }
+ ],
+ "rolling_blocks_frame4": [
+  {
+   "block": 248,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame4": 1
+  },
+  {
+   "block": 249,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame4": 101
+  },
+  {
+   "block": 250,
+   "new_unique_relevant": 11,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.11,
+   "records": 100,
+   "stream_offset_frame4": 201
+  },
+  {
+   "block": 251,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.08,
+   "records": 100,
+   "stream_offset_frame4": 301
+  },
+  {
+   "block": 252,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 2,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame4": 401
+  },
+  {
+   "block": 253,
+   "new_unique_relevant": 6,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.06,
+   "records": 100,
+   "stream_offset_frame4": 501
+  },
+  {
+   "block": 254,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame4": 601
+  },
+  {
+   "block": 255,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_route1": 3,
+   "rate": 0.03,
+   "records": 100,
+   "stream_offset_frame4": 701
+  },
+  {
+   "block": 256,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_route1": 1,
+   "rate": 0.02,
+   "records": 100,
+   "stream_offset_frame4": 801
+  },
+  {
+   "block": 257,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.08,
+   "records": 100,
+   "stream_offset_frame4": 901
+  },
+  {
+   "block": 258,
+   "new_unique_relevant": 49,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.49,
+   "records": 100,
+   "stream_offset_frame4": 1001
+  },
+  {
+   "block": 259,
+   "new_unique_relevant": 20,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.2,
+   "records": 100,
+   "stream_offset_frame4": 1101
+  },
+  {
+   "block": 260,
+   "new_unique_relevant": 5,
+   "new_unique_relevant_route1": 1,
+   "rate": 0.05,
+   "records": 100,
+   "stream_offset_frame4": 1201
+  },
+  {
+   "block": 261,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame4": 1301
+  },
+  {
+   "block": 262,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame4": 1401
+  },
+  {
+   "block": 263,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame4": 1501
+  },
+  {
+   "block": 264,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame4": 1601
+  },
+  {
+   "block": 265,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame4": 1701
+  },
+  {
+   "block": 266,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame4": 1801
+  },
+  {
+   "block": 267,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "rate": 0.0,
+   "records": 34,
+   "stream_offset_frame4": 1901
+  }
+ ],
+ "rolling_blocks_frame5": [
+  0.07,
+  0.33,
+  0.0,
+  0.02,
+  0.0,
+  0.13,
+  0.06,
+  0.03,
+  0.04
+ ],
+ "rolling_blocks_frame6": [
+  {
+   "block": 277,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    0,
+    1
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 1
+  },
+  {
+   "block": 278,
+   "new_unique_relevant": 27,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    1,
+    2
+   ],
+   "rate": 0.27,
+   "records": 100,
+   "stream_offset_frame6": 101
+  },
+  {
+   "block": 279,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    2,
+    3
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 201
+  },
+  {
+   "block": 280,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    3,
+    4
+   ],
+   "rate": 0.03,
+   "records": 100,
+   "stream_offset_frame6": 301
+  },
+  {
+   "block": 281,
+   "new_unique_relevant": 11,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    4,
+    5,
+    6
+   ],
+   "rate": 0.11,
+   "records": 100,
+   "stream_offset_frame6": 401
+  },
+  {
+   "block": 282,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    6,
+    7
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 501
+  },
+  {
+   "block": 283,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    7,
+    8,
+    9
+   ],
+   "rate": 0.08,
+   "records": 100,
+   "stream_offset_frame6": 601
+  },
+  {
+   "block": 284,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    9,
+    10
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 701
+  },
+  {
+   "block": 285,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    10,
+    11
+   ],
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame6": 801
+  },
+  {
+   "block": 286,
+   "new_unique_relevant": 4,
+   "new_unique_relevant_route1": 4,
+   "passes": [
+    11,
+    12,
+    13
+   ],
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame6": 901
+  },
+  {
+   "block": 287,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    13,
+    14
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 1001
+  },
+  {
+   "block": 288,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    14,
+    15
+   ],
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame6": 1101
+  },
+  {
+   "block": 289,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    15,
+    16
+   ],
+   "rate": 0.01,
+   "records": 100,
+   "stream_offset_frame6": 1201
+  },
+  {
+   "block": 290,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    16,
+    17
+   ],
+   "rate": 0.0,
+   "records": 100,
+   "stream_offset_frame6": 1301
+  },
+  {
+   "block": 291,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_route1": 1,
+   "passes": [
+    17,
+    18
+   ],
+   "rate": 0.08,
+   "records": 100,
+   "stream_offset_frame6": 1401
+  },
+  {
+   "block": 292,
+   "new_unique_relevant": 4,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    18,
+    19
+   ],
+   "rate": 0.04,
+   "records": 100,
+   "stream_offset_frame6": 1501
+  },
+  {
+   "block": 293,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_route1": 0,
+   "passes": [
+    19
+   ],
+   "rate": 0.0,
+   "records": 10,
+   "stream_offset_frame6": 1601
+  }
+ ],
+ "rolling_blocks_of_100": [
+  {
+   "block": 1,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 1,
+   "screened_to": 100
+  },
+  {
+   "block": 2,
+   "new_unique_relevant": 17,
+   "rate": 0.17,
+   "screened_from": 101,
+   "screened_to": 200
+  },
+  {
+   "block": 3,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 201,
+   "screened_to": 300
+  },
+  {
+   "block": 4,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "screened_from": 301,
+   "screened_to": 400
+  },
+  {
+   "block": 5,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "screened_from": 401,
+   "screened_to": 500
+  },
+  {
+   "block": 6,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 501,
+   "screened_to": 600
+  },
+  {
+   "block": 7,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 601,
+   "screened_to": 700
+  },
+  {
+   "block": 8,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 701,
+   "screened_to": 800
+  },
+  {
+   "block": 9,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 801,
+   "screened_to": 900
+  },
+  {
+   "block": 10,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 901,
+   "screened_to": 1000
+  },
+  {
+   "block": 11,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 1001,
+   "screened_to": 1100
+  },
+  {
+   "block": 12,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 1101,
+   "screened_to": 1200
+  },
+  {
+   "block": 13,
+   "new_unique_relevant": 14,
+   "rate": 0.14,
+   "screened_from": 1201,
+   "screened_to": 1300
+  },
+  {
+   "block": 14,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 1301,
+   "screened_to": 1400
+  },
+  {
+   "block": 15,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 1401,
+   "screened_to": 1500
+  },
+  {
+   "block": 16,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 1501,
+   "screened_to": 1600
+  },
+  {
+   "block": 17,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 1601,
+   "screened_to": 1700
+  },
+  {
+   "block": 18,
+   "new_unique_relevant": 14,
+   "rate": 0.14,
+   "screened_from": 1701,
+   "screened_to": 1800
+  },
+  {
+   "block": 19,
+   "new_unique_relevant": 13,
+   "rate": 0.13,
+   "screened_from": 1801,
+   "screened_to": 1900
+  },
+  {
+   "block": 20,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 1901,
+   "screened_to": 2000
+  },
+  {
+   "block": 21,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 2001,
+   "screened_to": 2100
+  },
+  {
+   "block": 22,
+   "new_unique_relevant": 20,
+   "rate": 0.2,
+   "screened_from": 2101,
+   "screened_to": 2200
+  },
+  {
+   "block": 23,
+   "new_unique_relevant": 41,
+   "rate": 0.41,
+   "screened_from": 2201,
+   "screened_to": 2300
+  },
+  {
+   "block": 24,
+   "new_unique_relevant": 24,
+   "rate": 0.24,
+   "screened_from": 2301,
+   "screened_to": 2400
+  },
+  {
+   "block": 25,
+   "new_unique_relevant": 25,
+   "rate": 0.25,
+   "screened_from": 2401,
+   "screened_to": 2500
+  },
+  {
+   "block": 26,
+   "new_unique_relevant": 21,
+   "rate": 0.21,
+   "screened_from": 2501,
+   "screened_to": 2600
+  },
+  {
+   "block": 27,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 2601,
+   "screened_to": 2700
+  },
+  {
+   "block": 28,
+   "new_unique_relevant": 11,
+   "rate": 0.11,
+   "screened_from": 2701,
+   "screened_to": 2800
+  },
+  {
+   "block": 29,
+   "new_unique_relevant": 11,
+   "rate": 0.11,
+   "screened_from": 2801,
+   "screened_to": 2900
+  },
+  {
+   "block": 30,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 2901,
+   "screened_to": 3000
+  },
+  {
+   "block": 31,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 3001,
+   "screened_to": 3100
+  },
+  {
+   "block": 32,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 3101,
+   "screened_to": 3200
+  },
+  {
+   "block": 33,
+   "new_unique_relevant": 11,
+   "rate": 0.11,
+   "screened_from": 3201,
+   "screened_to": 3300
+  },
+  {
+   "block": 34,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 3301,
+   "screened_to": 3400
+  },
+  {
+   "block": 35,
+   "new_unique_relevant": 10,
+   "rate": 0.1,
+   "screened_from": 3401,
+   "screened_to": 3500
+  },
+  {
+   "block": 36,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 3501,
+   "screened_to": 3600
+  },
+  {
+   "block": 37,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 3601,
+   "screened_to": 3700
+  },
+  {
+   "block": 38,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 3701,
+   "screened_to": 3800
+  },
+  {
+   "block": 39,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 3801,
+   "screened_to": 3900
+  },
+  {
+   "block": 40,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 3901,
+   "screened_to": 4000
+  },
+  {
+   "block": 41,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 4001,
+   "screened_to": 4100
+  },
+  {
+   "block": 42,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 4101,
+   "screened_to": 4200
+  },
+  {
+   "block": 43,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 4201,
+   "screened_to": 4300
+  },
+  {
+   "block": 44,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 4301,
+   "screened_to": 4400
+  },
+  {
+   "block": 45,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 4401,
+   "screened_to": 4500
+  },
+  {
+   "block": 46,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 4501,
+   "screened_to": 4600
+  },
+  {
+   "block": 47,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 4601,
+   "screened_to": 4700
+  },
+  {
+   "block": 48,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 4701,
+   "screened_to": 4800
+  },
+  {
+   "block": 49,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 4801,
+   "screened_to": 4900
+  },
+  {
+   "block": 50,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 4901,
+   "screened_to": 5000
+  },
+  {
+   "block": 51,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 5001,
+   "screened_to": 5100
+  },
+  {
+   "block": 52,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 5101,
+   "screened_to": 5200
+  },
+  {
+   "block": 53,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 5201,
+   "screened_to": 5300
+  },
+  {
+   "block": 54,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 5301,
+   "screened_to": 5400
+  },
+  {
+   "block": 55,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 5401,
+   "screened_to": 5500
+  },
+  {
+   "block": 56,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 5501,
+   "screened_to": 5600
+  },
+  {
+   "block": 57,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 5601,
+   "screened_to": 5700
+  },
+  {
+   "block": 58,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 5701,
+   "screened_to": 5800
+  },
+  {
+   "block": 59,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 5801,
+   "screened_to": 5900
+  },
+  {
+   "block": 60,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "screened_from": 5901,
+   "screened_to": 6000
+  },
+  {
+   "block": 61,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 6001,
+   "screened_to": 6100
+  },
+  {
+   "block": 62,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 6101,
+   "screened_to": 6200
+  },
+  {
+   "block": 63,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 6201,
+   "screened_to": 6300
+  },
+  {
+   "block": 64,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 6301,
+   "screened_to": 6400
+  },
+  {
+   "block": 65,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 6401,
+   "screened_to": 6500
+  },
+  {
+   "block": 66,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 6501,
+   "screened_to": 6600
+  },
+  {
+   "block": 67,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 6601,
+   "screened_to": 6700
+  },
+  {
+   "block": 68,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 6701,
+   "screened_to": 6800
+  },
+  {
+   "block": 69,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 6801,
+   "screened_to": 6900
+  },
+  {
+   "block": 70,
+   "new_unique_relevant": 11,
+   "rate": 0.11,
+   "screened_from": 6901,
+   "screened_to": 7000
+  },
+  {
+   "block": 71,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 7001,
+   "screened_to": 7100
+  },
+  {
+   "block": 72,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 7101,
+   "screened_to": 7200
+  },
+  {
+   "block": 73,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 7201,
+   "screened_to": 7300
+  },
+  {
+   "block": 74,
+   "new_unique_relevant": 10,
+   "rate": 0.1,
+   "screened_from": 7301,
+   "screened_to": 7400
+  },
+  {
+   "block": 75,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 7401,
+   "screened_to": 7500
+  },
+  {
+   "block": 76,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 7501,
+   "screened_to": 7600
+  },
+  {
+   "block": 77,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 7601,
+   "screened_to": 7700
+  },
+  {
+   "block": 78,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 7701,
+   "screened_to": 7800
+  },
+  {
+   "block": 79,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 7801,
+   "screened_to": 7900
+  },
+  {
+   "block": 80,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 7901,
+   "screened_to": 8000
+  },
+  {
+   "block": 81,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 8001,
+   "screened_to": 8100
+  },
+  {
+   "block": 82,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 8101,
+   "screened_to": 8200
+  },
+  {
+   "block": 83,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 8201,
+   "screened_to": 8300
+  },
+  {
+   "block": 84,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 8301,
+   "screened_to": 8400
+  },
+  {
+   "block": 85,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 8401,
+   "screened_to": 8500
+  },
+  {
+   "block": 86,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "screened_from": 8501,
+   "screened_to": 8600
+  },
+  {
+   "block": 87,
+   "new_unique_relevant": 13,
+   "rate": 0.13,
+   "screened_from": 8601,
+   "screened_to": 8700
+  },
+  {
+   "block": 88,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 8701,
+   "screened_to": 8800
+  },
+  {
+   "block": 89,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 8801,
+   "screened_to": 8900
+  },
+  {
+   "block": 90,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 8901,
+   "screened_to": 9000
+  },
+  {
+   "block": 91,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 9001,
+   "screened_to": 9100
+  },
+  {
+   "block": 92,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 9101,
+   "screened_to": 9200
+  },
+  {
+   "block": 93,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 9201,
+   "screened_to": 9300
+  },
+  {
+   "block": 94,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 9301,
+   "screened_to": 9400
+  },
+  {
+   "block": 95,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 9401,
+   "screened_to": 9500
+  },
+  {
+   "block": 96,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 9501,
+   "screened_to": 9600
+  },
+  {
+   "block": 97,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 9601,
+   "screened_to": 9700
+  },
+  {
+   "block": 98,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 9701,
+   "screened_to": 9800
+  },
+  {
+   "block": 99,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 9801,
+   "screened_to": 9900
+  },
+  {
+   "block": 100,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 9901,
+   "screened_to": 10000
+  },
+  {
+   "block": 101,
+   "new_unique_relevant": 15,
+   "rate": 0.15,
+   "screened_from": 10001,
+   "screened_to": 10100
+  },
+  {
+   "block": 102,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 10101,
+   "screened_to": 10200
+  },
+  {
+   "block": 103,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 10201,
+   "screened_to": 10300
+  },
+  {
+   "block": 104,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 10301,
+   "screened_to": 10400
+  },
+  {
+   "block": 105,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 10401,
+   "screened_to": 10500
+  },
+  {
+   "block": 106,
+   "new_unique_relevant": 4,
+   "rate": 0.04,
+   "screened_from": 10501,
+   "screened_to": 10600
+  },
+  {
+   "block": 107,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 10601,
+   "screened_to": 10700
+  },
+  {
+   "block": 108,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 10701,
+   "screened_to": 10800
+  },
+  {
+   "block": 109,
+   "new_unique_relevant": 5,
+   "rate": 0.05,
+   "screened_from": 10801,
+   "screened_to": 10900
+  },
+  {
+   "block": 110,
+   "new_unique_relevant": 20,
+   "rate": 0.2,
+   "screened_from": 10901,
+   "screened_to": 11000
+  },
+  {
+   "block": 111,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 11001,
+   "screened_to": 11100
+  },
+  {
+   "block": 112,
+   "new_unique_relevant": 8,
+   "rate": 0.08,
+   "screened_from": 11101,
+   "screened_to": 11200
+  },
+  {
+   "block": 113,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 11201,
+   "screened_to": 11300
+  },
+  {
+   "block": 114,
+   "new_unique_relevant": 1,
+   "rate": 0.01,
+   "screened_from": 11301,
+   "screened_to": 11400
+  },
+  {
+   "block": 115,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 11401,
+   "screened_to": 11500
+  },
+  {
+   "block": 116,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 11501,
+   "screened_to": 11600
+  },
+  {
+   "block": 117,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 11601,
+   "screened_to": 11700
+  },
+  {
+   "block": 118,
+   "new_unique_relevant": 9,
+   "rate": 0.09,
+   "screened_from": 11701,
+   "screened_to": 11800
+  },
+  {
+   "block": 119,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 11801,
+   "screened_to": 11900
+  },
+  {
+   "block": 120,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 11901,
+   "screened_to": 12000
+  },
+  {
+   "block": 121,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 12001,
+   "screened_to": 12100
+  },
+  {
+   "block": 122,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 12101,
+   "screened_to": 12200
+  },
+  {
+   "block": 123,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened_from": 12201,
+   "screened_to": 12300
+  },
+  {
+   "block": 124,
+   "new_unique_relevant": 6,
+   "rate": 0.06,
+   "screened_from": 12301,
+   "screened_to": 12400
+  },
+  {
+   "block": 125,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened_from": 12401,
+   "screened_to": 12500
+  },
+  {
+   "block": 126,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 12501,
+   "screened_to": 12600
+  },
+  {
+   "block": 127,
+   "new_unique_relevant": 3,
+   "rate": 0.03,
+   "screened_from": 12601,
+   "screened_to": 12700
+  },
+  {
+   "block": 128,
+   "new_unique_relevant": 7,
+   "rate": 0.07,
+   "screened_from": 12701,
+   "screened_to": 12800
+  },
+  {
+   "block": 129,
+   "new_unique_relevant": 6,
+   "rate": 0.0632,
+   "screened_from": 12801,
+   "screened_to": 12895
+  }
+ ],
+ "rule": "must fire in two consecutive passes AND after the 150-paper floor",
+ "saturation_fired": false,
+ "snowball_rounds": [
+  {
+   "after_screen": 314,
+   "backward_added": 110,
+   "backward_fetched": 3308,
+   "backward_refs_total": 3412,
+   "cumulative_screened_in": 745,
+   "cumulative_unique": 10877,
+   "forward_added": 204,
+   "forward_citers_total_available": 15061,
+   "forward_fetched": 4750,
+   "round": 1,
+   "seed_papers": 50
+  },
+  {
+   "after_screen": 101,
+   "backward_added": 14,
+   "backward_fetched": 2789,
+   "backward_refs_total": 3267,
+   "backward_unique": 2810,
+   "caveat": "forward pass capped at the top-100 most-cited citers per seed (5,000 of 45,876 available); seeds include general-physiology/neuroscience hubs (e.g. a PhysioNet resource paper with 19,250 citations) whose citers are mostly off-topic, which depresses the forward-pass rate",
+   "cumulative_screened_in": 905,
+   "cumulative_unique": 17257,
+   "forward_added": 87,
+   "forward_citers_total_available": 45876,
+   "forward_fetched": 5000,
+   "round": 2,
+   "seed_papers": 50,
+   "seed_selection": "top-50 by OpenAlex cited_by_count among screened-in records not used as round-1 seeds"
+  }
+ ],
+ "verdict": "Not fired. Rolling-100 blocks 277-293 = 0.01,0.27,0.01,0.03,0.11,0.01,0.08,0.01,0.0,0.04,0.01,0.0,0.01,0.0,0.08,0.04,0.0. Sub-2% consecutive block pairs (284,285) and (287-290) occurred inside ROUTE-1 query stretches and were broken by the next ROUTE-2 passes (blocks 291-292 at 0.08 and 0.04); no pair of consecutive >=100-record passes was below 2%. ROUTE-1 passes yielded 1.0% overall; ROUTE-2 passes 4-27%. Under the binding ROUTE-1 OR ROUTE-2 criterion the cluster is not saturated; bounding ROUTE 2 remains a coordinator decision."
+}

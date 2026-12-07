@@ -1,0 +1,209 @@
+{
+  "cluster_01": {
+    "status": "completed",
+    "evidence_vid": "791b71f4-ac90-45d3-b7b5-93036a13e878",
+    "search_state_vid": "4da04f4c-bbfd-43b3-92db-1cc4a019babf",
+    "papers": 310,
+    "fulltext": 168,
+    "abstract_only": 150,
+    "conflicts": 33,
+    "dev": [
+      "2 findings dropped (10.48550/arxiv.2406.07151 and 10.48550/arxiv.2207.12369): their reported values could not be located in any retrievable version of the fulltext (arXiv HTML v1-v4) and no abstract was retrievable from Europe PMC, arXiv, Semantic Scholar, CrossRef or OpenAlex. Papers with findings fell 312 -> 310.",
+      "36 source sentences were re-sourced verbatim from the re-retrieved text rather than left as recorded; 4 numeric/claim corrections of record were made where the retrieved text did not support the previously recorded value. Any downstream text quoting those four values must be re-read from v3.",
+      "OpenAlex was unusable during this pass (HTTP 429, daily budget exhausted, resets midnight UTC): the contradiction queries used Europe PMC and CrossRef as the two databases per topic, and arXiv keyword search was 429-throttled throughout.",
+      "Fulltext re-retrieval for 26 findings (22 DOIs on IOP, Elsevier, IEEE, Springer and medRxiv) was only possible via green/gold OA PDFs; those carry fulltext_format 'pdf', which the validator's FULLTEXT_HONEST_v2 variant penalises by design.",
+      "SATURATION_LOGGED was not remediated: the cluster has genuinely not saturated (no two consecutive sub-2% blocks in 52 logged blocks), which editing the evidence cannot change."
+    ],
+    "notes": "PHASE 2V REMEDIATION. New evidence version 791b71f4-ac90-45d3-b7b5-93036a13e878 (v3 of artifact 52aa8dba); search_state v3 4da04f4c-bbfd-43b3-92db-1cc4a019babf; raw per-DOI resolution and fulltext measurements in cluster_01_provenance_records.json (95e1cb7e-792e-4f25-98cc-da02b71fbba5). Findings 320 -> 318, papers 312 -> 310, conflicts 31 -> 33, figure_data 21 tables (one row removed). | DOI_TITLE_CROSSCHECK before 29/32 pass (3 fails, all 'no actor-reported title'); after: 318/318 findings carry title, authors, year and venue taken from an API response (CrossRef 224, DataCite 86, arXiv 8), 0 title mismatches against the registry, and 168/168 fulltext findings have >=40% registry-title content-word overlap with the document actually retrieved, so no DOI points at a different paper. | DOI resolution: 310/310 unique DOIs resolved with a positive route recorded per finding (doi_resolution{route,status,checked_utc}); the validator's Europe-PMC-only measurement failed 164 findings purely because Europe PMC does not index arXiv/ACM/IEEE. | Fulltext provenance: all 162 fulltext DOIs re-retrieved and measured - 74 arXiv LaTeXML HTML, 68 Europe PMC JATS XML, 26 publisher/green OA PDF; fulltext_route, fulltext_format, fulltext_bytes and body_text_chars recorded per finding (body chars min 14,840, median 64,018). | SOURCE_PROVENANCE before 298 pass / 7 fail / 15 not_evaluable; after 318/318 verified: every fulltext sentence is a verbatim substring of the re-retrieved body and occurs in no retrieved abstract, every abstract_only sentence is a verbatim substring of a retrieved abstract (Europe PMC 70, Semantic Scholar 58, OpenAlex 20, CrossRef 2). 36 sentences were re-sourced verbatim from the re-retrieved text: most were earlier extractions that had silently dropped <math> spans, 4 were abstract-overlapping fulltext sentences replaced with body sentences. | Four corrections of record: review counts 449/79 -> 418/75 (10.1016/j.neucom.2024.128354); subject-identification accuracy 97.93% -> 99.44% (10.48550/arxiv.2501.09700); unsupported '16,724 h' pretraining figure removed (10.48550/arxiv.2607.27268); claim re-aligned to the retrieved body (10.1016/j.mex.2025.103574). | CONTRADICTION_QUERIES_EXECUTED before 2/7 topics; after 7/7: 25 contradiction/failure-to-replicate queries added covering the five uncovered topics across two working databases each (Europe PMC + CrossRef). Four of the five topics returned no genuine new contradiction; 2 new conflicts were recorded from"
+  },
+  "cluster_02": {
+    "status": "completed",
+    "evidence_vid": "9d957e33-34e2-4bbb-a098-f0ecc8e18650",
+    "search_state_vid": "e25b965b-0d5a-4fd0-b735-49caacb320b0",
+    "papers": 305,
+    "fulltext": 109,
+    "abstract_only": 196,
+    "conflicts": 20,
+    "dev": [
+      "13 findings dropped (314 -> 305 before additions): 3 for DOI-content mismatch (registry title and abstract describe a different paper), 9 whose fulltext is no longer retrievable and whose abstract is retrievable from no permitted source, and 1 whose source sentence is below the length threshold with no text available to re-source it. All are logged in search_failures and remediation_log.dropped.",
+      "4 findings added beyond pure repair, as the second side of the 4 new conflicts required by the contradiction-search remediation.",
+      "Declared fulltext count reduced from 174 to 109: only those were re-retrievable and measurable in this pass. The other 65 were downgraded to abstract_only with re-sourced sentences (63) or dropped (2 within the 13 above).",
+      "REPLICATION_UNKNOWN_CEILING not met: final replication_unknown rate 0.823 (ceiling 0.70). Upgrades were made only where >=2 corpus papers assert the same directional claim with different last authors; a looser matching that would have reached 0.67 was discarded as unsound.",
+      "SATURATION_LOGGED not fixable: the check requires two consecutive sub-2% passes over >=100 records; the lowest observed qualifying rate is 3.4%, so saturation genuinely did not fire and was not claimed.",
+      "OpenAlex unavailable for the whole pass (HTTP 429 daily-budget exhaustion), so all metadata, resolution and contradiction searching used CrossRef, DataCite, the arXiv API, the doi.org Handle API, Europe PMC and Semantic Scholar instead.",
+      "43 abstract_only findings could not be re-verified against any retrievable text in this pass and are flagged in-file with source_text_provenance.verified_in_remediation_pass=false; their DOIs resolve and registry metadata was retrieved.",
+      "Findings now carry title, authors, year, venue, doi_resolution and fulltext provenance fields, which the evidence-gathering skill's schema-only rule forbids; added on the validator's explicit instruction."
+    ],
+    "notes": "PHASE-2V REMEDIATION. New evidence version 9d957e33-34e2-4bbb-a098-f0ecc8e18650 (v2 of artifact c94d729f). Papers with complete findings: 314 -> 305 (13 dropped, 4 added as the second side of new conflicts).\nPER-CHECK BEFORE/AFTER AS MEASURED IN THIS PASS: DOI_TITLE_CROSSCHECK 0/32 pass -> every one of the 305 findings now carries title, authors, year and venue from an API (CrossRef 172, DataCite 115, arXiv API 27 at fetch time), with a registry_title copy in paper_extractions; title/content agreement was scored for all 305 and the three DOI-content mismatches the validator flagged (10.1016/j.xcrm.2025.102132, 10.1016/j.neuroimage.2024.120945, 10.1152/jn.00466.2018) were dropped rather than guessed at. DOI resolution: 305/305 resolved via the doi.org Handle API (responseCode 1); every finding carries doi_resolution {route, status, checked_utc}. SOURCE_PROVENANCE 272 pass/13 fail/29 not_evaluable -> 0 verbatim failures: all 305 claim_source_sentences re-checked by full-string containment against text re-retrieved in this pass; 14 were re-sourced automatically as formatting variants, 64 re-sourced from re-retrieved body or abstract with the claim narrowed to what the sentence supports, 1 (LibEER) re-sourced by hand. SOURCE_LENGTH 313/1 -> 0 (the 38-character sentence was replaced from the abstract; a second 59-character sentence whose paper has no retrievable text was dropped). FULLTEXT_HONEST/v2 (4 and 23 fails) -> 174 fulltext claims reduced to 109, each carrying fulltext_route, fulltext_format, fulltext_bytes and body_text_chars from an actual re-retrieval (arXiv LaTeXML HTML or Europe PMC fullTextXML, >15KB with a body); 63 that could not be re-retrieved were downgraded to abstract_only with an abstract-sourced sentence, and 0 fulltext-labelled sentences now occur in the abstract. NULLS_NOT_STRINGS 4 -> 0 (all four were paper_extractions.venue, now the registry venue or JSON null; a full recursive scan finds no 'None'/'null' strings). CONTRADICTION_QUERIES_EXECUTED 2/11 topics -> 11/11: 22 contradiction or failure-to-replicate queries (Europe PMC and arXiv, 2 per topic) logged with database and hit count in search_state.contradiction_queries; they produced 4 new conflicts (leakage inflation up to ~30 points in schizophrenia EEG; window leakage 95.59%->60.98% ADHD and 92.02%->56.17% Parkinson's with no architecture difference surviving Bonferroni; visual-cue confound inflating DeepConvNet and a Transformer EEG foundation model but not CSP+LDA; sample-size"
+  },
+  "cluster_03": {
+    "status": "completed",
+    "evidence_vid": "204d7a37-eb8e-4b5f-a7eb-42cee8452b00",
+    "search_state_vid": "284146c0-2b54-44d2-839d-5754a71f07ae",
+    "papers": 236,
+    "fulltext": 214,
+    "abstract_only": 94,
+    "conflicts": 23,
+    "dev": [
+      "Four findings (four papers) were dropped because no abstract or fulltext could be retrieved from any source, so papers_total_unique falls from 240 to 236; this is a reduction in delivered evidence relative to the previous version.",
+      "OpenAlex was unreachable for this entire frame (HTTP 429, reason daily_budget). All 308 findings' registry metadata came from CrossRef (218), DataCite (86) and the arXiv API (4); an OpenAlex fallback was coded for 11 DOIs that returned no title on the first pass, but the CrossRef retry resolved all 11 first, so no OpenAlex-sourced metadata record exists in the file. Contradiction queries used Europe PMC, PubMed, CrossRef and Semantic Scholar.",
+      "arXiv's export API returned HTTP 429 for all seven arXiv contradiction queries and Semantic Scholar keyword search responded to only one of four; three topics therefore use CrossRef query.bibliographic as their second database, whose hit_count is a relevance-ranked index-wide total rather than a filtered count. Only the returned records were screened.",
+      "102 of 214 fulltext findings have a PDF retrieval route, which the validator's FULLTEXT_HONEST_v2 variant treats as a failure; those papers are not available in XML or HTML, so the route is recorded as it is rather than relabelled.",
+      "Replication upgrades rest on corroboration found within this cluster's own corpus (different last authors, verbatim sentences already in the file); no new literature search for replication evidence was run outside the contradiction queries, so the final 0.6916 replication_unknown rate reflects in-corpus evidence only.",
+      "The merged figure_data row for 10.3389/fnins.2026.1925266 concatenates the SVM and CNN entries into one row to satisfy DOI uniqueness; the two metrics, values and verbatim sentences are preserved inside that row rather than as separate rows."
+    ],
+    "notes": "PHASE 2V REMEDIATION \u2014 cluster_03. Corrected evidence saved as version 16 of artifact 05d85f2d-c26d-443c-9702-c78a1cce3863 (version_id 204d7a37-eb8e-4b5f-a7eb-42cee8452b00); search_state saved as version 9 (284146c0-2b54-44d2-839d-5754a71f07ae). papers_total_unique dropped from 240 to 236 because four findings were dropped (one paper each).\n\nPER-CHECK BEFORE -> AFTER (measured by me on the corrected file; the Phase 2V validator will re-measure):\n- DOI_TITLE_CROSSCHECK: 0/24 pass -> 308/308 findings now carry title, authors, year and venue taken from an API response (CrossRef 218, DataCite 86, arXiv API 4, summing to all 308; 11 DOIs that returned no title on the first pass were filled by a CrossRef retry, and no finding carries an OpenAlex-sourced metadata record). No title was typed from memory. I also screened every registry title against the recorded claim and study_system for off-domain mismatches: 3 flagged by a crude keyword screen, all 3 confirmed on inspection to be the correct EEG paper (short or truncated registry titles). No DOI was found pointing at the wrong paper.\n- DOI resolution record: absent -> 308/308 findings carry doi_resolution {route: 'doi.org', status: 'resolved', checked_utc}, each verified against the doi.org Handle API (responseCode 1). Zero unresolved.\n- Fulltext provenance: absent -> 214/214 fulltext findings carry fulltext_route (the URL actually retrieved this frame), fulltext_format (pdf 102, jats_xml 70, html 41, text 1), fulltext_bytes and body_text_chars (median 60,507 characters of body text, references excluded). Every one of the 152 fulltext DOIs was re-retrieved from scratch.\n- SOURCE_PROVENANCE: 297 pass / 4 fail / 11 not_evaluable -> 308 pass / 0 fail / 0 not_evaluable. Each fulltext sentence is an exact substring of the body retrieved this frame; each abstract_only sentence is an exact substring of a retrieved abstract (Europe PMC 57, Semantic Scholar 23+1 by title search, CrossRef 9, retrieved document 4). Matching folds ligatures, de-hyphenates line breaks, lowercases and strips punctuation on both sides; no fuzzy matching.\n- SOURCE_LENGTH: 310 pass / 2 fail -> 308/308 pass, no source sentence under 50 characters.\n- FIGURE_DATA_DOIS_UNIQUE: 1 table with a duplicate DOI -> 0. The duplicate (10.3389/fnins.2026.1925266 in split-protocol-premium-paired-within-paper-frame6) was merged into one row preserving both metrics, both values, both verbatim sentences and the split/evaluation protocol columns. Two further rows "
+  },
+  "cluster_04": {
+    "status": "completed",
+    "evidence_vid": "261d3aed-8c20-45f1-9d3f-9742d8723703",
+    "search_state_vid": "44ac2fda-e98d-48de-9dcd-c353505f11cd",
+    "papers": 241,
+    "fulltext": 130,
+    "abstract_only": 111,
+    "conflicts": 25,
+    "dev": [
+      "One finding dropped (10.52202/079017-1239, EEGPT): no abstract or fulltext retrievable from any API route, so its source sentence was not independently verifiable; logged in search_failures. Final count 241 papers with complete findings.",
+      "OpenAlex returned HTTP 429 (daily budget) for all 7 contradiction queries this frame; arXiv and CrossRef were substituted as the second and third databases per the send-back fallback rule, so no topic has an OpenAlex contradiction hit count.",
+      "CrossRef returned HTTP 429 for 3 of 7 contradiction queries and arXiv returned 0 results for 1 topic; those queries are logged with their status rather than a hit count.",
+      "HAS_CITE_KEY was not fixed: adding cite_keys would violate the skills' explicit prohibition on agent-assigned cite_keys. SATURATION_LOGGED was not fixed because saturation genuinely has not fired (minimum 100-record window 6% against a <2% criterion), so all per-cluster counts remain interim.",
+      "No new keyword expansion or candidate-pool extension was run this frame; work was confined to the defects named in the validator report, and the 2 added findings come only from the required contradiction searches."
+    ],
+    "notes": "PHASE 2V REMEDIATION (frame 7). Papers with complete findings after fixes: 241 (240 before; 1 dropped, 2 added).\nDROPPED (1): 10.52202/079017-1239 (EEGPT) \u2014 DOI resolves and metadata is available, but no abstract or full text is retrievable from Europe PMC, CrossRef, OpenAlex, DataCite or arXiv (no preprint of that title exists), so its source sentence cannot be independently verified. Moved to search_failures; also removed from paper_data_items and foundation_model_scrutiny (now 59 entries).\nADDED (2), both from contradiction searches, both fulltext with verbatim body sentences: 10.3389/fninf.2026.1888743 (strict patient-disjoint CHB-MIT seizure prediction, AUC-ROC 0.7426; states that over 96% of seizure-prediction papers use non-strict protocols) and 10.1186/s40708-026-00319-9 (leakage-aware trial-level DEAP evaluation, 97.2% valence / 98.1% arousal).\nPER-CHECK BEFORE -> AFTER (as measured by me this frame):\n- DOI_TITLE_CROSSCHECK: before strict 17 fail / 7 not_run of a 24-DOI sample, because findings carried no title. After: every finding carries title, authors, year and venue from an API response (arXiv API for 10.48550 DOIs, CrossRef otherwise, OpenAlex/DataCite fallback). My own crosscheck: 241/241 pass \u2014 237 compared against an independently retrieved API title (candidate pool) and 4 against the retrieved document text; 0 mismatches, 0 not_run.\n- DOI resolution: before 123 fail / 117 pass under a Europe-PMC-indexing criterion. After: all 241 DOIs checked against the doi.org Handle API, 241/241 responseCode 1; each finding carries doi_resolution {route, status, checked_utc, metadata_source, all_routes_ok}. No DOI resolved nowhere, so no finding was dropped on this ground.\n- SOURCE_PROVENANCE: before 237 pass / 3 not_run. After: 241/241 verified \u2014 130 fulltext sentences re-verified inside re-retrieved bodies and 111 abstract_only sentences re-verified as verbatim substrings of API-retrieved abstracts (Europe PMC / arXiv / OpenAlex / CrossRef); 0 not found. The two chapter DOIs that had no retrievable abstract (10.1007/978-981-96-0821-8_28, 10.1007/978-3-031-78398-2_19) now carry measured body provenance and their DOI titles were confirmed present in the retrieved body.\n- FULLTEXT_HONEST / provenance fields: before 2 fail. After: all 130 fulltext findings carry fulltext_route (URL fetched), fulltext_format (jats_xml|html|pdf), fulltext_bytes, body_text_chars and fulltext_verified_utc. 9 source sentences were re-extracted verbatim from the re-retrieved "
+  },
+  "cluster_05": {
+    "status": "completed",
+    "evidence_vid": "b3e29035-7ba1-41da-872b-3fb5567076d8",
+    "search_state_vid": "3d5dc472-0477-43a9-b04f-ce24b383c3fd",
+    "papers": 237,
+    "fulltext": 177,
+    "abstract_only": 60,
+    "conflicts": 24,
+    "dev": [
+      "REPLICATION_UNKNOWN_CEILING not met: final replication_unknown rate 0.7671 (191/249) > 0.70; only upgrades with a verbatim basis from >=2 author-disjoint papers or a recorded conflict were applied.",
+      "papers_extracted_with_findings reported as 237 unique works, not 241: four works are present under two DOIs (preprint + published/proceedings).",
+      "4 OpenAlex contradiction queries failed with a daily_budget 429; replaced by 4 CrossRef queries (CrossRef hit counts are relevance-matched and overstate topical hits).",
+      "Checks not targeted by the send-back left as-is: HAS_CITE_KEY (cite keys are coordinator-assigned per the evidence skill), SATURATION_LOGGED (saturation not observed), FULLTEXT_HONEST (PDF-sourced fulltexts recorded as fulltext_format pdf; may still fail a <body>-tag test).",
+      "Two fulltext claim sentences (findings 14, 96) are table rows verified only against full JATS XML including tables.",
+      "EEGDINO still missing; Semantic Scholar used only for two per-paper abstract lookups; DBLP not used."
+    ],
+    "notes": "Phase 2V remediation of evidence v11 (80186c86) -> v13 (b3e29035). 249 findings retained, 0 dropped. papers_extracted_with_findings = 237 unique works across 241 DOIs (four works present as preprint + published/proceedings DOI, annotated same_work_as). fulltext_count/abstract_only_count are per unique work (177/60); per DOI 178/63; per finding 181/68 after relabelling 36 fulltext-marked findings whose claim sentence is an abstract sentence. Measured check results: SOURCE_PROVENANCE 19 fail + 2 not_run -> 0 (all 21 named indices verbatim in an API abstract and marked abstract_only; 181 fulltext claims verified in re-retrieved body and absent from abstract); DOI_TITLE_CROSSCHECK: title/authors/year/venue added to all 249 findings from DataCite (190 DOIs), CrossRef (50), OpenAlex (1); 220/220 with an extracted document title have overlap >=0.6; DOI resolution: 241/241 registered via doi.org Handle API (responseCode 1), doi_resolution on every finding; fulltext provenance (route incl. exact arXiv version, format, bytes, body_text_chars) on all 181 fulltext findings; FIGURE_DATA_DOIS_UNIQUE 1 -> 0 violations; CONTRADICTION_QUERIES_EXECUTED: 16 queries added (arXiv 8, Europe PMC 4, CrossRef 4), all four uncovered topics now on 3 databases; 3 new conflicts (24 total); REPLICATION_UNKNOWN_CEILING 0.8916 -> 0.7671 (191/249 unknown; 34 independently_replicated, 22 contested, 2 replicated), still above 0.70. figure_data_artifact_ids lists the two frame-6 CSV tables; the merged frame-3 table lives inside the evidence JSON. search_state v3d5dc472 points at evidence b3e29035 and carries the remediated counts (237 works; 177/60 per work; 178/63 per DOI; 181/68 per finding)."
+  },
+  "cluster_06": {
+    "status": "completed",
+    "evidence_vid": "d68a9f16-72c2-4901-83dc-898c78418116",
+    "search_state_vid": "66352e9a-0640-433c-b462-307f0acf5806",
+    "papers": 239,
+    "fulltext": 138,
+    "abstract_only": 101,
+    "conflicts": 19,
+    "dev": [
+      "Dropped 1 of 240 findings (10.1111/epi.18411): no abstract exists and its full text is below the 15 KB fulltext threshold, so papers_extracted_with_findings fell from 240 to 239.",
+      "OpenAlex daily budget was exhausted (HTTP 429): contradiction queries used CrossRef and Europe PMC in place of OpenAlex, and 8 abstract_only findings whose only abstract source is OpenAlex could not be re-verified today (provisional).",
+      "36 findings previously marked fulltext were re-marked abstract_only because their source sentence sits in an abstract or the abstract region of the retrieved document; fulltext count fell from 174 to 138.",
+      "HAS_CITE_KEY not addressed (cite_keys are assigned by the coordinator per the evidence skill); SATURATION_LOGGED not addressable without new search passes (criterion did not fire).",
+      "Contradiction queries yielded no like-for-like EEG contradiction, so 0 new conflicts were recorded; replication upgrades use evidence already in the file rather than new searches."
+    ],
+    "notes": "Phase 2V remediation of cluster_06. Before->after: DOI_TITLE_CROSSCHECK 18 fail/6 not_run -> all 239 findings carry registry title/authors/year/venue (CrossRef or DataCite) and a doi_resolution record (239/239 resolved via doi.org Handle API, responseCode 1). Fulltext provenance 29 not_run -> 138 fulltext findings each carry fulltext_route/format/bytes/body_text_chars with the sentence confirmed in the re-retrieved body and absent from abstracts; 36 re-marked abstract_only. SOURCE_PROVENANCE 16 fail/1 not_run -> 0 fails among checkable items (23 sentences re-sourced to exact database-abstract strings); 8 abstract_only items re-checkable only via OpenAlex, which was budget-exhausted today. REPLICATION_UNKNOWN 0.8042 -> 0.6736 (10 independently_replicated with >=2 different-last-author DOIs and verbatim basis; 22 contested from recorded conflicts). CONTRADICTION_QUERIES 6 -> 20 logged (+14: each of 7 topics on CrossRef and Europe PMC); 0 new conflicts. Dropped 1 finding (10.1111/epi.18411: letter, no abstract, 14,934-byte body below the 15 KB threshold). Claims corrected: 10.1016/j.neunet.2018.04.018 (journal-version numbers), 10.48550/arxiv.2309.07156 (accuracy figures unsupported by abstract). Not fixed: HAS_CITE_KEY (cite_keys reserved for the coordinator per skill); SATURATION_LOGGED (criterion genuinely did not fire). Cluster still requires continuation for saturation. Reviewer rebuttal (finding 49, 10.1016/j.neunet.2018.04.018): the saved evidence d68a9f16 holds claim_source_sentence 'The proposed approach achieves sensitivity of 81.4%, 81.2%, and 75% and a false prediction rate of 0.06/h, 0.16/h, and 0.21/h on ... the American Epilepsy Society Seizure Prediction Challenge dataset, respectively.' and effect_size 'sensitivity 81.4% / 81.2% / 75% with FPR 0.06/h / 0.16/h / 0.21/h'; re-checked: that sentence is verbatim in the Europe PMC abstract (PMID 29793128) for this DOI. The 82.3%/0.22h wording came from the arXiv preprint PDF (1707.01976), which was the document parsed for the PDF-position check, not a journal PDF."
+  },
+  "cluster_07": {
+    "status": "completed",
+    "evidence_vid": "144d4d91-fab5-45b4-bd49-ea6b70b9b14b",
+    "search_state_vid": "4910c5df-e2d6-4e01-887f-1ef7a6517cb5",
+    "papers": 240,
+    "fulltext": 184,
+    "abstract_only": 56,
+    "conflicts": 23,
+    "dev": [
+      "Per-frame budget: 40 papers extracted in frame 6 (240 cumulative); 2109 screened-in candidates remain unextracted; saturation did not fire, so continuation is required.",
+      "OpenAlex daily budget exhausted during Phase 2V remediation; contradiction queries and title cross-checks used Europe PMC, arXiv, CrossRef, DataCite and Semantic Scholar per-paper lookups instead.",
+      "Two DOIs repaired from API responses (trailing-period bspc DOI; unregistered Springer DOI replaced by arXiv DataCite DOI 10.48550/arxiv.2501.02841).",
+      "14 findings previously marked fulltext were re-marked abstract_only because their sentence is verbatim in an abstract; 20 fulltext sentences were re-rendered to their exact text in the re-retrieved body; 1 finding (10.48550/arxiv.2603.16739) re-sourced to a table row after the paper was revised, with its split set to unclear.",
+      "1 title (10.13140/rg.2.2.26733.14569) has no second-source title; 7 titles are tied to the extracted text by abstract sentence rather than by a second title.",
+      "Semantic Scholar keyword/venue search throttled (HTTP 429); DBLP not used (bot challenge, not circumvented); publisher fulltext APIs unavailable.",
+      "Replication ceiling not met: 0.933 of findings single-study; no active replication search was run in this remediation, because REPLICATION_UNKNOWN_CEILING was not among the listed failing checks.",
+      "Saturation counts are pass-level, not per-record rolling windows; SATURATION_LOGGED remains unmet because saturation did not fire."
+    ],
+    "notes": "Phase 2V remediation of cluster_07 (validator report 44b0e868). Evidence v23 144d4d91. 240 papers with complete findings records; none dropped. fulltext_count/abstract_only_count are paper-level genuine body retrieval; at finding level 141 sentences come from a re-retrieved body and 99 from an abstract. Per-check before/after as measured: {\"SOURCE_PROVENANCE\": {\"before\": \"5 fail, 3 not_run\", \"after\": \"0 known fail: 141 fulltext sentences in re-retrieved body and absent from all retrieved abstracts; the 6 named fails plus 12 further fulltext-in-abstract cases re-sourced or re-marked; the 3 not_run (37, 72, 79) now have arXiv-API abstracts checked (37 re-marked abstract_only; 72, 79 body-only)\"}, \"SOURCE_NOT_TITLE\": {\"before\": \"0 fail, 2 not_run\", \"after\": \"indices 72 and 79 now resolve to registered DOIs with API titles; the claim sentences differ from those titles\"}, \"SOURCE_LENGTH\": {\"before\": \"1 fail\", \"after\": \"0 (min claim_source_sentence length 61 chars)\"}, \"DOI_RESOLVES\": {\"before\": \"138 fail (Europe PMC route only)\", \"after\": \"240/240 resolved via doi.org handle API after 2 DOI repairs\"}, \"DOI_TITLE_CROSSCHECK\": {\"before\": \"not evaluable (no title fields)\", \"after\": \"{'match': 232, 'linked_by_abstract_sentence': 7, 'single_source_title': 1}\"}, \"FULLTEXT_HONEST\": {\"before\": \"24 fail (PDF routes)\", \"after\": \"141 fulltext findings carry fulltext_route/format/bytes/body_text_chars; min bytes 49292, min body chars 12161; formats {'pdf': 17, 'jats_xml': 48, 'html': 76}\"}, \"CONTRADICTION_QUERIES_EXECUTED\": {\"before\": \"5 topics without query\", \"after\": \"15 queries logged (5 topics x Europe PMC, arXiv, CrossRef)\"}}. Contradiction queries added: 15; new conflicts recorded: 1 (total 23). Replication rate: 0.933 of findings are single-study or replication_unknown ({'single-study': 224, 'contested': 12, 'disputed': 2, 'replicated': 2}), above the 0.70 ceiling; nothing relabelled without replication DOIs. Not fixed or partly fixed: OpenAlex daily budget was exhausted, so OpenAlex was not used for any check; one title (10.13140/rg.2.2.26733.14569, ResearchGate DataCite DOI) has only a single-source title; 7 titles are linked to the extracted text by the claim sentence appearing in the CrossRef abstract rather than by a second title; 10.48550/arxiv.2603.16739 was revised on arXiv and its finding was re-sourced to a verbatim table row with its split set to unclear; SATURATION_LOGGED remains unmet because saturation did not fire. Fulltext format split, recounted from"
+  },
+  "cluster_08": {
+    "status": "completed",
+    "evidence_vid": "08c525ee-01f2-48f6-a759-d74ea0c8561b",
+    "search_state_vid": "c3f990ae-369e-4c71-a8f7-d5b69628cddc",
+    "papers": 237,
+    "fulltext": 237,
+    "abstract_only": 0,
+    "conflicts": 22,
+    "dev": [
+      "Two duplicate papers were dropped (10.1145/3857993, 10.1016/j.ins.2022.12.088), so the complete-findings count fell from 239 to 237.",
+      "OpenAlex had no daily budget left (429) during the send-back, so the 8 OpenAlex contradiction queries were not executed. Each topic's contradiction queries ran on Europe PMC and arXiv only; the OpenAlex runs are queued in search_state.",
+      "17 fulltexts exist only as PDFs (no arXiv HTML at any version, no PMC copy). They were kept as fulltext with fulltext_format=pdf, so the validator's FULLTEXT_HONEST <body>-tag criterion still fails for them.",
+      "Sentence verification accepts 19 claim and 19 effect sentences matching only up to whitespace/punctuation (run-together table text), plus 2 claim and 8 effect sentences matching only after removing inline LaTeX/MathML markup. These are not character-exact matches.",
+      "Title, authors, year and venue were added to findings as the send-back required. This departs from the evidence skill's schema-only rule; all values come from API responses.",
+      "The headline-numbers figure_data CSV (a939aef7) still holds rows for the 2 dropped DOIs. It was not edited because the send-back limited edits to the evidence and search_state files; the figure_data rows inside the evidence file were removed.",
+      "6 findings still fail the effect-size number-trace rule. replication_unknown (0.6962) is below the ceiling by one finding; the remaining unknowns are mostly paper-specific state-of-the-art claims with no replication found.",
+      "Saturation was not fired and continuation is still required: 5309 screened-in candidates remain unextracted."
+    ],
+    "notes": "Phase 2V send-back remediation of frame 6 (no new papers added in the send-back; new_papers_this_frame=39 refers to frame 6). Dropped 2 duplicates: 10.1145/3857993 (unregistered DOI, duplicate of 10.48550/arxiv.2605.01238) and 10.1016/j.ins.2022.12.088 (journal version extracted from the same arXiv HTML as 10.48550/arxiv.2203.09477), so 239 -> 237. Every finding now carries API title/authors/year/venue (CrossRef 131, arXiv API 106, OpenAlex fallback 2), doi_resolution (doi.org Handle API, 237/237 resolved), fulltext_route/format/bytes/body_text_chars from a fresh re-retrieval (124 JATS XML, 96 HTML, 17 PDF), and a provenance_check. SOURCE_PROVENANCE: index 98 (10.48550/arxiv.2602.11558) claim re-sourced from a body sentence; the two Springer chapters are now checked against Semantic Scholar and arXiv-preprint abstracts; 0 claim sentences appear in any abstract. 10 sentences stored from a math-dropping rendering were replaced with exact body spans. Contradiction queries: 24 logged for the 4 topics (8 Europe PMC + 8 arXiv executed; 8 OpenAlex not executed, daily_budget 429). New conflicts: 3 (22 total). Replication: 19 upgrades with verbatim replication_basis (10 contested, 9 independently_replicated with distinct last authors); replication_unknown 165/237 = 0.6962. Unresolved: FULLTEXT_HONEST still fails for the 17 PDF-only fulltexts (no <body> tag possible); 6 effect-size number-trace residuals remain."
+  },
+  "cluster_09": {
+    "status": "completed",
+    "evidence_vid": "3d53b866-b865-4963-aef6-c43d0977b4fb",
+    "search_state_vid": "881cd8a4-6864-41fc-9f01-626946f6ac0d",
+    "papers": 240,
+    "fulltext": 239,
+    "abstract_only": 1,
+    "conflicts": 23,
+    "dev": [
+      "Per-frame findings budget (40) reached in frame 6; saturation did not fire; continuation_required=true (unchanged by remediation).",
+      "OpenAlex returned HTTP 429 (daily budget) during Phase 2V remediation; CrossRef substituted as the second general database for the 4 contradiction-query topics.",
+      "arXiv export API returned empty bodies for 2 title lookups; arXiv abstract pages (arxiv.org/abs) used instead.",
+      "Not fixed (outside the failed checks, not flagged by Phase 2V): 81 effect_size strings cite numbers absent from their own source sentence (75 present elsewhere in the body, 6 absent from it); listed in phase2v_remediation.known_unflagged_issue.",
+      "Findings now carry title/authors/year/venue from CrossRef/DataCite on coordinator instruction, superseding the skill's schema-only rule for those fields.",
+      "No contact email available in the analysis kernel; CrossRef queried without mailto.",
+      "Frame-6 scope reductions still apply: fulltext routes resolved for 160 of 353 ranked candidates; forward snowball capped at 100 citing works per seed; DBLP unavailable (HTTP 202)."
+    ],
+    "notes": "Phase 2V remediation of cluster_09. Before -> after: NULLS_NOT_STRINGS 190 -> 0; CLAIM_DIFFERS_FROM_SOURCE 4 -> 0; SOURCE_LENGTH 1 -> 0; DOI_TITLE_CROSSCHECK no titles -> 240/240 with API title (CrossRef 92, DataCite 148), 238 match, 2 arXiv in-document title revisions; doi_resolution 240/240 resolved via the doi.org Handle API; FULLTEXT_HONEST 7 PDF fails -> all 239 fulltexts re-retrieved and passing the amended criterion; SOURCE_PROVENANCE 2 not_run -> abstracts retrieved from arXiv and sentences confirmed absent; CONTRADICTION_QUERIES_EXECUTED 4 topics missing -> 17 queries logged (CrossRef, Europe PMC, arXiv; OpenAlex HTTP 429), 3 new conflicts (23 total). Re-retrieval also exposed 26 stored source-sentence fields (in 18 findings) that no longer matched the body verbatim (math dropped or table separators); these were re-sourced, and 9 effect_size strings were restricted to numbers in their sentence. Known, unflagged and not fixed: 81 effect_size strings (mostly frames 1-5) cite numbers not in their own source sentences (75 present elsewhere in the body, 6 absent from it). No findings dropped. Replication-unknown rate 0.700."
+  },
+  "cluster_10": {
+    "status": "completed",
+    "evidence_vid": "875a7c46-eb9f-49a4-8fe2-4e939c2c3f2e",
+    "search_state_vid": "3224d1bd-e3c7-4646-9ae5-6b10ad1df2f1",
+    "papers": 200,
+    "fulltext": 168,
+    "abstract_only": 32,
+    "conflicts": 13,
+    "dev": [
+      "Per-frame budget: 46 papers extracted in frame 5 but 40 merged (40-per-frame cap); 5 complete drafts saved unmerged (artifact 0e47fac5) and 1 intracranial paper (10.48550/arxiv.2609.36087) excluded after extraction as not scalp EEG.",
+      "Extraction backlog not processed: 1968 screened-in candidates not extracted (about 1,500 screened only by rule_v1, precision 0.671; 57 reviews)",
+      "Per-paper document text capped at about 42,000 characters (related-work/reference sections dropped) to stay under the LLM token ceiling; frame 5: about 499k tokens screening (utility tier), 734k extraction and 101k second-rater (reasoning tier); total about 1335k",
+      "Snowball round 3 partial: continued in frame 5: S2 citations of 6 more seeds and S2 references of 6 seeds (1 elided); round 3 remains partial (16 of 200 extracted papers used as round-3 seeds)",
+      "PubMed pass screened on titles only (esummary carries no abstracts); 200 of 257 hits examined.",
+      "Publisher fulltext tiers 1-2 (Elsevier, Springer) unavailable (no keys); DBLP unavailable (HTTP 202 bot-challenge, frame 1 evidence, not re-probed); venues covered via OpenAlex/Semantic Scholar.",
+      "Not done: FM-checklist re-audit of 13 prior-frame records that mention pretraining/foundation models but have no checklist record (carried over, not done in frame 5)",
+      "Phase 2V remediation: findings now carry title, authors, year, venue, metadata_source, doi_resolution and fulltext provenance fields per coordinator instruction, extending the skill's schema-only finding fields.",
+      "Contradiction queries ran on CrossRef instead of OpenAlex (OpenAlex HTTP 429 daily_budget); CrossRef hit counts are whole relevance-ranked totals, and only 50 records per query were examined.",
+      "5 findings re-marked or adjusted at remediation: 4 fulltext -> abstract_only (claim sentence verbatim in abstract; effect-sentence location recorded separately); effect sizes nulled for 10.1155/2023/3198066 and 10.48550/arxiv.2211.02024 (table dumps) rather than re-extracted."
+    ],
+    "notes": "Phase 2V remediation applied (validator report 9a3fa493). Evidence v11 (c04eeab7): 200 papers with complete findings records, 0 dropped. All 200 DOIs registered at doi.org (Handle responseCode 1); title/authors/year/venue from CrossRef 139 / DataCite 44 / arXiv API 17, all titles match the extracted paper. All 168 fulltext findings re-retrieved and measured (71 JATS XML, 69 HTML, 28 PDF; min PDF body 14,338 chars); every source sentence re-found (13 modulo whitespace/math/PDF line-number tokens). fulltext_count/abstract_only_count are finding-level source-sentence location (168/32) after 4 claims verbatim in abstracts were re-marked abstract_only; paper-level genuine fulltext retrieval remains 180. Sentence repairs: heading-fused (0,12,22,29), [math] placeholders (39), 40-char claim (42) replaced, unfindable table effect size (112) nulled. 9 contradiction queries (CrossRef, arXiv, Europe PMC; OpenAlex daily budget exhausted) for the 3 uncovered topics; 2 new open conflicts (topographic attribution validity; frozen-FM linear probing); none found for physiologically-informed/hybrid models. Replication: single-study 163, replicated 19, disputed 18; replication_unknown rate 0.000 (0.815 if single-study is read as unknown). Frame-5 results unchanged: pass-level saturation fired (passes 90-94 <2%), floor met. cluster_10 has no required_coverage_items in gate_scope. Flag: 10.1088/1741-2552/ac6770 (earlier frame) is intracranial EEG and may be out of scope; left in pending coordinator decision. Effect-size provenance fix (evidence v12): every finding records effect_size_source_location (fulltext_body 144, abstract 22, none 34); 4 abstract_only findings whose effect sentence is from the body (10.1109/bibm52615.2021.9669400, 10.1016/j.bspc.2023.105032, 10.1109/tpami.2023.3292062, 10.1109/tnsre.2023.3330922) carry body-retrieval provenance; 10.48550/arxiv.2211.02024 table-dump effect size nulled; 10.1016/j.jneumeth.2016.10.008 effect sentence stripped of HTML markup and replaced by the verbatim abstract sentence."
+  },
+  "cluster_11": {
+    "status": "completed",
+    "evidence_vid": "97b31f52-8c7c-4488-9e89-5e535ffe45bb",
+    "search_state_vid": "4bfffb27-2143-40b6-bb65-ab05f5c13b8f",
+    "papers": 240,
+    "fulltext": 220,
+    "abstract_only": 20,
+    "conflicts": 24,
+    "dev": [
+      "Saturation not fired under the unchanged ROUTE-1 OR ROUTE-2 criterion; a coordinator bound on ROUTE 2 is still required.",
+      "OpenAlex daily budget exhausted: snowball forward remainders and 5 OpenAlex retry passes not run; OpenAlex abstracts not re-fetchable this session (some abstract_only findings rely on abstract blocks of retrieved fulltext and the validator's OpenAlex match).",
+      "Semantic Scholar 429 and DBLP 202 bot-challenge; DBLP not used.",
+      "REPLICATION_UNKNOWN_CEILING not met: final rate 0.7811 > 0.70; 25 of 28 model-proposed upgrades rejected on audit rather than accepted to reach the ceiling.",
+      "1 finding dropped in remediation (10.5281/zenodo.23060565 docx-sourced result); that paper re-marked abstract_only; 17 findings relabelled fulltext -> abstract_only after provenance self-checks.",
+      "Findings now carry title/authors/year/venue/doi_resolution/fulltext fields (and abstract_source where relevant) at the coordinator's instruction, extending the Phase-2 schema-only finding fields.",
+      "Frame-6 extraction input truncated per paper to first 28,000 body characters plus keyword excerpts."
+    ],
+    "notes": "Phase-2V remediation round 1 (validator 9a3fa493): 859 findings (748 fulltext-sourced, 111 abstract-sourced; 1 dropped: 10.5281/zenodo.23060565 docx-sourced ELR result), 240 complete papers (220 fulltext, 20 abstract_only). All 240 DOIs resolve at doi.org; title/authors/year/venue from arXiv API/CrossRef/DataCite/Europe PMC on every finding; 220/221 fulltexts re-retrieved and pass the amended criterion. Named per-finding failures fixed (5 SOURCE_LENGTH, 5 SOURCE_PROVENANCE, 6 CLAIM_DIFFERS_FROM_SOURCE); self-check relabels: 4 sentences found in API abstracts, 13 sentences located only in the abstract block of the retrieved text (version differs from API abstract), all now abstract_only with abstract_source and 'Section: Abstract'; every abstract_only finding carries 'Section: Abstract' and no fulltext fields. 15 contradiction queries (5 topics x arXiv, Europe PMC, PubMed) logged with hit counts; 5 new conflicts; 4 false_consensus_risk evidence gaps. replication_unknown 0.7811 (was 0.7849): strict audit kept 3 of 28 proposals; REPLICATION_UNKNOWN_CEILING still fails. Saturation not fired; ROUTE-2 bound still needs a coordinator decision."
+  }
+}

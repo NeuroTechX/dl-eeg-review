@@ -1,0 +1,150 @@
+{
+  "cluster_01": {
+    "status": "completed",
+    "evidence_vid": "b1a653c6-7643-4923-8653-9cbe9f4b1fa0",
+    "papers": 310,
+    "dev": [
+      "No findings were added or dropped (318 findings, 310 papers, unchanged); search_state was not re-saved because no new searches were run.",
+      "One number was removed rather than cited: the '[99.1-100.0%]' interval in finding 164, because the source PDF's text layer merges the bounds into '99.1100.0'.",
+      "Index 275 was declared a detector false positive and given no checklist verdicts, with the reason recorded in paper_coding; it is counted as handled, not as coded.",
+      "Beyond the 21 listed findings, seven pre-existing checklist records whose verdicts carried free-text suffixes were split into bare verdict plus evidence sentence - the same defect class that caused the coverage miss.",
+      "For the 14 papers that had no coding record at all, only the foundation-model scrutiny block was added; their seven anchor data-item dimensions were not re-coded this round, and each record says so in coding_scope."
+    ],
+    "notes": "PHASE 2V ROUND-4 (TARGETED). New evidence version b1a653c6-7643-4923-8653-9cbe9f4b1fa0 (v5 of artifact 52aa8dba). search_state unchanged (v4, 35f3c31e) - no new searches were required this round. 318 findings over 310 papers: none added, none dropped. | SOURCE_PROVENANCE before 313 pass / 5 fail; after 318 pass / 0 fail. Indices 16 (10.48550/arxiv.2506.23075), 22 (10.1016/j.neuroimage.2020.117021), 23 (10.1016/j.neuroimage.2022.119521) and 102 (10.48550/arxiv.2611.21781) had claim sentences lying in the paper's own abstract section inside the retrieved document; each was re-sourced to a verbatim sentence from the body (Results or Discussion) that supports the same claim, verified to sit after the Introduction heading. Index 309 (10.1093/schbul/sbae150) was abstract_only with a sentence that no retrieved abstract contained - an artefact of structured-abstract markup; it now quotes the Europe PMC abstract verbatim ('The classification models robustly discriminated SCZ from HC (balanced accuracy, BAC = 72.7%, P < .001), ...'), with abstract_text and abstract_source (database + URL) recorded. All 318 claim sentences re-verified against the retrieved text. | FM_CHECKLIST_COVERAGE before 25 of 46 fm-benefit findings with all five verdicts, 21 missing; after 20 newly coded with all five verdicts (34 reported, 66 not_reported; every reported verdict carries a verbatim sentence from that paper's retrieved text) and 1 declared a detector false positive. Index 275 (10.3390/brainsci15050460) was flagged on the term 'contrastive': its mirror-contrastive loss is part of supervised end-to-end training and the paper makes no pretraining, SSL-pretraining or foundation-model benefit claim, so no verdicts were assigned and fm_claim is recorded false with the reason. Seven pre-existing records stored verdicts as free text ('reported - compared against ...'), which is why the checker saw them as missing; these are now a bare verdict token plus a separate fm_checklist_evidence sentence. "
+  },
+  "cluster_02": {
+    "status": "completed",
+    "evidence_vid": "3f8cc973-ea9b-4a80-b926-398891ade198",
+    "papers": 305,
+    "dev": [
+      "One new finding added (304 -> 305): the braindecode Zenodo software record 10.5281/zenodo.8214376, as the send-back permitted. No findings were dropped in round 4.",
+      "Nine of the 13 re-sourced findings had their claim narrowed to what the new body sentence supports; the earlier claims were not retained unsupported.",
+      "Index 85 could not be re-marked abstract_only as first planned (its sentence is not verbatim in the arXiv API abstract), so it was re-sourced to a Results sentence and stays fulltext.",
+      "Index 206 has no retrievable fulltext (IEEE record, abstract only), so its five checklist verdicts rest on the abstract alone and are all not_reported.",
+      "REPLICATION_UNKNOWN_CEILING (0.823) and SATURATION_LOGGED untouched, per instruction; 43 abstract_only findings remain flagged as not re-verifiable because no text is retrievable for them."
+    ],
+    "notes": "PHASE-2V ROUND-4. New evidence version 3f8cc973-ea9b-4a80-b926-398891ade198 (v4 of artifact c94d729f). Findings 304 -> 305 (0 dropped, 1 added: the braindecode record). Search state unchanged (85ce7f40-fec5-4b1b-a60a-23b32f3c00b0).\nSOURCE_PROVENANCE 291 pass / 13 fail -> 13 fixed, 0 residual as re-measured here. For each flagged finding I re-fetched the arXiv HTML, separated the document's abstract section from the body, and required the new sentence to be verbatim in the body, absent from the arXiv API abstract AND absent from the first 3,500 characters (the document's own abstract region). 12 were re-sourced to body sentences (indices 44, 90, 114, 120, 155, 157, 212, 215, 222, 266, 273, 276) and 9 of those had their claim narrowed to what the new sentence supports; index 85 was first re-marked abstract_only but the sentence is not verbatim in the arXiv API abstract, so it too was re-sourced to a Results sentence ('The proposed LaBraM-RF framework achieved a superior ROC-AUC of 89.4% +/- 3.5% ...'), keeping it fulltext. After the sentence changes I re-ran effect-size traceability on all 13: no number became untraceable, so no further pruning was needed; untraced effect-size cases across the cluster remain 0.\nFM_CHECKLIST_COVERAGE 49/54 with all five -> 54/54. The 5 flagged findings (113, 206, 224, 242, 244) previously carried 'n/a' placeholders; each now has all five verdicts taken from the paper's own text, with a verbatim sentence wherever a verdict is reported or contradicted, plus an fm_checklist_note recording why the checklist applies. Index 113 (bottleneck over pretrained CodeBrain/CBraMod backbones): subject_identity_confound reported ('... subject identity is attenuated but not removed from intermediate representations'), split_protocol_match reported ('All splits are subject-disjoint before windowing'), the other three not_reported. Index 224 (LOSO encoder pre-training + decoder calibration): split_protocol_match contradicted - it evaluates leave-one-subj"
+  },
+  "cluster_03": {
+    "status": "completed",
+    "evidence_vid": "4fc89efb-a834-4332-ac38-394eb8009158",
+    "papers": 236,
+    "dev": [
+      "Three FM-checklist candidates (indices 74, 132, 241) were declared detector false positives rather than given verdicts, because none of them claims that a pretrained or self-supervised model beats a baseline; the reason and the verbatim claim sentence for each are recorded in the evidence file under fm_checklist_false_positives.",
+      "For index 48 the subject_identity_confound verdict is 'contradicted' rather than 'not_reported' because the paper's own protocol sentence shows sample-level random folds; the quoted protocol sentences describe DEAP and DREAMER, while the finding's numbers are from SEED, for which the paper states no split protocol at all.",
+      "SATURATION_LOGGED and REPLICATION_UNKNOWN_CEILING were not acted on, as instructed; the cluster still has not saturated and the replication_unknown rate is unchanged at 0.6916.",
+      "No new searches, findings or conflicts were added this frame, so paper and conflict counts are unchanged at 236 and 23."
+    ],
+    "notes": "PHASE 2V ROUND-4 (TARGETED) \u2014 cluster_03. New evidence version_id 4fc89efb-a834-4332-ac38-394eb8009158 (version 19 of artifact 05d85f2d-c26d-443c-9702-c78a1cce3863). papers_extracted_with_findings = 236, findings = 308. FINDINGS DROPPED: none. All counts re-measured on the saved artifact after read-back.\n\n1. SOURCE_PROVENANCE 5 fail -> 0. All five were fulltext findings whose claim_source_sentence sat inside the paper's own abstract section in the retrieved document. Each was re-sourced to a verbatim sentence that occurs AFTER the Introduction heading and is absent from every registry abstract I could fetch (Europe PMC, DataCite):\n  - 66 (10.48550/arxiv.2609.31195) -> 'GEDAI and SQI-guided GEDAI were the only methods that consistently improved median MAE and R2 across datasets and architec- tures, whereas the other seven methods produced significant gains in only 17 of 126 baseline comparisons...'; the previous abstract sentence was moved into effect_size_source_sentence so the dMAE numbers stay traced.\n  - 91 (10.48550/arxiv.2607.22778) -> 'On Cho2017, the 52 subjects were associated with 42 distinct winning pipelines...', with the PhysionetMI and oracle-retention sentences added to effect_size_source_sentence.\n  - 92 (same DOI) -> 'On Cho2017, the strongest family-level result was obtained with cov- tgsp in the 8-30 Hz band, which reached a mean subject-level accuracy of 0.712 \u00b1 0.140...', plus the Zhou2016 sentence carrying 0.832.\n  - 142 (10.48550/arxiv.2607.24519) -> 'Across 20 label permutations the encoder means are 0.488\u20130.506...', with the per-encoder AUROC table row as effect_size_source_sentence.\n  - 219 (10.48550/arxiv.2601.21521) -> 'Multi-band tok- enization (T = 3) further improves performance across all datasets (BCI2a: 99.33%\u00b10.39%, +3.96pp; ...) and reducing variance by 89\u201396%...'.\n  Read-back confirms 5/5 are verbatim in the body and positioned after the Introduction heading.\n\n2. EFFECT-SIZE untraced 1 -> 0. Index 47 (10.1088/1741-2552/abb580): th"
+  },
+  "cluster_04": {
+    "status": "completed",
+    "evidence_vid": "17901d14-ac05-47a4-90e8-75c1a9f24727",
+    "papers": 241,
+    "dev": [
+      "No findings added or dropped; count stays 241 and replication statuses were left untouched.",
+      "Finding 236 was declared non-applicable for the foundation-model checklist rather than given five verdicts: it makes no pretraining-benefit claim and is abstract-only, so verdicts would have been inferred.",
+      "Finding 88's effect_size subject count was rewritten from '9 subjects' to 'nine subjects' to match the paper's wording; no claim text was altered.",
+      "SATURATION_LOGGED and REPLICATION_UNKNOWN_CEILING remain failing checks, excluded from this round by instruction and handled as documented exits, so cluster counts stay interim."
+    ],
+    "notes": "PHASE 2V ROUND-4 (targeted). papers_extracted_with_findings = 241. Findings dropped: NONE. Findings added: NONE. Replication statuses and the saturation log were not touched.\nSOURCE_PROVENANCE 236 pass / 5 fail -> 5 of 5 repaired, all re-sourced to verbatim BODY sentences (text_access stayed fulltext in every case; none re-marked abstract_only, none dropped):\n- 88 (10.48550/arxiv.2606.08594): claim sentence was the paper's own abstract text; replaced with the Results sentence 'Reconstruction-optimized denoising significantly degrades Common Spatial Patterns (CSP) + Linear-Discriminant Analysis (LDA) classification across all nine BCI IV-2a subjects and three artifact types (p = 0.0098 ...)'. effect_size now cites the contaminant table row (0.612 / 0.547) plus the downstream-protocol sentence.\n- 134 (10.48550/arxiv.2503.04156): sentence unmatched in the current PDF rendering; re-sourced to 'SincAlignNet employs 0.34 million parameters ... achieving a much higher accuracy of 92.2%, compared to 56.6% for CNN and 59.1% for BIAnet.' with 'Compared to the CNN baseline, SincAlignNet demonstrated a 14.5% increase in accuracy.' as the effect-size sentence.\n- 149 (10.48550/arxiv.2501.04359): abstract-sourced; replaced with the Related-Work sentence reporting the 18-22% range, with the code-release sentence added as supporting.\n- 150 (10.48550/arxiv.2504.00336): sentence unmatched (reference-number drift between renderings); re-sourced verbatim from the current v1 rendering of the III-C Challenge Results sentence.\n- 184 (10.48550/arxiv.2605.18897): abstract-sourced; replaced with the Methods sentence '...20% for a quick calibration (about 2 to 12 minutes of recording) and 80% for the final test.', with the 1,282-channel sentence as supporting.\nVerification for all five: sentence present in the re-retrieved document, absent from the arXiv-API abstract, and absent from the HTML ltx_abstract block where the document has one.\nFM_CHECKLIST_COVERAGE 37/40 -> 39 with all five verdict"
+  },
+  "cluster_05": {
+    "status": "completed",
+    "evidence_vid": "6039d55b-2d7b-4ee1-adcf-ab3735c18611",
+    "papers": 237,
+    "dev": [
+      "REPLICATION_UNKNOWN_CEILING (0.7671) and SATURATION_LOGGED left as documented exits per instruction.",
+      "papers_extracted_with_findings = 237 unique works across 241 DOIs.",
+      "FM_CHECKLIST_COVERAGE: report listed no missing cases, so no verdicts were added.",
+      "Finding 48: table-only values removed from effect_size rather than cited, because the table prints them without leading zeros.",
+      "Five findings moved from fulltext to abstract_only, lowering the fulltext count (per work 177 -> 172).",
+      "EEGDINO still missing; DBLP not used."
+    ],
+    "notes": "Phase 2V round 4: evidence af30fc0d (v14) -> 6039d55b (v15); 249 findings, 0 dropped; 237 unique works (241 DOIs). fulltext/abstract_only per work 172/65 (per DOI 173/68; per finding 176/73). Before -> after (my measurement): SOURCE_PROVENANCE 11 fail -> 0: 6 re-sourced to verbatim body sentences not in the in-document or API abstract (49, 72, 141, 151, 155, 207); 5 re-marked abstract_only with the verbatim in-document abstract recorded as abstract_text (0, 16, 174, 201, 204), each sentence verified verbatim in it. FM_CHECKLIST_COVERAGE: report lists 0 missing (159/159), no change. Effect-size untraced 3 -> 0: 30 cites the abstract sentence with 10x/6x; 208 cites the body sentence stating about 100 times; 48 drops table-only values (.60/.58/.74, printed without leading zeros) and attributes 0.83 to the linear decoder as the body states. CONTRADICTION_QUERIES_EXECUTED: 5 uncovered topics -> 20 queries added, all HTTP 200 (Europe PMC, PubMed, CrossRef, OpenAlex; 4 per topic); executed contradiction queries now cover 9 of 9 topics; full log embedded in evidence (contradiction_queries) and search_state. 1 new conflict (test-time adaptation, 10.48550/arXiv.2509.26301 vs 10.48550/arXiv.2604.16926); 25 total. FALSE_CONSENSUS_RISKS_IDENTIFIED: 0 -> 5 evidence_gaps typed false_consensus_risk (pretraining benefit vs random-init; subject-disjoint generalisation; scaling; FM superiority over specialists; openness/release), each naming the claim, quantified evidence base from checklist verdicts and evidence DOIs. Replication and saturation untouched per instruction."
+  },
+  "cluster_06": {
+    "status": "completed",
+    "evidence_vid": "1c91146b-8fa5-4fe0-a47c-300844552ba5",
+    "papers": 239,
+    "dev": [
+      "No SOURCE_PROVENANCE or FM_CHECKLIST_COVERAGE changes were made because the round-3 report lists no failures or missing cases for cluster_06 under those items.",
+      "For 7 effect-size cases, numbers were rewritten in the source's own notation (leading-dot decimals, written-out numerals) rather than adding derivations; '(12/14 seizures)' was removed from finding 97 as untraceable.",
+      "Pruned redundant and citation-marker-only supporting sentences from earlier rounds (findings 92, 97, 209 and others), beyond the 7 cases the report lists.",
+      "SATURATION_LOGGED and REPLICATION_UNKNOWN_CEILING not acted on, per instruction (documented exits)."
+    ],
+    "notes": "Phase 2V round-4 remediation of cluster_06 (input 4ba28b80). SOURCE_PROVENANCE: 0 fails in the round-3 report, no change. FM_CHECKLIST_COVERAGE: 48/48 covered, missing none, no change. Effect-size untraced: 7 -> 0 by my re-check. 25 (10.48550/arxiv.2602.23605) got the verbatim body sentence for '50 samples per class ... 0.90 AUC'. 54, 107 (Epilepsia leading-dot decimals) and 127, 145, 208, 212 (numerals written as words, 'none of', 'both MAE and JEPA') now state the numbers in the source's own notation, so the three earlier derivation notes were removed as unnecessary. A follow-up audit of round-3 added sentences pruned 16 redundant sentences and replaced or removed sentences matched only through citation markers in 92, 97 and 209; '(12/14 seizures)' was removed from 97 because it appears in no retrieved text. No findings dropped (239). Replication and saturation untouched (documented exits)."
+  },
+  "cluster_07": {
+    "status": "completed",
+    "evidence_vid": "714115b7-12eb-4851-8591-04a42a299794",
+    "papers": 240,
+    "dev": [
+      "Per-frame budget: 40 papers extracted in frame 6 (240 cumulative); 2109 screened-in candidates remain unextracted; saturation did not fire (documented exit for user sign-off), so continuation is required.",
+      "Replication ceiling not met (0.933 single-study); handled as a documented exit, verdicts unchanged.",
+      "FM_CHECKLIST_COVERAGE: no verdicts added for 3 flagged findings (155, 169, 77) because none makes a pretraining-benefit claim; rationale and verbatim sentences recorded per index.",
+      "Effect sizes at indices 27 and 222: supporting sentences replaced and one effect_size rewritten to the source's wording; claims unchanged.",
+      "Semantic Scholar keyword search throttled; DBLP not used; publisher fulltext APIs unavailable."
+    ],
+    "notes": "Phase 2V round 4 (report ca92ded3): evidence v25 714115b7; 240 findings, none dropped. SOURCE_PROVENANCE already 240/240 pass in round 3; no change (index 70 flag is informational: sentence verbatim in body). Effect-size untraced: 2 -> 0. Index 27: spurious supporting sentence replaced by the verbatim body sentence naming the 2-way top-1 / 10-way top-3 metrics. Index 222: '2 of 12 patients >= 80%' rewritten to the abstract's wording ('two of the 12 patients achieved VT3 accuracy >=80%'), supported by two verbatim abstract sentences; a spurious VT2 supporting sentence was removed. FM_CHECKLIST_COVERAGE: 2 strict (155, 169) and 1 broad (77) flagged; none makes a pretraining/foundation-model benefit claim, so no verdicts were added. 155 says its method avoids pretraining; 169 is a trial protocol describing a pretrained, fine-tuned network with no outcome; 77 mentions fine-tuning only as a limitation of other methods. Each is documented with a verbatim sentence in phase2v_round4.fm_checklist_not_applicable. SATURATION_LOGGED and REPLICATION_UNKNOWN_CEILING were not acted on (documented exits). || Phase 2V round 3 (report 5eaa166b): evidence v24 d2e41f72, 240 findings, none dropped. SOURCE_PROVENANCE: 7 fail -> 0 expected (indices 53,78,102,104,105,119 re-marked abstract_only, sentence verbatim in the arXiv HTML abstract block; index 16 carries the arXiv API abstract it was taken from). A further case (22, sentence in the abstract printed in its arXiv PDF) was also re-marked. 20 not_run -> abstract_text and abstract_source (database plus URL) recorded on all 106 abstract-only findings; index 231 (fulltext) has its PDF-head abstract recorded, and its sentence is not in it. FULLTEXT_HONEST: 4 not_run -> 4 PDFs saved as artifacts with fulltext_artifact_vid (aae0a6 96ca565e, ijcai 2247efc8, ac3044 658cbc4f, interspeech cd30f62a). Effect-size traceability (my recount): before 133 own / 58 elsewhere / 16 nowhere / 21 no-number (validator: 67 / 117 / 15 / 21, with 8 not retriev"
+  },
+  "cluster_08": {
+    "status": "completed",
+    "evidence_vid": "e97e3589-e566-4649-b58f-69286b00ac9b",
+    "papers": 237,
+    "dev": [
+      "Index 22 (10.3390/brainsci12101416) is still counted by the validator's strict-term FM detector. I judged it to make no pretraining or SSL benefit claim and did not add checklist verdicts, as instructed for false positives.",
+      "For index 171, release_status is not_reported even though code is released, because no weights or code licence are stated. The code sentence is stored as partial_evidence.",
+      "The two effect-size fixes rewrite model-name labels, not measurements. They are traced by my own check only; the validator has not re-run them.",
+      "Saturation (not fired) and the replication ceiling were left as documented exits, as instructed. Continuation is still required, with 5309 candidates unextracted.",
+      "The headline-numbers figure CSV (a939aef7) still lists the 2 DOIs dropped in round 2. It was not edited because edits were limited to cluster_08's evidence file."
+    ],
+    "notes": "Round-4 targeted fixes, no findings dropped (237). SOURCE_PROVENANCE: the round-3 report lists 0 fails for cluster_08, so no change. Effect-size untraced: 2 before, 0 expected after. Index 32 (10.3389/fninf.2021.777977): model label 'CNN-LSTM 2' replaced by the source's '13-layer 1D-CNN-LSTM'. Index 79 (10.48550/arxiv.2408.07822): effect_size uses the source spelling 'GPT4' and adds a verbatim supporting sentence naming 'GPT-4'. FM_CHECKLIST_COVERAGE: index 171 (10.48550/arxiv.2402.14213, contrastive self-supervised method beating CorrCA) received all five verdicts (split_protocol_match reported; the other four not_reported; code-only release recorded as partial_evidence under release_status). Indices 22, 123 and 205 were judged detector false positives with reasons logged per index (22: 'self-supervised' names a regression target with no SSL benefit claim; 123: CNN+SVM channel selection; 205: negative continual-learning result). Strict-terms missing 1->1 (index 22, false positive); broad-terms missing 4->3 (all false positives). SATURATION_LOGGED and REPLICATION_UNKNOWN_CEILING not acted on, per instruction."
+  },
+  "cluster_09": {
+    "status": "completed",
+    "evidence_vid": "7ce5066c-98c3-436e-955a-9cc49f9c3e9f",
+    "papers": 240,
+    "dev": [
+      "Per-frame findings budget (40) reached in frame 6; saturation did not fire; continuation_required=true (saturation and replication ceiling left to user sign-off as instructed).",
+      "FM checklist verdicts for 3 findings were proposed by a model from the retrieved body, verbatim-verified, and audited; 4 verdicts corrected by the reviewing agent.",
+      "10 detector-flagged findings judged not to make a pretraining/foundation-model benefit claim; reasons recorded per index rather than verdicts added.",
+      "Frame-6 scope reductions still apply: fulltext routes resolved for 160 of 353 ranked candidates; forward snowball capped at 100 citing works per seed; DBLP unavailable (HTTP 202)."
+    ],
+    "notes": "Phase 2V round 4 for cluster_09: SOURCE_PROVENANCE 0 fails and effect-size untraced 0 in the round-3 report, so unchanged. FM_CHECKLIST_COVERAGE: five-point checklist added for findings 212, 234 and 143 (pretraining-benefit claims), with 4 audit corrections to model-proposed verdicts; 10 other flagged findings (139, 167, 219 from the strict list; 20, 131, 137, 152, 160, 217, 223 from the broad list) make no pretraining/foundation-model benefit claim, with per-index reasons recorded in phase2v_remediation_round4. FM checklist now applied to 55 papers. No findings dropped. Saturation and replication-ceiling items left to user sign-off as instructed."
+  },
+  "cluster_10": {
+    "status": "completed",
+    "evidence_vid": "a5d18109-514a-44d1-a706-ff5c2b1931ae",
+    "papers": 200,
+    "dev": [
+      "Per-frame budget: 46 papers extracted in frame 5 but 40 merged (40-per-frame cap); 5 complete drafts saved unmerged (artifact 0e47fac5) and 1 intracranial paper (10.48550/arxiv.2609.36087) excluded after extraction as not scalp EEG.",
+      "Extraction backlog not processed: 1968 screened-in candidates not extracted (about 1,500 screened only by rule_v1, precision 0.671; 57 reviews)",
+      "Per-paper document text capped at about 42,000 characters (related-work/reference sections dropped) to stay under the LLM token ceiling; frame 5: about 499k tokens screening (utility tier), 734k extraction and 101k second-rater (reasoning tier); total about 1335k",
+      "Snowball round 3 partial: continued in frame 5: S2 citations of 6 more seeds and S2 references of 6 seeds (1 elided); round 3 remains partial (16 of 200 extracted papers used as round-3 seeds)",
+      "PubMed pass screened on titles only (esummary carries no abstracts); 200 of 257 hits examined.",
+      "Publisher fulltext tiers 1-2 (Elsevier, Springer) unavailable (no keys); DBLP unavailable (HTTP 202 bot-challenge, frame 1 evidence, not re-probed); venues covered via OpenAlex/Semantic Scholar.",
+      "Not done: FM-checklist re-audit of 13 prior-frame records that mention pretraining/foundation models but have no checklist record (carried over, not done in frame 5)",
+      "Phase 2V remediation: findings now carry title, authors, year, venue, metadata_source, doi_resolution and fulltext provenance fields per coordinator instruction, extending the skill's schema-only finding fields.",
+      "Contradiction queries ran on CrossRef instead of OpenAlex (OpenAlex HTTP 429 daily_budget); CrossRef hit counts are whole relevance-ranked totals, and only 50 records per query were examined.",
+      "5 findings re-marked or adjusted at remediation: 4 fulltext -> abstract_only (claim sentence verbatim in abstract; effect-sentence location recorded separately); effect sizes nulled for 10.1155/2023/3198066 and 10.48550/arxiv.2211.02024 (table dumps) rather than re-extracted.",
+      "Phase 2V round 3: 4 further findings re-marked fulltext -> abstract_only rather than re-extracting body sentences; effect-size numbers located in tables are traced via effect_size_table_source (verbatim cell text joined with ' | ') rather than a sentence."
+    ],
+    "notes": "Phase 2V remediation applied (validator report 9a3fa493). Evidence v11 (c04eeab7): 200 papers with complete findings records, 0 dropped. All 200 DOIs registered at doi.org (Handle responseCode 1); title/authors/year/venue from CrossRef 139 / DataCite 44 / arXiv API 17, all titles match the extracted paper. All 168 fulltext findings re-retrieved and measured (71 JATS XML, 69 HTML, 28 PDF; min PDF body 14,338 chars); every source sentence re-found (13 modulo whitespace/math/PDF line-number tokens). fulltext_count/abstract_only_count are finding-level source-sentence location (168/32) after 4 claims verbatim in abstracts were re-marked abstract_only; paper-level genuine fulltext retrieval remains 180. Sentence repairs: heading-fused (0,12,22,29), [math] placeholders (39), 40-char claim (42) replaced, unfindable table effect size (112) nulled. 9 contradiction queries (CrossRef, arXiv, Europe PMC; OpenAlex daily budget exhausted) for the 3 uncovered topics; 2 new open conflicts (topographic attribution validity; frozen-FM linear probing); none found for physiologically-informed/hybrid models. Replication: single-study 163, replicated 19, disputed 18; replication_unknown rate 0.000 (0.815 if single-study is read as unknown). Frame-5 results unchanged: pass-level saturation fired (passes 90-94 <2%), floor met. cluster_10 has no required_coverage_items in gate_scope. Flag: 10.1088/1741-2552/ac6770 (earlier frame) is intracranial EEG and may be out of scope; left in pending coordinator decision. Effect-size provenance fix (evidence v12): every finding records effect_size_source_location (fulltext_body 144, abstract 22, none 34); 4 abstract_only findings whose effect sentence is from the body (10.1109/bibm52615.2021.9669400, 10.1016/j.bspc.2023.105032, 10.1109/tpami.2023.3292062, 10.1109/tnsre.2023.3330922) carry body-retrieval provenance; 10.48550/arxiv.2211.02024 table-dump effect size nulled; 10.1016/j.jneumeth.2016.10.008 effect sentence stripped of HTML markup and replac"
+  },
+  "cluster_11": {
+    "status": "completed",
+    "evidence_vid": "ac9975ec-7fc5-48ee-8391-026a99ffc043",
+    "papers": 232,
+    "dev": [
+      "Saturation not fired under the unchanged ROUTE-1 OR ROUTE-2 criterion (documented exit for user sign-off).",
+      "REPLICATION_UNKNOWN_CEILING not met: 0.7818 > 0.70 (documented exit for user sign-off).",
+      "Snowball forward remainders not run (OpenAlex unavailable during frames 5-6).",
+      "Semantic Scholar 429 and DBLP 202 bot-challenge; DBLP not used.",
+      "8 duplicate preprint/published pairs merged in round 3: papers 240 -> 232; 2 duplicate findings and 1 docx-sourced finding dropped across remediation rounds.",
+      "Findings carry title/authors/year/venue/doi_resolution/fulltext/abstract fields at the coordinator's instruction, extending the Phase-2 schema-only finding fields.",
+      "Frame-6 extraction input truncated per paper to first 28,000 body characters plus keyword excerpts."
+    ],
+    "notes": "Phase-2V round-4 (report b8845a96): SOURCE_PROVENANCE 0 fails (no change); FM_CHECKLIST_COVERAGE 0 missing of 62 benefit-claim findings (broad-mention idx 0 and 231 make no pretrained-beats-baseline claim; unchanged); effect-size untraced 1 -> 0 (idx 213 derivation added). 857 findings, 232 papers (212 fulltext, 20 abstract_only) after round-3 merge of 8 preprint/published duplicate pairs. replication_unknown 0.7818 and saturation not fired are documented exits for user sign-off."
+  }
+}

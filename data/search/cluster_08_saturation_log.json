@@ -1,0 +1,6631 @@
+{
+ "block_size": 100,
+ "blocks_below_2pct": 64,
+ "caveats": [
+  "Forward snowball capped at the 200 most-cited citers per seed (OpenAlex sort cited_by_count:desc).",
+  "Round-2 seeds = top-50 by citation not used in round 1.",
+  "PubMed passes screened on title only (esummary has no abstract).",
+  "Semantic Scholar keyword search unavailable (429).",
+  "Frame 2 block indexing restarts at 240 with records_from 23953 (frame-1 block 239 was a 53-record partial block).",
+  "Relevance in frame 2 uses the same rule-based keyword screen as frame 1 (upper bound on manually-screened relevance).",
+  "Semantic Scholar per-paper endpoints served 200 in frame 2; keyword search not retried.",
+  "Frame 3 block indexing continues at 277 from records_from 27642 (frame-2 block 276 was an 89-record partial block).",
+  "Frame 3 relevance uses the same rule-based keyword screen (upper bound on manually-screened relevance); Europe PMC passes yielded 0.5-6%, OpenAlex 1.5-12%.",
+  "Frame 4 block indexing continues at 320 from records_from 31857 (frame-3 block 319 was a 15-record partial block).",
+  "Frame 4 relevance uses the same rule-based keyword screen as frames 1-3 (an upper bound on manually-screened relevance).",
+  "Two frame-4 arXiv passes returned 0 records and contribute 0 to the stream.",
+  "Frame 5 block indexing continues at 361 from records_from 35940 (frame-4 block 360 was an 83-record partial block).",
+  "Frame 5 relevance uses the same rule-based keyword screen as frames 1-4 (an upper bound on manually-screened relevance).",
+  "Frame 5 OpenAlex passes filtered to publication_year 2019-2026.",
+  "Four of eight frame-5 Semantic Scholar per-paper calls returned 0 records (seeds too recent to be indexed with citations/references).",
+  "Frame 6 block indexing continues at 401 from records_from 39925 (frame-5 block 400 was an 85-record partial block).",
+  "Frame 6 relevance uses the same rule-based keyword screen as frames 1-5 (an upper bound on manually-screened relevance); OpenAlex passes filtered to publication_year 2019-2026.",
+  "Frame 6 ran 5 robustness keyword passes after the stream had transiently met the criterion; their yield (3.9%) shows the transient sub-2% run reflected low-relevance per-paper reference lists, not keyword saturation.",
+  "One Semantic Scholar per-paper call (citations of ARXIV:2604.09569) returned 0 records."
+ ],
+ "cluster_id": "cluster_08",
+ "consecutive_below_2pct_pairs_mid_stream": [
+  [
+   161,
+   162,
+   "openalex:referenced_works of top-50 seeds (round 2)"
+  ],
+  [
+   162,
+   163,
+   "openalex:referenced_works of top-50 seeds (round 2)"
+  ],
+  [
+   163,
+   164,
+   "openalex:referenced_works of top-50 seeds (round 2)"
+  ],
+  [
+   172,
+   173,
+   "openalex:referenced_works of top-50 seeds (round 2)"
+  ],
+  [
+   173,
+   174,
+   "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)"
+  ],
+  [
+   185,
+   186,
+   "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)"
+  ],
+  [
+   303,
+   304,
+   "frame 3"
+  ],
+  [
+   304,
+   305,
+   "frame 3"
+  ],
+  [
+   309,
+   310,
+   "frame 3"
+  ],
+  [
+   347,
+   348,
+   "frame 4"
+  ],
+  [
+   388,
+   389,
+   "frame 5"
+  ],
+  [
+   389,
+   390,
+   "frame 5"
+  ],
+  [
+   441,
+   442,
+   "frame 6"
+  ],
+  [
+   445,
+   446,
+   "frame 6"
+  ],
+  [
+   448,
+   449,
+   "frame 6"
+  ],
+  [
+   451,
+   452,
+   "frame 6"
+  ],
+  [
+   454,
+   455,
+   "frame 6"
+  ],
+  [
+   455,
+   456,
+   "frame 6"
+  ],
+  [
+   461,
+   462,
+   "frame 6"
+  ]
+ ],
+ "criterion": "<2% new unique in last 100 (must fire in two consecutive 100-record blocks at the end of the search stream)",
+ "curve": [
+  {
+   "block_index": 0,
+   "new_unique_relevant": 93,
+   "pass_at_block_end": "openalex:EEG emotion recognition deep learning",
+   "rate": 0.93,
+   "records_from": 0,
+   "records_to": 100
+  },
+  {
+   "block_index": 1,
+   "new_unique_relevant": 89,
+   "pass_at_block_end": "openalex:EEG emotion recognition deep learning",
+   "rate": 0.89,
+   "records_from": 100,
+   "records_to": 200
+  },
+  {
+   "block_index": 2,
+   "new_unique_relevant": 54,
+   "pass_at_block_end": "openalex:EEG mental workload deep learning",
+   "rate": 0.54,
+   "records_from": 200,
+   "records_to": 300
+  },
+  {
+   "block_index": 3,
+   "new_unique_relevant": 39,
+   "pass_at_block_end": "openalex:EEG mental workload deep learning",
+   "rate": 0.39,
+   "records_from": 300,
+   "records_to": 400
+  },
+  {
+   "block_index": 4,
+   "new_unique_relevant": 33,
+   "pass_at_block_end": "openalex:EEG driver drowsiness fatigue deep learning",
+   "rate": 0.33,
+   "records_from": 400,
+   "records_to": 500
+  },
+  {
+   "block_index": 5,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "openalex:EEG driver drowsiness fatigue deep learning",
+   "rate": 0.23,
+   "records_from": 500,
+   "records_to": 600
+  },
+  {
+   "block_index": 6,
+   "new_unique_relevant": 75,
+   "pass_at_block_end": "openalex:EEG depression detection deep learning",
+   "rate": 0.75,
+   "records_from": 600,
+   "records_to": 700
+  },
+  {
+   "block_index": 7,
+   "new_unique_relevant": 62,
+   "pass_at_block_end": "openalex:EEG depression detection deep learning",
+   "rate": 0.62,
+   "records_from": 700,
+   "records_to": 800
+  },
+  {
+   "block_index": 8,
+   "new_unique_relevant": 28,
+   "pass_at_block_end": "openalex:EEG ADHD autism classification deep learning",
+   "rate": 0.28,
+   "records_from": 800,
+   "records_to": 900
+  },
+  {
+   "block_index": 9,
+   "new_unique_relevant": 33,
+   "pass_at_block_end": "openalex:EEG ADHD autism classification deep learning",
+   "rate": 0.33,
+   "records_from": 900,
+   "records_to": 1000
+  },
+  {
+   "block_index": 10,
+   "new_unique_relevant": 77,
+   "pass_at_block_end": "openalex:EEG schizophrenia classification deep learning",
+   "rate": 0.77,
+   "records_from": 1000,
+   "records_to": 1100
+  },
+  {
+   "block_index": 11,
+   "new_unique_relevant": 60,
+   "pass_at_block_end": "openalex:EEG schizophrenia classification deep learning",
+   "rate": 0.6,
+   "records_from": 1100,
+   "records_to": 1200
+  },
+  {
+   "block_index": 12,
+   "new_unique_relevant": 62,
+   "pass_at_block_end": "openalex:EEG emotion recognition subject-independent cross-subject",
+   "rate": 0.62,
+   "records_from": 1200,
+   "records_to": 1300
+  },
+  {
+   "block_index": 13,
+   "new_unique_relevant": 58,
+   "pass_at_block_end": "openalex:EEG emotion recognition subject-independent cross-subject",
+   "rate": 0.58,
+   "records_from": 1300,
+   "records_to": 1400
+  },
+  {
+   "block_index": 14,
+   "new_unique_relevant": 26,
+   "pass_at_block_end": "openalex:EEG emotion recognition data leakage inflated accuracy",
+   "rate": 0.26,
+   "records_from": 1400,
+   "records_to": 1500
+  },
+  {
+   "block_index": 15,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:EEG emotion recognition data leakage inflated accuracy",
+   "rate": 0.13,
+   "records_from": 1500,
+   "records_to": 1600
+  },
+  {
+   "block_index": 16,
+   "new_unique_relevant": 16,
+   "pass_at_block_end": "openalex:consumer-grade wearable EEG mental state deep learning",
+   "rate": 0.16,
+   "records_from": 1600,
+   "records_to": 1700
+  },
+  {
+   "block_index": 17,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:consumer-grade wearable EEG mental state deep learning",
+   "rate": 0.13,
+   "records_from": 1700,
+   "records_to": 1800
+  },
+  {
+   "block_index": 18,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "openalex:EEG attention engagement decoding neural network",
+   "rate": 0.22,
+   "records_from": 1800,
+   "records_to": 1900
+  },
+  {
+   "block_index": 19,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "openalex:EEG attention engagement decoding neural network",
+   "rate": 0.23,
+   "records_from": 1900,
+   "records_to": 2000
+  },
+  {
+   "block_index": 20,
+   "new_unique_relevant": 34,
+   "pass_at_block_end": "openalex:EEG emotion foundation model pretraining",
+   "rate": 0.34,
+   "records_from": 2000,
+   "records_to": 2100
+  },
+  {
+   "block_index": 21,
+   "new_unique_relevant": 34,
+   "pass_at_block_end": "openalex:EEG emotion foundation model pretraining",
+   "rate": 0.34,
+   "records_from": 2100,
+   "records_to": 2200
+  },
+  {
+   "block_index": 22,
+   "new_unique_relevant": 47,
+   "pass_at_block_end": "openalex:EEG stress detection deep learning",
+   "rate": 0.47,
+   "records_from": 2200,
+   "records_to": 2300
+  },
+  {
+   "block_index": 23,
+   "new_unique_relevant": 39,
+   "pass_at_block_end": "openalex:EEG stress detection deep learning",
+   "rate": 0.39,
+   "records_from": 2300,
+   "records_to": 2400
+  },
+  {
+   "block_index": 24,
+   "new_unique_relevant": 37,
+   "pass_at_block_end": "openalex:EEG vigilance estimation neural network",
+   "rate": 0.37,
+   "records_from": 2400,
+   "records_to": 2500
+  },
+  {
+   "block_index": 25,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:EEG vigilance estimation neural network",
+   "rate": 0.21,
+   "records_from": 2500,
+   "records_to": 2600
+  },
+  {
+   "block_index": 26,
+   "new_unique_relevant": 33,
+   "pass_at_block_end": "openalex:EEG working memory load classification convolutional",
+   "rate": 0.33,
+   "records_from": 2600,
+   "records_to": 2700
+  },
+  {
+   "block_index": 27,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:EEG working memory load classification convolutional",
+   "rate": 0.21,
+   "records_from": 2700,
+   "records_to": 2800
+  },
+  {
+   "block_index": 28,
+   "new_unique_relevant": 26,
+   "pass_at_block_end": "openalex:EEG emotion label validity self-report",
+   "rate": 0.26,
+   "records_from": 2800,
+   "records_to": 2900
+  },
+  {
+   "block_index": 29,
+   "new_unique_relevant": 19,
+   "pass_at_block_end": "openalex:EEG emotion label validity self-report",
+   "rate": 0.19,
+   "records_from": 2900,
+   "records_to": 3000
+  },
+  {
+   "block_index": 30,
+   "new_unique_relevant": 48,
+   "pass_at_block_end": "arxiv:abs:EEG AND abs:emotion AND (abs:deep OR abs:neural OR abs:transformer)",
+   "rate": 0.48,
+   "records_from": 3000,
+   "records_to": 3100
+  },
+  {
+   "block_index": 31,
+   "new_unique_relevant": 68,
+   "pass_at_block_end": "arxiv:abs:EEG AND abs:emotion AND (abs:deep OR abs:neural OR abs:transformer)",
+   "rate": 0.68,
+   "records_from": 3100,
+   "records_to": 3200
+  },
+  {
+   "block_index": 32,
+   "new_unique_relevant": 36,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:workload OR abs:fatigue OR abs:drowsiness OR abs:vigilance)",
+   "rate": 0.36,
+   "records_from": 3200,
+   "records_to": 3300
+  },
+  {
+   "block_index": 33,
+   "new_unique_relevant": 26,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:depression OR abs:schizophrenia OR abs:ADHD OR abs:autism) AND (abs:deep OR abs:neural)",
+   "rate": 0.26,
+   "records_from": 3300,
+   "records_to": 3400
+  },
+  {
+   "block_index": 34,
+   "new_unique_relevant": 31,
+   "pass_at_block_end": "arxiv:abs:EEG AND abs:emotion AND (abs:leakage OR abs:cross-subject OR abs:subject-independent)",
+   "rate": 0.31,
+   "records_from": 3400,
+   "records_to": 3500
+  },
+  {
+   "block_index": 35,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:attention OR abs:engagement OR abs:memory) AND abs:decoding AND abs:neural",
+   "rate": 0.23,
+   "records_from": 3500,
+   "records_to": 3600
+  },
+  {
+   "block_index": 36,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:attention OR abs:engagement OR abs:memory) AND abs:decoding AND abs:neural",
+   "rate": 0.11,
+   "records_from": 3600,
+   "records_to": 3700
+  },
+  {
+   "block_index": 37,
+   "new_unique_relevant": 51,
+   "pass_at_block_end": "europepmc:(EEG AND \"emotion recognition\" AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.51,
+   "records_from": 3700,
+   "records_to": 3800
+  },
+  {
+   "block_index": 38,
+   "new_unique_relevant": 35,
+   "pass_at_block_end": "europepmc:(EEG AND \"emotion recognition\" AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.35,
+   "records_from": 3800,
+   "records_to": 3900
+  },
+  {
+   "block_index": 39,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "europepmc:(EEG AND (workload OR drowsiness OR fatigue) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.18,
+   "records_from": 3900,
+   "records_to": 4000
+  },
+  {
+   "block_index": 40,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "europepmc:(EEG AND (workload OR drowsiness OR fatigue) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.18,
+   "records_from": 4000,
+   "records_to": 4100
+  },
+  {
+   "block_index": 41,
+   "new_unique_relevant": 36,
+   "pass_at_block_end": "europepmc:(EEG AND (depression OR \"major depressive\") AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.36,
+   "records_from": 4100,
+   "records_to": 4200
+  },
+  {
+   "block_index": 42,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "europepmc:(EEG AND (depression OR \"major depressive\") AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.18,
+   "records_from": 4200,
+   "records_to": 4300
+  },
+  {
+   "block_index": 43,
+   "new_unique_relevant": 29,
+   "pass_at_block_end": "europepmc:(EEG AND (ADHD OR autism OR schizophrenia) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.29,
+   "records_from": 4300,
+   "records_to": 4400
+  },
+  {
+   "block_index": 44,
+   "new_unique_relevant": 27,
+   "pass_at_block_end": "europepmc:(EEG AND (ADHD OR autism OR schizophrenia) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.27,
+   "records_from": 4400,
+   "records_to": 4500
+  },
+  {
+   "block_index": 45,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (leakage OR \"cross-subject\") AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 4500,
+   "records_to": 4600
+  },
+  {
+   "block_index": 46,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (leakage OR \"cross-subject\") AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.09,
+   "records_from": 4600,
+   "records_to": 4700
+  },
+  {
+   "block_index": 47,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (emotion[tiab] OR affective[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.2,
+   "records_from": 4700,
+   "records_to": 4800
+  },
+  {
+   "block_index": 48,
+   "new_unique_relevant": 33,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (emotion[tiab] OR affective[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.33,
+   "records_from": 4800,
+   "records_to": 4900
+  },
+  {
+   "block_index": 49,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (workload[tiab] OR drowsiness[tiab] OR fatigue[tiab] OR vigilance[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.2,
+   "records_from": 4900,
+   "records_to": 5000
+  },
+  {
+   "block_index": 50,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (workload[tiab] OR drowsiness[tiab] OR fatigue[tiab] OR vigilance[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.22,
+   "records_from": 5000,
+   "records_to": 5100
+  },
+  {
+   "block_index": 51,
+   "new_unique_relevant": 55,
+   "pass_at_block_end": "openalex:venue:IEEE Transactions on Affective Computing",
+   "rate": 0.55,
+   "records_from": 5100,
+   "records_to": 5200
+  },
+  {
+   "block_index": 52,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:venue:IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+   "rate": 0.15,
+   "records_from": 5200,
+   "records_to": 5300
+  },
+  {
+   "block_index": 53,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:venue:International Conference on Learning Representations",
+   "rate": 0.05,
+   "records_from": 5300,
+   "records_to": 5400
+  },
+  {
+   "block_index": 54,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:venue:IEEE Journal of Biomedical and Health Informatics",
+   "rate": 0.12,
+   "records_from": 5400,
+   "records_to": 5500
+  },
+  {
+   "block_index": 55,
+   "new_unique_relevant": 39,
+   "pass_at_block_end": "openalex:venue:IEEE Journal of Biomedical and Health Informatics",
+   "rate": 0.39,
+   "records_from": 5500,
+   "records_to": 5600
+  },
+  {
+   "block_index": 56,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "openalex:venue:International Conference on Machine Learning",
+   "rate": 0.18,
+   "records_from": 5600,
+   "records_to": 5700
+  },
+  {
+   "block_index": 57,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 5700,
+   "records_to": 5800
+  },
+  {
+   "block_index": 58,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.09,
+   "records_from": 5800,
+   "records_to": 5900
+  },
+  {
+   "block_index": 59,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 5900,
+   "records_to": 6000
+  },
+  {
+   "block_index": 60,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 6000,
+   "records_to": 6100
+  },
+  {
+   "block_index": 61,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.11,
+   "records_from": 6100,
+   "records_to": 6200
+  },
+  {
+   "block_index": 62,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 6200,
+   "records_to": 6300
+  },
+  {
+   "block_index": 63,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 6300,
+   "records_to": 6400
+  },
+  {
+   "block_index": 64,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.09,
+   "records_from": 6400,
+   "records_to": 6500
+  },
+  {
+   "block_index": 65,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 6500,
+   "records_to": 6600
+  },
+  {
+   "block_index": 66,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 6600,
+   "records_to": 6700
+  },
+  {
+   "block_index": 67,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 6700,
+   "records_to": 6800
+  },
+  {
+   "block_index": 68,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.09,
+   "records_from": 6800,
+   "records_to": 6900
+  },
+  {
+   "block_index": 69,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.12,
+   "records_from": 6900,
+   "records_to": 7000
+  },
+  {
+   "block_index": 70,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 7000,
+   "records_to": 7100
+  },
+  {
+   "block_index": 71,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.11,
+   "records_from": 7100,
+   "records_to": 7200
+  },
+  {
+   "block_index": 72,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 7200,
+   "records_to": 7300
+  },
+  {
+   "block_index": 73,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 7300,
+   "records_to": 7400
+  },
+  {
+   "block_index": 74,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.07,
+   "records_from": 7400,
+   "records_to": 7500
+  },
+  {
+   "block_index": 75,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.13,
+   "records_from": 7500,
+   "records_to": 7600
+  },
+  {
+   "block_index": 76,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.14,
+   "records_from": 7600,
+   "records_to": 7700
+  },
+  {
+   "block_index": 77,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.12,
+   "records_from": 7700,
+   "records_to": 7800
+  },
+  {
+   "block_index": 78,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.07,
+   "records_from": 7800,
+   "records_to": 7900
+  },
+  {
+   "block_index": 79,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.07,
+   "records_from": 7900,
+   "records_to": 8000
+  },
+  {
+   "block_index": 80,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 8000,
+   "records_to": 8100
+  },
+  {
+   "block_index": 81,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.09,
+   "records_from": 8100,
+   "records_to": 8200
+  },
+  {
+   "block_index": 82,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 8200,
+   "records_to": 8300
+  },
+  {
+   "block_index": 83,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.11,
+   "records_from": 8300,
+   "records_to": 8400
+  },
+  {
+   "block_index": 84,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.1,
+   "records_from": 8400,
+   "records_to": 8500
+  },
+  {
+   "block_index": 85,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.05,
+   "records_from": 8500,
+   "records_to": 8600
+  },
+  {
+   "block_index": 86,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.08,
+   "records_from": 8600,
+   "records_to": 8700
+  },
+  {
+   "block_index": 87,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.11,
+   "records_from": 8700,
+   "records_to": 8800
+  },
+  {
+   "block_index": 88,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.07,
+   "records_from": 8800,
+   "records_to": 8900
+  },
+  {
+   "block_index": 89,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 1)",
+   "rate": 0.11,
+   "records_from": 8900,
+   "records_to": 9000
+  },
+  {
+   "block_index": 90,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.09,
+   "records_from": 9000,
+   "records_to": 9100
+  },
+  {
+   "block_index": 91,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.06,
+   "records_from": 9100,
+   "records_to": 9200
+  },
+  {
+   "block_index": 92,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.04,
+   "records_from": 9200,
+   "records_to": 9300
+  },
+  {
+   "block_index": 93,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.0,
+   "records_from": 9300,
+   "records_to": 9400
+  },
+  {
+   "block_index": 94,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.14,
+   "records_from": 9400,
+   "records_to": 9500
+  },
+  {
+   "block_index": 95,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 9500,
+   "records_to": 9600
+  },
+  {
+   "block_index": 96,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.2,
+   "records_from": 9600,
+   "records_to": 9700
+  },
+  {
+   "block_index": 97,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.1,
+   "records_from": 9700,
+   "records_to": 9800
+  },
+  {
+   "block_index": 98,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.06,
+   "records_from": 9800,
+   "records_to": 9900
+  },
+  {
+   "block_index": 99,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.14,
+   "records_from": 9900,
+   "records_to": 10000
+  },
+  {
+   "block_index": 100,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.22,
+   "records_from": 10000,
+   "records_to": 10100
+  },
+  {
+   "block_index": 101,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.04,
+   "records_from": 10100,
+   "records_to": 10200
+  },
+  {
+   "block_index": 102,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.04,
+   "records_from": 10200,
+   "records_to": 10300
+  },
+  {
+   "block_index": 103,
+   "new_unique_relevant": 28,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.28,
+   "records_from": 10300,
+   "records_to": 10400
+  },
+  {
+   "block_index": 104,
+   "new_unique_relevant": 28,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.28,
+   "records_from": 10400,
+   "records_to": 10500
+  },
+  {
+   "block_index": 105,
+   "new_unique_relevant": 24,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.24,
+   "records_from": 10500,
+   "records_to": 10600
+  },
+  {
+   "block_index": 106,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 10600,
+   "records_to": 10700
+  },
+  {
+   "block_index": 107,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.14,
+   "records_from": 10700,
+   "records_to": 10800
+  },
+  {
+   "block_index": 108,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.21,
+   "records_from": 10800,
+   "records_to": 10900
+  },
+  {
+   "block_index": 109,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.22,
+   "records_from": 10900,
+   "records_to": 11000
+  },
+  {
+   "block_index": 110,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.13,
+   "records_from": 11000,
+   "records_to": 11100
+  },
+  {
+   "block_index": 111,
+   "new_unique_relevant": 26,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.26,
+   "records_from": 11100,
+   "records_to": 11200
+  },
+  {
+   "block_index": 112,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.17,
+   "records_from": 11200,
+   "records_to": 11300
+  },
+  {
+   "block_index": 113,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.09,
+   "records_from": 11300,
+   "records_to": 11400
+  },
+  {
+   "block_index": 114,
+   "new_unique_relevant": 16,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.16,
+   "records_from": 11400,
+   "records_to": 11500
+  },
+  {
+   "block_index": 115,
+   "new_unique_relevant": 16,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.16,
+   "records_from": 11500,
+   "records_to": 11600
+  },
+  {
+   "block_index": 116,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.1,
+   "records_from": 11600,
+   "records_to": 11700
+  },
+  {
+   "block_index": 117,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.1,
+   "records_from": 11700,
+   "records_to": 11800
+  },
+  {
+   "block_index": 118,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 11800,
+   "records_to": 11900
+  },
+  {
+   "block_index": 119,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.1,
+   "records_from": 11900,
+   "records_to": 12000
+  },
+  {
+   "block_index": 120,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.21,
+   "records_from": 12000,
+   "records_to": 12100
+  },
+  {
+   "block_index": 121,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.11,
+   "records_from": 12100,
+   "records_to": 12200
+  },
+  {
+   "block_index": 122,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 12200,
+   "records_to": 12300
+  },
+  {
+   "block_index": 123,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.23,
+   "records_from": 12300,
+   "records_to": 12400
+  },
+  {
+   "block_index": 124,
+   "new_unique_relevant": 27,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.27,
+   "records_from": 12400,
+   "records_to": 12500
+  },
+  {
+   "block_index": 125,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.2,
+   "records_from": 12500,
+   "records_to": 12600
+  },
+  {
+   "block_index": 126,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.11,
+   "records_from": 12600,
+   "records_to": 12700
+  },
+  {
+   "block_index": 127,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 12700,
+   "records_to": 12800
+  },
+  {
+   "block_index": 128,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.05,
+   "records_from": 12800,
+   "records_to": 12900
+  },
+  {
+   "block_index": 129,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.04,
+   "records_from": 12900,
+   "records_to": 13000
+  },
+  {
+   "block_index": 130,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.23,
+   "records_from": 13000,
+   "records_to": 13100
+  },
+  {
+   "block_index": 131,
+   "new_unique_relevant": 32,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.32,
+   "records_from": 13100,
+   "records_to": 13200
+  },
+  {
+   "block_index": 132,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.2,
+   "records_from": 13200,
+   "records_to": 13300
+  },
+  {
+   "block_index": 133,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.17,
+   "records_from": 13300,
+   "records_to": 13400
+  },
+  {
+   "block_index": 134,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.18,
+   "records_from": 13400,
+   "records_to": 13500
+  },
+  {
+   "block_index": 135,
+   "new_unique_relevant": 29,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.29,
+   "records_from": 13500,
+   "records_to": 13600
+  },
+  {
+   "block_index": 136,
+   "new_unique_relevant": 35,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.35,
+   "records_from": 13600,
+   "records_to": 13700
+  },
+  {
+   "block_index": 137,
+   "new_unique_relevant": 30,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.3,
+   "records_from": 13700,
+   "records_to": 13800
+  },
+  {
+   "block_index": 138,
+   "new_unique_relevant": 40,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.4,
+   "records_from": 13800,
+   "records_to": 13900
+  },
+  {
+   "block_index": 139,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.08,
+   "records_from": 13900,
+   "records_to": 14000
+  },
+  {
+   "block_index": 140,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.07,
+   "records_from": 14000,
+   "records_to": 14100
+  },
+  {
+   "block_index": 141,
+   "new_unique_relevant": 23,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.23,
+   "records_from": 14100,
+   "records_to": 14200
+  },
+  {
+   "block_index": 142,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.15,
+   "records_from": 14200,
+   "records_to": 14300
+  },
+  {
+   "block_index": 143,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.13,
+   "records_from": 14300,
+   "records_to": 14400
+  },
+  {
+   "block_index": 144,
+   "new_unique_relevant": 28,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.28,
+   "records_from": 14400,
+   "records_to": 14500
+  },
+  {
+   "block_index": 145,
+   "new_unique_relevant": 27,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.27,
+   "records_from": 14500,
+   "records_to": 14600
+  },
+  {
+   "block_index": 146,
+   "new_unique_relevant": 16,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.16,
+   "records_from": 14600,
+   "records_to": 14700
+  },
+  {
+   "block_index": 147,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.21,
+   "records_from": 14700,
+   "records_to": 14800
+  },
+  {
+   "block_index": 148,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.18,
+   "records_from": 14800,
+   "records_to": 14900
+  },
+  {
+   "block_index": 149,
+   "new_unique_relevant": 21,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.21,
+   "records_from": 14900,
+   "records_to": 15000
+  },
+  {
+   "block_index": 150,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.2,
+   "records_from": 15000,
+   "records_to": 15100
+  },
+  {
+   "block_index": 151,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.15,
+   "records_from": 15100,
+   "records_to": 15200
+  },
+  {
+   "block_index": 152,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.08,
+   "records_from": 15200,
+   "records_to": 15300
+  },
+  {
+   "block_index": 153,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.12,
+   "records_from": 15300,
+   "records_to": 15400
+  },
+  {
+   "block_index": 154,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.13,
+   "records_from": 15400,
+   "records_to": 15500
+  },
+  {
+   "block_index": 155,
+   "new_unique_relevant": 28,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.28,
+   "records_from": 15500,
+   "records_to": 15600
+  },
+  {
+   "block_index": 156,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.22,
+   "records_from": 15600,
+   "records_to": 15700
+  },
+  {
+   "block_index": 157,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "rate": 0.2,
+   "records_from": 15700,
+   "records_to": 15800
+  },
+  {
+   "block_index": 158,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.15,
+   "records_from": 15800,
+   "records_to": 15900
+  },
+  {
+   "block_index": 159,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 15900,
+   "records_to": 16000
+  },
+  {
+   "block_index": 160,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.02,
+   "records_from": 16000,
+   "records_to": 16100
+  },
+  {
+   "block_index": 161,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.0,
+   "records_from": 16100,
+   "records_to": 16200
+  },
+  {
+   "block_index": 162,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 16200,
+   "records_to": 16300
+  },
+  {
+   "block_index": 163,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.0,
+   "records_from": 16300,
+   "records_to": 16400
+  },
+  {
+   "block_index": 164,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 16400,
+   "records_to": 16500
+  },
+  {
+   "block_index": 165,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.02,
+   "records_from": 16500,
+   "records_to": 16600
+  },
+  {
+   "block_index": 166,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.02,
+   "records_from": 16600,
+   "records_to": 16700
+  },
+  {
+   "block_index": 167,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.03,
+   "records_from": 16700,
+   "records_to": 16800
+  },
+  {
+   "block_index": 168,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 16800,
+   "records_to": 16900
+  },
+  {
+   "block_index": 169,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.03,
+   "records_from": 16900,
+   "records_to": 17000
+  },
+  {
+   "block_index": 170,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.0,
+   "records_from": 17000,
+   "records_to": 17100
+  },
+  {
+   "block_index": 171,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.02,
+   "records_from": 17100,
+   "records_to": 17200
+  },
+  {
+   "block_index": 172,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 17200,
+   "records_to": 17300
+  },
+  {
+   "block_index": 173,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:referenced_works of top-50 seeds (round 2)",
+   "rate": 0.01,
+   "records_from": 17300,
+   "records_to": 17400
+  },
+  {
+   "block_index": 174,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.0,
+   "records_from": 17400,
+   "records_to": 17500
+  },
+  {
+   "block_index": 175,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 17500,
+   "records_to": 17600
+  },
+  {
+   "block_index": 176,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.02,
+   "records_from": 17600,
+   "records_to": 17700
+  },
+  {
+   "block_index": 177,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.01,
+   "records_from": 17700,
+   "records_to": 17800
+  },
+  {
+   "block_index": 178,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.04,
+   "records_from": 17800,
+   "records_to": 17900
+  },
+  {
+   "block_index": 179,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 17900,
+   "records_to": 18000
+  },
+  {
+   "block_index": 180,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.04,
+   "records_from": 18000,
+   "records_to": 18100
+  },
+  {
+   "block_index": 181,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 18100,
+   "records_to": 18200
+  },
+  {
+   "block_index": 182,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.1,
+   "records_from": 18200,
+   "records_to": 18300
+  },
+  {
+   "block_index": 183,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.04,
+   "records_from": 18300,
+   "records_to": 18400
+  },
+  {
+   "block_index": 184,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.05,
+   "records_from": 18400,
+   "records_to": 18500
+  },
+  {
+   "block_index": 185,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.01,
+   "records_from": 18500,
+   "records_to": 18600
+  },
+  {
+   "block_index": 186,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.0,
+   "records_from": 18600,
+   "records_to": 18700
+  },
+  {
+   "block_index": 187,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.02,
+   "records_from": 18700,
+   "records_to": 18800
+  },
+  {
+   "block_index": 188,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 18800,
+   "records_to": 18900
+  },
+  {
+   "block_index": 189,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 18900,
+   "records_to": 19000
+  },
+  {
+   "block_index": 190,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.01,
+   "records_from": 19000,
+   "records_to": 19100
+  },
+  {
+   "block_index": 191,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 19100,
+   "records_to": 19200
+  },
+  {
+   "block_index": 192,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.06,
+   "records_from": 19200,
+   "records_to": 19300
+  },
+  {
+   "block_index": 193,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.12,
+   "records_from": 19300,
+   "records_to": 19400
+  },
+  {
+   "block_index": 194,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.11,
+   "records_from": 19400,
+   "records_to": 19500
+  },
+  {
+   "block_index": 195,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 19500,
+   "records_to": 19600
+  },
+  {
+   "block_index": 196,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.02,
+   "records_from": 19600,
+   "records_to": 19700
+  },
+  {
+   "block_index": 197,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 19700,
+   "records_to": 19800
+  },
+  {
+   "block_index": 198,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.09,
+   "records_from": 19800,
+   "records_to": 19900
+  },
+  {
+   "block_index": 199,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.05,
+   "records_from": 19900,
+   "records_to": 20000
+  },
+  {
+   "block_index": 200,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.02,
+   "records_from": 20000,
+   "records_to": 20100
+  },
+  {
+   "block_index": 201,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.11,
+   "records_from": 20100,
+   "records_to": 20200
+  },
+  {
+   "block_index": 202,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.15,
+   "records_from": 20200,
+   "records_to": 20300
+  },
+  {
+   "block_index": 203,
+   "new_unique_relevant": 16,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.16,
+   "records_from": 20300,
+   "records_to": 20400
+  },
+  {
+   "block_index": 204,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 20400,
+   "records_to": 20500
+  },
+  {
+   "block_index": 205,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 20500,
+   "records_to": 20600
+  },
+  {
+   "block_index": 206,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.0,
+   "records_from": 20600,
+   "records_to": 20700
+  },
+  {
+   "block_index": 207,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.04,
+   "records_from": 20700,
+   "records_to": 20800
+  },
+  {
+   "block_index": 208,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.04,
+   "records_from": 20800,
+   "records_to": 20900
+  },
+  {
+   "block_index": 209,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.12,
+   "records_from": 20900,
+   "records_to": 21000
+  },
+  {
+   "block_index": 210,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.2,
+   "records_from": 21000,
+   "records_to": 21100
+  },
+  {
+   "block_index": 211,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.05,
+   "records_from": 21100,
+   "records_to": 21200
+  },
+  {
+   "block_index": 212,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.05,
+   "records_from": 21200,
+   "records_to": 21300
+  },
+  {
+   "block_index": 213,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 21300,
+   "records_to": 21400
+  },
+  {
+   "block_index": 214,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.09,
+   "records_from": 21400,
+   "records_to": 21500
+  },
+  {
+   "block_index": 215,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.05,
+   "records_from": 21500,
+   "records_to": 21600
+  },
+  {
+   "block_index": 216,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.03,
+   "records_from": 21600,
+   "records_to": 21700
+  },
+  {
+   "block_index": 217,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.12,
+   "records_from": 21700,
+   "records_to": 21800
+  },
+  {
+   "block_index": 218,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.07,
+   "records_from": 21800,
+   "records_to": 21900
+  },
+  {
+   "block_index": 219,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.09,
+   "records_from": 21900,
+   "records_to": 22000
+  },
+  {
+   "block_index": 220,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.1,
+   "records_from": 22000,
+   "records_to": 22100
+  },
+  {
+   "block_index": 221,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.17,
+   "records_from": 22100,
+   "records_to": 22200
+  },
+  {
+   "block_index": 222,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 22200,
+   "records_to": 22300
+  },
+  {
+   "block_index": 223,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 22300,
+   "records_to": 22400
+  },
+  {
+   "block_index": 224,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.09,
+   "records_from": 22400,
+   "records_to": 22500
+  },
+  {
+   "block_index": 225,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.1,
+   "records_from": 22500,
+   "records_to": 22600
+  },
+  {
+   "block_index": 226,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.17,
+   "records_from": 22600,
+   "records_to": 22700
+  },
+  {
+   "block_index": 227,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.14,
+   "records_from": 22700,
+   "records_to": 22800
+  },
+  {
+   "block_index": 228,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.07,
+   "records_from": 22800,
+   "records_to": 22900
+  },
+  {
+   "block_index": 229,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.17,
+   "records_from": 22900,
+   "records_to": 23000
+  },
+  {
+   "block_index": 230,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.1,
+   "records_from": 23000,
+   "records_to": 23100
+  },
+  {
+   "block_index": 231,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.07,
+   "records_from": 23100,
+   "records_to": 23200
+  },
+  {
+   "block_index": 232,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.07,
+   "records_from": 23200,
+   "records_to": 23300
+  },
+  {
+   "block_index": 233,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.14,
+   "records_from": 23300,
+   "records_to": 23400
+  },
+  {
+   "block_index": 234,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.15,
+   "records_from": 23400,
+   "records_to": 23500
+  },
+  {
+   "block_index": 235,
+   "new_unique_relevant": 15,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.15,
+   "records_from": 23500,
+   "records_to": 23600
+  },
+  {
+   "block_index": 236,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.14,
+   "records_from": 23600,
+   "records_to": 23700
+  },
+  {
+   "block_index": 237,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.02,
+   "records_from": 23700,
+   "records_to": 23800
+  },
+  {
+   "block_index": 238,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.08,
+   "records_from": 23800,
+   "records_to": 23900
+  },
+  {
+   "block_index": 239,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "rate": 0.0566,
+   "records_from": 23900,
+   "records_to": 23953
+  },
+  {
+   "block_index": 240,
+   "frame": 2,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG mind wandering deep learning",
+   "rate": 0.09,
+   "records_from": 23953,
+   "records_to": 24053
+  },
+  {
+   "block_index": 241,
+   "frame": 2,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:EEG mind wandering deep learning",
+   "rate": 0.1,
+   "records_from": 24053,
+   "records_to": 24153
+  },
+  {
+   "block_index": 242,
+   "frame": 2,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:EEG student learning engagement classroom deep learning",
+   "rate": 0.1,
+   "records_from": 24153,
+   "records_to": 24253
+  },
+  {
+   "block_index": 243,
+   "frame": 2,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG student learning engagement classroom deep learning",
+   "rate": 0.05,
+   "records_from": 24253,
+   "records_to": 24353
+  },
+  {
+   "block_index": 244,
+   "frame": 2,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG bipolar disorder classification deep learning",
+   "rate": 0.05,
+   "records_from": 24353,
+   "records_to": 24453
+  },
+  {
+   "block_index": 245,
+   "frame": 2,
+   "new_unique_relevant": 22,
+   "pass_at_block_end": "openalex:EEG bipolar disorder classification deep learning",
+   "rate": 0.22,
+   "records_from": 24453,
+   "records_to": 24553
+  },
+  {
+   "block_index": 246,
+   "frame": 2,
+   "new_unique_relevant": 20,
+   "pass_at_block_end": "openalex:EEG anxiety PTSD detection deep learning",
+   "rate": 0.2,
+   "records_from": 24553,
+   "records_to": 24653
+  },
+  {
+   "block_index": 247,
+   "frame": 2,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG anxiety PTSD detection deep learning",
+   "rate": 0.09,
+   "records_from": 24653,
+   "records_to": 24753
+  },
+  {
+   "block_index": 248,
+   "frame": 2,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "openalex:SEED-VIG vigilance regression EEG",
+   "rate": 0.12,
+   "records_from": 24753,
+   "records_to": 24853
+  },
+  {
+   "block_index": 249,
+   "frame": 2,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG foundation model LaBraM CBraMod emotion SEED FACED downstream",
+   "rate": 0.03,
+   "records_from": 24853,
+   "records_to": 24953
+  },
+  {
+   "block_index": 250,
+   "frame": 2,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:self-assessment manikin labels reliability EEG emotion",
+   "rate": 0.06,
+   "records_from": 24953,
+   "records_to": 25053
+  },
+  {
+   "block_index": 251,
+   "frame": 2,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:self-assessment manikin labels reliability EEG emotion",
+   "rate": 0.06,
+   "records_from": 25053,
+   "records_to": 25153
+  },
+  {
+   "block_index": 252,
+   "frame": 2,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition pitfalls reproducibility evaluation critical",
+   "rate": 0.04,
+   "records_from": 25153,
+   "records_to": 25253
+  },
+  {
+   "block_index": 253,
+   "frame": 2,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition pitfalls reproducibility evaluation critical",
+   "rate": 0.04,
+   "records_from": 25253,
+   "records_to": 25353
+  },
+  {
+   "block_index": 254,
+   "frame": 2,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG cognitive load transformer pilots operators",
+   "rate": 0.06,
+   "records_from": 25353,
+   "records_to": 25453
+  },
+  {
+   "block_index": 255,
+   "frame": 2,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:EEG cognitive load transformer pilots operators",
+   "rate": 0.1,
+   "records_from": 25453,
+   "records_to": 25553
+  },
+  {
+   "block_index": 256,
+   "frame": 2,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG neurodevelopmental disorder infant deep learning",
+   "rate": 0.06,
+   "records_from": 25553,
+   "records_to": 25653
+  },
+  {
+   "block_index": 257,
+   "frame": 2,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG neurodevelopmental disorder infant deep learning",
+   "rate": 0.06,
+   "records_from": 25653,
+   "records_to": 25753
+  },
+  {
+   "block_index": 258,
+   "frame": 2,
+   "new_unique_relevant": 17,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:\"foundation model\" OR abs:pretrain OR abs:\"self-supervised\") AND (abs:emotion OR abs:affective OR abs:depression OR abs:workload)",
+   "rate": 0.17,
+   "records_from": 25753,
+   "records_to": 25853
+  },
+  {
+   "block_index": 259,
+   "frame": 2,
+   "new_unique_relevant": 39,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:\"mind wandering\" OR abs:engagement OR abs:\"cognitive load\" OR abs:stress) AND (abs:transformer OR abs:\"deep learning\" OR abs:network)",
+   "rate": 0.39,
+   "records_from": 25853,
+   "records_to": 25953
+  },
+  {
+   "block_index": 260,
+   "frame": 2,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "europepmc:(EEG AND (bipolar OR anxiety OR PTSD OR \"obsessive\") AND (\"deep learning\" OR \"convolutional\" OR \"transformer\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.1,
+   "records_from": 25953,
+   "records_to": 26053
+  },
+  {
+   "block_index": 261,
+   "frame": 2,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "europepmc:(EEG AND (bipolar OR anxiety OR PTSD OR \"obsessive\") AND (\"deep learning\" OR \"convolutional\" OR \"transformer\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.07,
+   "records_from": 26053,
+   "records_to": 26153
+  },
+  {
+   "block_index": 262,
+   "frame": 2,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "europepmc:(EEG AND (dyslexia OR \"autism spectrum\" OR infant OR neonatal) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.05,
+   "records_from": 26153,
+   "records_to": 26253
+  },
+  {
+   "block_index": 263,
+   "frame": 2,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "europepmc:(EEG AND (dyslexia OR \"autism spectrum\" OR infant OR neonatal) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.11,
+   "records_from": 26253,
+   "records_to": 26353
+  },
+  {
+   "block_index": 264,
+   "frame": 2,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (\"mind wandering\" OR engagement OR \"sustained attention\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 26353,
+   "records_to": 26453
+  },
+  {
+   "block_index": 265,
+   "frame": 2,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (\"mind wandering\" OR engagement OR \"sustained attention\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 26453,
+   "records_to": 26553
+  },
+  {
+   "block_index": 266,
+   "frame": 2,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (Muse OR Emotiv OR OpenBCI OR \"consumer-grade\" OR wearable) AND (\"deep learning\" OR \"neural network\") AND (emotion OR stress OR workload OR fatigue)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 26553,
+   "records_to": 26653
+  },
+  {
+   "block_index": 267,
+   "frame": 2,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (Muse OR Emotiv OR OpenBCI OR \"consumer-grade\" OR wearable) AND (\"deep learning\" OR \"neural network\") AND (emotion OR stress OR workload OR fatigue)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 26653,
+   "records_to": 26753
+  },
+  {
+   "block_index": 268,
+   "frame": 2,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (depression[tiab] OR bipolar[tiab] OR schizophrenia[tiab] OR ADHD[tiab] OR autism[tiab]) AND (\"deep learning\"[tiab] OR \"convolutional\"[tiab] OR transformer[tiab]) AND 2019:2026[dp]",
+   "rate": 0.08,
+   "records_from": 26753,
+   "records_to": 26853
+  },
+  {
+   "block_index": 269,
+   "frame": 2,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (depression[tiab] OR bipolar[tiab] OR schizophrenia[tiab] OR ADHD[tiab] OR autism[tiab]) AND (\"deep learning\"[tiab] OR \"convolutional\"[tiab] OR transformer[tiab]) AND 2019:2026[dp]",
+   "rate": 0.13,
+   "records_from": 26853,
+   "records_to": 26953
+  },
+  {
+   "block_index": 270,
+   "frame": 2,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (attention[tiab] OR engagement[tiab] OR \"mind wandering\"[tiab] OR \"working memory\"[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.03,
+   "records_from": 26953,
+   "records_to": 27053
+  },
+  {
+   "block_index": 271,
+   "frame": 2,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (attention[tiab] OR engagement[tiab] OR \"mind wandering\"[tiab] OR \"working memory\"[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.02,
+   "records_from": 27053,
+   "records_to": 27153
+  },
+  {
+   "block_index": 272,
+   "frame": 2,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "semantic_scholar:references of arXiv:2505.18175 (per-paper endpoint)",
+   "rate": 0.04,
+   "records_from": 27153,
+   "records_to": 27253
+  },
+  {
+   "block_index": 273,
+   "frame": 2,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "semantic_scholar:references of arXiv:2501.15062 (per-paper endpoint)",
+   "rate": 0.03,
+   "records_from": 27253,
+   "records_to": 27353
+  },
+  {
+   "block_index": 274,
+   "frame": 2,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "semantic_scholar:snowball_round_3_forward: citations of extracted leakage-audit papers (per-paper endpoint)",
+   "rate": 0.12,
+   "records_from": 27353,
+   "records_to": 27453
+  },
+  {
+   "block_index": 275,
+   "frame": 2,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "semantic_scholar:snowball_round_3_forward: citations of extracted leakage-audit papers (per-paper endpoint)",
+   "rate": 0.08,
+   "records_from": 27453,
+   "records_to": 27553
+  },
+  {
+   "block_index": 276,
+   "frame": 2,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "semantic_scholar:snowball_round_3_forward: citations of extracted leakage-audit papers (per-paper endpoint)",
+   "rate": 0.1461,
+   "records_from": 27553,
+   "records_to": 27642
+  },
+  {
+   "block_index": 277,
+   "frame": 3,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG post-traumatic stress disorder neural network classification",
+   "rate": 0.09,
+   "records_from": 27642,
+   "records_to": 27742
+  },
+  {
+   "block_index": 278,
+   "frame": 3,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG post-traumatic stress disorder neural network classification",
+   "rate": 0.05,
+   "records_from": 27742,
+   "records_to": 27842
+  },
+  {
+   "block_index": 279,
+   "frame": 3,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG bipolar depression differentiation convolutional network",
+   "rate": 0.05,
+   "records_from": 27842,
+   "records_to": 27942
+  },
+  {
+   "block_index": 280,
+   "frame": 3,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG bipolar depression differentiation convolutional network",
+   "rate": 0.06,
+   "records_from": 27942,
+   "records_to": 28042
+  },
+  {
+   "block_index": 281,
+   "frame": 3,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:large brain model fine-tuning FACED emotion EEG",
+   "rate": 0.04,
+   "records_from": 28042,
+   "records_to": 28142
+  },
+  {
+   "block_index": 282,
+   "frame": 3,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:large brain model fine-tuning FACED emotion EEG",
+   "rate": 0.05,
+   "records_from": 28142,
+   "records_to": 28242
+  },
+  {
+   "block_index": 283,
+   "frame": 3,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG pretrained model downstream emotion SEED-V benchmark",
+   "rate": 0.01,
+   "records_from": 28242,
+   "records_to": 28342
+  },
+  {
+   "block_index": 284,
+   "frame": 3,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG pretrained model downstream emotion SEED-V benchmark",
+   "rate": 0.03,
+   "records_from": 28342,
+   "records_to": 28442
+  },
+  {
+   "block_index": 285,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:naturalistic in-the-wild EEG emotion recognition deep learning",
+   "rate": 0.02,
+   "records_from": 28442,
+   "records_to": 28542
+  },
+  {
+   "block_index": 286,
+   "frame": 3,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:naturalistic in-the-wild EEG emotion recognition deep learning",
+   "rate": 0.03,
+   "records_from": 28542,
+   "records_to": 28642
+  },
+  {
+   "block_index": 287,
+   "frame": 3,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:on-road real driving EEG drowsiness detection neural network",
+   "rate": 0.04,
+   "records_from": 28642,
+   "records_to": 28742
+  },
+  {
+   "block_index": 288,
+   "frame": 3,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:on-road real driving EEG drowsiness detection neural network",
+   "rate": 0.05,
+   "records_from": 28742,
+   "records_to": 28842
+  },
+  {
+   "block_index": 289,
+   "frame": 3,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:ear-EEG in-ear headband mental state classification",
+   "rate": 0.04,
+   "records_from": 28842,
+   "records_to": 28942
+  },
+  {
+   "block_index": 290,
+   "frame": 3,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:ear-EEG in-ear headband mental state classification",
+   "rate": 0.08,
+   "records_from": 28942,
+   "records_to": 29042
+  },
+  {
+   "block_index": 291,
+   "frame": 3,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG emotion recognition label noise self-assessment deep learning",
+   "rate": 0.01,
+   "records_from": 29042,
+   "records_to": 29142
+  },
+  {
+   "block_index": 292,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition label noise self-assessment deep learning",
+   "rate": 0.02,
+   "records_from": 29142,
+   "records_to": 29242
+  },
+  {
+   "block_index": 293,
+   "frame": 3,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:cross-dataset EEG emotion recognition generalization",
+   "rate": 0.05,
+   "records_from": 29242,
+   "records_to": 29342
+  },
+  {
+   "block_index": 294,
+   "frame": 3,
+   "new_unique_relevant": 19,
+   "pass_at_block_end": "openalex:cross-dataset EEG emotion recognition generalization",
+   "rate": 0.19,
+   "records_from": 29342,
+   "records_to": 29442
+  },
+  {
+   "block_index": 295,
+   "frame": 3,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:EEG obsessive compulsive disorder deep learning",
+   "rate": 0.1,
+   "records_from": 29442,
+   "records_to": 29542
+  },
+  {
+   "block_index": 296,
+   "frame": 3,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG obsessive compulsive disorder deep learning",
+   "rate": 0.07,
+   "records_from": 29542,
+   "records_to": 29642
+  },
+  {
+   "block_index": 297,
+   "frame": 3,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG cognitive impairment mental state transformer elderly",
+   "rate": 0.09,
+   "records_from": 29642,
+   "records_to": 29742
+  },
+  {
+   "block_index": 298,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG cognitive impairment mental state transformer elderly",
+   "rate": 0.02,
+   "records_from": 29742,
+   "records_to": 29842
+  },
+  {
+   "block_index": 299,
+   "frame": 3,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG music-induced emotion deep learning",
+   "rate": 0.04,
+   "records_from": 29842,
+   "records_to": 29942
+  },
+  {
+   "block_index": 300,
+   "frame": 3,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG music-induced emotion deep learning",
+   "rate": 0.06,
+   "records_from": 29942,
+   "records_to": 30042
+  },
+  {
+   "block_index": 301,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND (\"ear-EEG\" OR \"in-ear\" OR headband OR \"forehead EEG\") AND (\"deep learning\" OR \"neural network\") AND (fatigue OR drowsiness OR emotion OR work",
+   "rate": 0.0,
+   "records_from": 30042,
+   "records_to": 30142
+  },
+  {
+   "block_index": 302,
+   "frame": 3,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (\"ear-EEG\" OR \"in-ear\" OR headband OR \"forehead EEG\") AND (\"deep learning\" OR \"neural network\") AND (fatigue OR drowsiness OR emotion OR work",
+   "rate": 0.04,
+   "records_from": 30142,
+   "records_to": 30242
+  },
+  {
+   "block_index": 303,
+   "frame": 3,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (naturalistic OR \"real-world\" OR \"in the wild\" OR \"ecological validity\") AND (emotion OR workload OR fatigue OR stress) AND (\"deep learning\" ",
+   "rate": 0.01,
+   "records_from": 30242,
+   "records_to": 30342
+  },
+  {
+   "block_index": 304,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND (naturalistic OR \"real-world\" OR \"in the wild\" OR \"ecological validity\") AND (emotion OR workload OR fatigue OR stress) AND (\"deep learning\" ",
+   "rate": 0.0,
+   "records_from": 30342,
+   "records_to": 30442
+  },
+  {
+   "block_index": 305,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND (PTSD OR \"post-traumatic\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026] AND OPEN_ACCESS:y",
+   "rate": 0.0,
+   "records_from": 30442,
+   "records_to": 30542
+  },
+  {
+   "block_index": 306,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (PTSD OR \"post-traumatic\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026] AND OPEN_ACCESS:y",
+   "rate": 0.02,
+   "records_from": 30542,
+   "records_to": 30642
+  },
+  {
+   "block_index": 307,
+   "frame": 3,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "europepmc:(EEG AND (\"foundation model\" OR \"self-supervised\" OR pretrained) AND (emotion OR depression OR workload OR fatigue)) AND PUB_YEAR:[2021 TO 2026]",
+   "rate": 0.06,
+   "records_from": 30642,
+   "records_to": 30742
+  },
+  {
+   "block_index": 308,
+   "frame": 3,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "europepmc:(EEG AND (\"foundation model\" OR \"self-supervised\" OR pretrained) AND (emotion OR depression OR workload OR fatigue)) AND PUB_YEAR:[2021 TO 2026]",
+   "rate": 0.06,
+   "records_from": 30742,
+   "records_to": 30842
+  },
+  {
+   "block_index": 309,
+   "frame": 3,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND \"mental workload\" AND (\"cross-subject\" OR \"subject-independent\") AND (\"deep learning\" OR transformer OR convolutional)) AND PUB_YEAR:[2019 TO",
+   "rate": 0.01,
+   "records_from": 30842,
+   "records_to": 30942
+  },
+  {
+   "block_index": 310,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND \"mental workload\" AND (\"cross-subject\" OR \"subject-independent\") AND (\"deep learning\" OR transformer OR convolutional)) AND PUB_YEAR:[2019 TO",
+   "rate": 0.0,
+   "records_from": 30942,
+   "records_to": 31042
+  },
+  {
+   "block_index": 311,
+   "frame": 3,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2205.01030 (per-paper endpoint)",
+   "rate": 0.11,
+   "records_from": 31042,
+   "records_to": 31142
+  },
+  {
+   "block_index": 312,
+   "frame": 3,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2205.01030 (per-paper endpoint)",
+   "rate": 0.03,
+   "records_from": 31142,
+   "records_to": 31242
+  },
+  {
+   "block_index": 313,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2205.01030 (per-paper endpoint)",
+   "rate": 0.02,
+   "records_from": 31242,
+   "records_to": 31342
+  },
+  {
+   "block_index": 314,
+   "frame": 3,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2408.09186 (per-paper endpoint)",
+   "rate": 0.01,
+   "records_from": 31342,
+   "records_to": 31442
+  },
+  {
+   "block_index": 315,
+   "frame": 3,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "semantic_scholar:citations of DOI:10.3389/fnins.2021.778488 (per-paper endpoint)",
+   "rate": 0.11,
+   "records_from": 31442,
+   "records_to": 31542
+  },
+  {
+   "block_index": 316,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "semantic_scholar:citations of DOI:10.3389/fnins.2021.778488 (per-paper endpoint)",
+   "rate": 0.0,
+   "records_from": 31542,
+   "records_to": 31642
+  },
+  {
+   "block_index": 317,
+   "frame": 3,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "semantic_scholar:citations of DOI:10.3389/fnhum.2023.1033420 (per-paper endpoint)",
+   "rate": 0.02,
+   "records_from": 31642,
+   "records_to": 31742
+  },
+  {
+   "block_index": 318,
+   "frame": 3,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "semantic_scholar:references of DOI:10.3389/fnhum.2023.1033420 (per-paper endpoint)",
+   "rate": 0.07,
+   "records_from": 31742,
+   "records_to": 31842
+  },
+  {
+   "block_index": 319,
+   "frame": 3,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "semantic_scholar:references of DOI:10.3389/fnhum.2023.1033420 (per-paper endpoint)",
+   "rate": 0.0,
+   "records_from": 31842,
+   "records_to": 31857
+  },
+  {
+   "block_index": 320,
+   "frame": 4,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG fatigue detection cross-subject domain adaptation",
+   "rate": 0.05,
+   "records_from": 31857,
+   "records_to": 31957
+  },
+  {
+   "block_index": 321,
+   "frame": 4,
+   "new_unique_relevant": 10,
+   "pass_at_block_end": "openalex:EEG fatigue detection cross-subject domain adaptation",
+   "rate": 0.1,
+   "records_from": 31957,
+   "records_to": 32057
+  },
+  {
+   "block_index": 322,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG sustained attention lapse prediction deep learning",
+   "rate": 0.04,
+   "records_from": 32057,
+   "records_to": 32157
+  },
+  {
+   "block_index": 323,
+   "frame": 4,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG sustained attention lapse prediction deep learning",
+   "rate": 0.06,
+   "records_from": 32157,
+   "records_to": 32257
+  },
+  {
+   "block_index": 324,
+   "frame": 4,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG engagement online learning convolutional neural network",
+   "rate": 0.07,
+   "records_from": 32257,
+   "records_to": 32357
+  },
+  {
+   "block_index": 325,
+   "frame": 4,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG engagement online learning convolutional neural network",
+   "rate": 0.05,
+   "records_from": 32357,
+   "records_to": 32457
+  },
+  {
+   "block_index": 326,
+   "frame": 4,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:EEG autism spectrum disorder children convolutional neural network",
+   "rate": 0.13,
+   "records_from": 32457,
+   "records_to": 32557
+  },
+  {
+   "block_index": 327,
+   "frame": 4,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:EEG autism spectrum disorder children convolutional neural network",
+   "rate": 0.11,
+   "records_from": 32557,
+   "records_to": 32657
+  },
+  {
+   "block_index": 328,
+   "frame": 4,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "openalex:EEG major depressive disorder transformer resting-state",
+   "rate": 0.18,
+   "records_from": 32657,
+   "records_to": 32757
+  },
+  {
+   "block_index": 329,
+   "frame": 4,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG major depressive disorder transformer resting-state",
+   "rate": 0.05,
+   "records_from": 32757,
+   "records_to": 32857
+  },
+  {
+   "block_index": 330,
+   "frame": 4,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:EEG emotion recognition graph convolutional network DEAP SEED",
+   "rate": 0.11,
+   "records_from": 32857,
+   "records_to": 32957
+  },
+  {
+   "block_index": 331,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition graph convolutional network DEAP SEED",
+   "rate": 0.04,
+   "records_from": 32957,
+   "records_to": 33057
+  },
+  {
+   "block_index": 332,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG n-back workload subject-independent deep learning",
+   "rate": 0.01,
+   "records_from": 33057,
+   "records_to": 33157
+  },
+  {
+   "block_index": 333,
+   "frame": 4,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG n-back workload subject-independent deep learning",
+   "rate": 0.03,
+   "records_from": 33157,
+   "records_to": 33257
+  },
+  {
+   "block_index": 334,
+   "frame": 4,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG drowsiness real vehicle field driving deep learning",
+   "rate": 0.06,
+   "records_from": 33257,
+   "records_to": 33357
+  },
+  {
+   "block_index": 335,
+   "frame": 4,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG drowsiness real vehicle field driving deep learning",
+   "rate": 0.0,
+   "records_from": 33357,
+   "records_to": 33457
+  },
+  {
+   "block_index": 336,
+   "frame": 4,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition overestimated performance evaluation protocol",
+   "rate": 0.02,
+   "records_from": 33457,
+   "records_to": 33557
+  },
+  {
+   "block_index": 337,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition overestimated performance evaluation protocol",
+   "rate": 0.04,
+   "records_from": 33557,
+   "records_to": 33657
+  },
+  {
+   "block_index": 338,
+   "frame": 4,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG depression external validation independent cohort deep learning",
+   "rate": 0.02,
+   "records_from": 33657,
+   "records_to": 33757
+  },
+  {
+   "block_index": 339,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG depression external validation independent cohort deep learning",
+   "rate": 0.04,
+   "records_from": 33757,
+   "records_to": 33857
+  },
+  {
+   "block_index": 340,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG bipolar disorder resting-state deep learning",
+   "rate": 0.01,
+   "records_from": 33857,
+   "records_to": 33957
+  },
+  {
+   "block_index": 341,
+   "frame": 4,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG bipolar disorder resting-state deep learning",
+   "rate": 0.03,
+   "records_from": 33957,
+   "records_to": 34057
+  },
+  {
+   "block_index": 342,
+   "frame": 4,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG mental fatigue transformer",
+   "rate": 0.06,
+   "records_from": 34057,
+   "records_to": 34157
+  },
+  {
+   "block_index": 343,
+   "frame": 4,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG mental fatigue transformer",
+   "rate": 0.05,
+   "records_from": 34157,
+   "records_to": 34257
+  },
+  {
+   "block_index": 344,
+   "frame": 4,
+   "new_unique_relevant": 14,
+   "pass_at_block_end": "openalex:EEG situational awareness neural network",
+   "rate": 0.14,
+   "records_from": 34257,
+   "records_to": 34357
+  },
+  {
+   "block_index": 345,
+   "frame": 4,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG situational awareness neural network",
+   "rate": 0.07,
+   "records_from": 34357,
+   "records_to": 34457
+  },
+  {
+   "block_index": 346,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (attention OR \"attention lapse\" OR \"sustained attention\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YE",
+   "rate": 0.04,
+   "records_from": 34457,
+   "records_to": 34557
+  },
+  {
+   "block_index": 347,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (attention OR \"attention lapse\" OR \"sustained attention\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YE",
+   "rate": 0.01,
+   "records_from": 34557,
+   "records_to": 34657
+  },
+  {
+   "block_index": 348,
+   "frame": 4,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND bipolar AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.0,
+   "records_from": 34657,
+   "records_to": 34757
+  },
+  {
+   "block_index": 349,
+   "frame": 4,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "europepmc:(EEG AND bipolar AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.07,
+   "records_from": 34757,
+   "records_to": 34857
+  },
+  {
+   "block_index": 350,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (drowsiness OR fatigue) AND (\"real driving\" OR \"on-road\" OR \"real vehicle\" OR \"naturalistic driving\") AND (\"deep learning\" OR \"neural network",
+   "rate": 0.01,
+   "records_from": 34857,
+   "records_to": 34957
+  },
+  {
+   "block_index": 351,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (drowsiness OR fatigue) AND (\"real driving\" OR \"on-road\" OR \"real vehicle\" OR \"naturalistic driving\") AND (\"deep learning\" OR \"neural network",
+   "rate": 0.04,
+   "records_from": 34957,
+   "records_to": 35057
+  },
+  {
+   "block_index": 352,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (\"leave-one-subject-out\" OR LOSO) AND (convolutional OR transformer OR graph)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.04,
+   "records_from": 35057,
+   "records_to": 35157
+  },
+  {
+   "block_index": 353,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (\"leave-one-subject-out\" OR LOSO) AND (convolutional OR transformer OR graph)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 35157,
+   "records_to": 35257
+  },
+  {
+   "block_index": 354,
+   "frame": 4,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "europepmc:(EEG AND (autism OR ADHD) AND (\"leave-one-subject-out\" OR \"subject-independent\" OR \"cross-subject\") AND (\"deep learning\" OR convolutional)) AND PUB_YE",
+   "rate": 0.03,
+   "records_from": 35257,
+   "records_to": 35357
+  },
+  {
+   "block_index": 355,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (autism OR ADHD) AND (\"leave-one-subject-out\" OR \"subject-independent\" OR \"cross-subject\") AND (\"deep learning\" OR convolutional)) AND PUB_YE",
+   "rate": 0.04,
+   "records_from": 35357,
+   "records_to": 35457
+  },
+  {
+   "block_index": 356,
+   "frame": 4,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "arxiv:abs:EEG AND abs:emotion AND (abs:benchmark OR abs:\"evaluation protocol\" OR abs:reproducibility)",
+   "rate": 0.03,
+   "records_from": 35457,
+   "records_to": 35557
+  },
+  {
+   "block_index": 357,
+   "frame": 4,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2602.11558 (per-paper endpoint)",
+   "rate": 0.04,
+   "records_from": 35557,
+   "records_to": 35657
+  },
+  {
+   "block_index": 358,
+   "frame": 4,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2509.08779 (per-paper endpoint)",
+   "rate": 0.01,
+   "records_from": 35657,
+   "records_to": 35757
+  },
+  {
+   "block_index": 359,
+   "frame": 4,
+   "new_unique_relevant": 12,
+   "pass_at_block_end": "semantic_scholar:references of DOI:10.3390/s23208528 (per-paper endpoint)",
+   "rate": 0.12,
+   "records_from": 35757,
+   "records_to": 35857
+  },
+  {
+   "block_index": 360,
+   "frame": 4,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "semantic_scholar:references of DOI:10.1038/s41598-023-43542-8 (per-paper endpoint)",
+   "rate": 0.0241,
+   "records_from": 35857,
+   "records_to": 35940
+  },
+  {
+   "block_index": 361,
+   "frame": 5,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition subject-dependent versus subject-independent accuracy gap",
+   "rate": 0.05,
+   "records_from": 35940,
+   "records_to": 36040
+  },
+  {
+   "block_index": 362,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG emotion recognition subject-dependent versus subject-independent accuracy gap",
+   "rate": 0.01,
+   "records_from": 36040,
+   "records_to": 36140
+  },
+  {
+   "block_index": 363,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG schizophrenia versus bipolar disorder classification",
+   "rate": 0.02,
+   "records_from": 36140,
+   "records_to": 36240
+  },
+  {
+   "block_index": 364,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG schizophrenia versus bipolar disorder classification",
+   "rate": 0.01,
+   "records_from": 36240,
+   "records_to": 36340
+  },
+  {
+   "block_index": 365,
+   "frame": 5,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG depression detection leave-one-subject-out convolutional",
+   "rate": 0.07,
+   "records_from": 36340,
+   "records_to": 36440
+  },
+  {
+   "block_index": 366,
+   "frame": 5,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG depression detection leave-one-subject-out convolutional",
+   "rate": 0.06,
+   "records_from": 36440,
+   "records_to": 36540
+  },
+  {
+   "block_index": 367,
+   "frame": 5,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG mental workload transfer learning pretrained network",
+   "rate": 0.05,
+   "records_from": 36540,
+   "records_to": 36640
+  },
+  {
+   "block_index": 368,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG mental workload transfer learning pretrained network",
+   "rate": 0.02,
+   "records_from": 36640,
+   "records_to": 36740
+  },
+  {
+   "block_index": 369,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition few-shot meta-learning",
+   "rate": 0.02,
+   "records_from": 36740,
+   "records_to": 36840
+  },
+  {
+   "block_index": 370,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition few-shot meta-learning",
+   "rate": 0.04,
+   "records_from": 36840,
+   "records_to": 36940
+  },
+  {
+   "block_index": 371,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG ADHD adults resting-state deep learning",
+   "rate": 0.04,
+   "records_from": 36940,
+   "records_to": 37040
+  },
+  {
+   "block_index": 372,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG ADHD adults resting-state deep learning",
+   "rate": 0.04,
+   "records_from": 37040,
+   "records_to": 37140
+  },
+  {
+   "block_index": 373,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG drowsiness detection single-channel wearable neural network",
+   "rate": 0.02,
+   "records_from": 37140,
+   "records_to": 37240
+  },
+  {
+   "block_index": 374,
+   "frame": 5,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG drowsiness detection single-channel wearable neural network",
+   "rate": 0.03,
+   "records_from": 37240,
+   "records_to": 37340
+  },
+  {
+   "block_index": 375,
+   "frame": 5,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition DREAMER AMIGOS deep learning",
+   "rate": 0.05,
+   "records_from": 37340,
+   "records_to": 37440
+  },
+  {
+   "block_index": 376,
+   "frame": 5,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition DREAMER AMIGOS deep learning",
+   "rate": 0.05,
+   "records_from": 37440,
+   "records_to": 37540
+  },
+  {
+   "block_index": 377,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG workload STEW dataset deep learning",
+   "rate": 0.02,
+   "records_from": 37540,
+   "records_to": 37640
+  },
+  {
+   "block_index": 378,
+   "frame": 5,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:EEG anxiety detection convolutional neural network",
+   "rate": 0.08,
+   "records_from": 37640,
+   "records_to": 37740
+  },
+  {
+   "block_index": 379,
+   "frame": 5,
+   "new_unique_relevant": 13,
+   "pass_at_block_end": "openalex:EEG anxiety detection convolutional neural network",
+   "rate": 0.13,
+   "records_from": 37740,
+   "records_to": 37840
+  },
+  {
+   "block_index": 380,
+   "frame": 5,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:EEG confusion detection MOOC deep learning",
+   "rate": 0.11,
+   "records_from": 37840,
+   "records_to": 37940
+  },
+  {
+   "block_index": 381,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG confusion detection MOOC deep learning",
+   "rate": 0.01,
+   "records_from": 37940,
+   "records_to": 38040
+  },
+  {
+   "block_index": 382,
+   "frame": 5,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG alcoholism substance use disorder deep learning",
+   "rate": 0.03,
+   "records_from": 38040,
+   "records_to": 38140
+  },
+  {
+   "block_index": 383,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG alcoholism substance use disorder deep learning",
+   "rate": 0.04,
+   "records_from": 38140,
+   "records_to": 38240
+  },
+  {
+   "block_index": 384,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG emotion recognition independent replication reproduction",
+   "rate": 0.01,
+   "records_from": 38240,
+   "records_to": 38340
+  },
+  {
+   "block_index": 385,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition independent replication reproduction",
+   "rate": 0.04,
+   "records_from": 38340,
+   "records_to": 38440
+  },
+  {
+   "block_index": 386,
+   "frame": 5,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (DREAMER OR AMIGOS OR \"MAHNOB\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.04,
+   "records_from": 38440,
+   "records_to": 38540
+  },
+  {
+   "block_index": 387,
+   "frame": 5,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "europepmc:(EEG AND (DREAMER OR AMIGOS OR \"MAHNOB\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.05,
+   "records_from": 38540,
+   "records_to": 38640
+  },
+  {
+   "block_index": 388,
+   "frame": 5,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND workload AND (STEW OR \"n-back\" OR \"mental arithmetic\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.0,
+   "records_from": 38640,
+   "records_to": 38740
+  },
+  {
+   "block_index": 389,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND workload AND (STEW OR \"n-back\" OR \"mental arithmetic\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 38740,
+   "records_to": 38840
+  },
+  {
+   "block_index": 390,
+   "frame": 5,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND schizophrenia AND bipolar AND classification AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.0,
+   "records_from": 38840,
+   "records_to": 38940
+  },
+  {
+   "block_index": 391,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND schizophrenia AND bipolar AND classification AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 38940,
+   "records_to": 39040
+  },
+  {
+   "block_index": 392,
+   "frame": 5,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (alcoholism OR \"alcohol use disorder\" OR \"substance use\") AND (\"deep learning\" OR convolutional OR LSTM)) AND OPEN_ACCESS:y AND PUB_YEAR:[201",
+   "rate": 0.01,
+   "records_from": 39040,
+   "records_to": 39140
+  },
+  {
+   "block_index": 393,
+   "frame": 5,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "europepmc:(EEG AND (alcoholism OR \"alcohol use disorder\" OR \"substance use\") AND (\"deep learning\" OR convolutional OR LSTM)) AND OPEN_ACCESS:y AND PUB_YEAR:[201",
+   "rate": 0.03,
+   "records_from": 39140,
+   "records_to": 39240
+  },
+  {
+   "block_index": 394,
+   "frame": 5,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "europepmc:(EEG AND drowsiness AND (\"single-channel\" OR \"single channel\" OR \"two-channel\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR",
+   "rate": 0.03,
+   "records_from": 39240,
+   "records_to": 39340
+  },
+  {
+   "block_index": 395,
+   "frame": 5,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "europepmc:(EEG AND drowsiness AND (\"single-channel\" OR \"single channel\" OR \"two-channel\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR",
+   "rate": 0.03,
+   "records_from": 39340,
+   "records_to": 39440
+  },
+  {
+   "block_index": 396,
+   "frame": 5,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "europepmc:(EEG AND (depression OR MDD) AND (\"leave-one-subject-out\" OR \"subject-wise\" OR \"subject-independent\") AND (\"deep learning\" OR convolutional OR transfo",
+   "rate": 0.0,
+   "records_from": 39440,
+   "records_to": 39540
+  },
+  {
+   "block_index": 397,
+   "frame": 5,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (depression OR MDD) AND (\"leave-one-subject-out\" OR \"subject-wise\" OR \"subject-independent\") AND (\"deep learning\" OR convolutional OR transfo",
+   "rate": 0.02,
+   "records_from": 39540,
+   "records_to": 39640
+  },
+  {
+   "block_index": 398,
+   "frame": 5,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:bipolar OR abs:anxiety OR abs:PTSD OR abs:alcohol) AND (abs:deep OR abs:neural)",
+   "rate": 0.06,
+   "records_from": 39640,
+   "records_to": 39740
+  },
+  {
+   "block_index": 399,
+   "frame": 5,
+   "new_unique_relevant": 18,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2610.32067 (per-paper endpoint)",
+   "rate": 0.18,
+   "records_from": 39740,
+   "records_to": 39840
+  },
+  {
+   "block_index": 400,
+   "frame": 5,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "semantic_scholar:references of DOI:10.1016/j.heliyon.2024.e26028 (per-paper endpoint)",
+   "rate": 0.1059,
+   "records_from": 39840,
+   "records_to": 39925
+  },
+  {
+   "block_index": 401,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG memory encoding subsequent memory prediction deep learning",
+   "rate": 0.04,
+   "records_from": 39925,
+   "records_to": 40025
+  },
+  {
+   "block_index": 402,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG memory encoding subsequent memory prediction deep learning",
+   "rate": 0.06,
+   "records_from": 40025,
+   "records_to": 40125
+  },
+  {
+   "block_index": 403,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition contrastive learning cross-subject",
+   "rate": 0.02,
+   "records_from": 40125,
+   "records_to": 40225
+  },
+  {
+   "block_index": 404,
+   "frame": 6,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG emotion recognition contrastive learning cross-subject",
+   "rate": 0.07,
+   "records_from": 40225,
+   "records_to": 40325
+  },
+  {
+   "block_index": 405,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition adversarial domain adaptation",
+   "rate": 0.05,
+   "records_from": 40325,
+   "records_to": 40425
+  },
+  {
+   "block_index": 406,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition adversarial domain adaptation",
+   "rate": 0.04,
+   "records_from": 40425,
+   "records_to": 40525
+  },
+  {
+   "block_index": 407,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG pilot fatigue flight simulator deep learning",
+   "rate": 0.04,
+   "records_from": 40525,
+   "records_to": 40625
+  },
+  {
+   "block_index": 408,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG pilot fatigue flight simulator deep learning",
+   "rate": 0.06,
+   "records_from": 40625,
+   "records_to": 40725
+  },
+  {
+   "block_index": 409,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition virtual reality deep learning",
+   "rate": 0.05,
+   "records_from": 40725,
+   "records_to": 40825
+  },
+  {
+   "block_index": 410,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG emotion recognition virtual reality deep learning",
+   "rate": 0.05,
+   "records_from": 40825,
+   "records_to": 40925
+  },
+  {
+   "block_index": 411,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG depression detection prefrontal wearable deep learning",
+   "rate": 0.04,
+   "records_from": 40925,
+   "records_to": 41025
+  },
+  {
+   "block_index": 412,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG depression detection prefrontal wearable deep learning",
+   "rate": 0.05,
+   "records_from": 41025,
+   "records_to": 41125
+  },
+  {
+   "block_index": 413,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG schizophrenia cross-dataset generalization deep learning",
+   "rate": 0.05,
+   "records_from": 41125,
+   "records_to": 41225
+  },
+  {
+   "block_index": 414,
+   "frame": 6,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG schizophrenia cross-dataset generalization deep learning",
+   "rate": 0.07,
+   "records_from": 41225,
+   "records_to": 41325
+  },
+  {
+   "block_index": 415,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG multitask workload MATB neural network",
+   "rate": 0.0,
+   "records_from": 41325,
+   "records_to": 41425
+  },
+  {
+   "block_index": 416,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG emotion recognition explainable interpretable deep learning",
+   "rate": 0.06,
+   "records_from": 41425,
+   "records_to": 41525
+  },
+  {
+   "block_index": 417,
+   "frame": 6,
+   "new_unique_relevant": 8,
+   "pass_at_block_end": "openalex:EEG emotion recognition explainable interpretable deep learning",
+   "rate": 0.08,
+   "records_from": 41525,
+   "records_to": 41625
+  },
+  {
+   "block_index": 418,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG driver distraction detection deep learning",
+   "rate": 0.06,
+   "records_from": 41625,
+   "records_to": 41725
+  },
+  {
+   "block_index": 419,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG driver distraction detection deep learning",
+   "rate": 0.05,
+   "records_from": 41725,
+   "records_to": 41825
+  },
+  {
+   "block_index": 420,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG boredom frustration affective learning neural network",
+   "rate": 0.04,
+   "records_from": 41825,
+   "records_to": 41925
+  },
+  {
+   "block_index": 421,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG boredom frustration affective learning neural network",
+   "rate": 0.04,
+   "records_from": 41925,
+   "records_to": 42025
+  },
+  {
+   "block_index": 422,
+   "frame": 6,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG emotion recognition spiking neural network",
+   "rate": 0.07,
+   "records_from": 42025,
+   "records_to": 42125
+  },
+  {
+   "block_index": 423,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG emotion recognition spiking neural network",
+   "rate": 0.06,
+   "records_from": 42125,
+   "records_to": 42225
+  },
+  {
+   "block_index": 424,
+   "frame": 6,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG classification block design temporal correlation inflated accuracy",
+   "rate": 0.03,
+   "records_from": 42225,
+   "records_to": 42325
+  },
+  {
+   "block_index": 425,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG classification block design temporal correlation inflated accuracy",
+   "rate": 0.01,
+   "records_from": 42325,
+   "records_to": 42425
+  },
+  {
+   "block_index": 426,
+   "frame": 6,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "openalex:EEG emotion SEED-IV transformer",
+   "rate": 0.11,
+   "records_from": 42425,
+   "records_to": 42525
+  },
+  {
+   "block_index": 427,
+   "frame": 6,
+   "new_unique_relevant": 7,
+   "pass_at_block_end": "openalex:EEG emotion SEED-IV transformer",
+   "rate": 0.07,
+   "records_from": 42525,
+   "records_to": 42625
+  },
+  {
+   "block_index": 428,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG mental state cross-session variability deep learning",
+   "rate": 0.02,
+   "records_from": 42625,
+   "records_to": 42725
+  },
+  {
+   "block_index": 429,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG mental state cross-session variability deep learning",
+   "rate": 0.0,
+   "records_from": 42725,
+   "records_to": 42825
+  },
+  {
+   "block_index": 430,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG drowsiness detection subject-independent leave-one-subject-out deep learning",
+   "rate": 0.02,
+   "records_from": 42825,
+   "records_to": 42925
+  },
+  {
+   "block_index": 431,
+   "frame": 6,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "openalex:EEG drowsiness detection subject-independent leave-one-subject-out deep learning",
+   "rate": 0.03,
+   "records_from": 42925,
+   "records_to": 43025
+  },
+  {
+   "block_index": 432,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG trust human-robot interaction neural network classification",
+   "rate": 0.01,
+   "records_from": 43025,
+   "records_to": 43125
+  },
+  {
+   "block_index": 433,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG trust human-robot interaction neural network classification",
+   "rate": 0.02,
+   "records_from": 43125,
+   "records_to": 43225
+  },
+  {
+   "block_index": 434,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG depression severity regression deep learning",
+   "rate": 0.02,
+   "records_from": 43225,
+   "records_to": 43325
+  },
+  {
+   "block_index": 435,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG depression severity regression deep learning",
+   "rate": 0.05,
+   "records_from": 43325,
+   "records_to": 43425
+  },
+  {
+   "block_index": 436,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "arxiv:abs:EEG AND (abs:\"driver distraction\" OR abs:pilot OR abs:flight OR abs:\"air traffic\") AND (abs:neural OR abs:deep)",
+   "rate": 0.01,
+   "records_from": 43425,
+   "records_to": 43525
+  },
+  {
+   "block_index": 437,
+   "frame": 6,
+   "new_unique_relevant": 11,
+   "pass_at_block_end": "europepmc:(EEG AND (\"memory encoding\" OR \"subsequent memory\") AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.11,
+   "records_from": 43525,
+   "records_to": 43625
+  },
+  {
+   "block_index": 438,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (\"memory encoding\" OR \"subsequent memory\") AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.04,
+   "records_from": 43625,
+   "records_to": 43725
+  },
+  {
+   "block_index": 439,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (\"virtual reality\" OR \"VR\") AND (emotion OR stress OR workload) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.04,
+   "records_from": 43725,
+   "records_to": 43825
+  },
+  {
+   "block_index": 440,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (\"virtual reality\" OR \"VR\") AND (emotion OR stress OR workload) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 43825,
+   "records_to": 43925
+  },
+  {
+   "block_index": 441,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND schizophrenia AND (\"external validation\" OR \"independent dataset\" OR \"cross-dataset\") AND (\"deep learning\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 43925,
+   "records_to": 44025
+  },
+  {
+   "block_index": 442,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND schizophrenia AND (\"external validation\" OR \"independent dataset\" OR \"cross-dataset\") AND (\"deep learning\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 44025,
+   "records_to": 44125
+  },
+  {
+   "block_index": 443,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "europepmc:(EEG AND (\"driver distraction\" OR pilot OR \"flight simulator\" OR \"air traffic\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.02,
+   "records_from": 44125,
+   "records_to": 44225
+  },
+  {
+   "block_index": 444,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "europepmc:(EEG AND (\"driver distraction\" OR pilot OR \"flight simulator\" OR \"air traffic\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.04,
+   "records_from": 44225,
+   "records_to": 44325
+  },
+  {
+   "block_index": 445,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (\"domain adaptation\" OR adversarial OR \"contrastive learning\") AND (SEED OR DEAP)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 44325,
+   "records_to": 44425
+  },
+  {
+   "block_index": 446,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND emotion AND (\"domain adaptation\" OR adversarial OR \"contrastive learning\") AND (SEED OR DEAP)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 44425,
+   "records_to": 44525
+  },
+  {
+   "block_index": 447,
+   "frame": 6,
+   "new_unique_relevant": 3,
+   "pass_at_block_end": "europepmc:(EEG AND (bipolar OR \"mood disorder\") AND (\"deep learning\" OR \"neural network\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.03,
+   "records_from": 44525,
+   "records_to": 44625
+  },
+  {
+   "block_index": 448,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "europepmc:(EEG AND (bipolar OR \"mood disorder\") AND (\"deep learning\" OR \"neural network\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "rate": 0.01,
+   "records_from": 44625,
+   "records_to": 44725
+  },
+  {
+   "block_index": 449,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "pubmed:EEG[tiab] AND (drowsiness[tiab] OR fatigue[tiab]) AND (\"real driving\"[tiab] OR \"on-road\"[tiab] OR \"naturalistic driving\"[tiab]) AND 2019:2026[dp]",
+   "rate": 0.0,
+   "records_from": 44725,
+   "records_to": 44825
+  },
+  {
+   "block_index": 450,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2510.21585 (per-paper endpoint)",
+   "rate": 0.05,
+   "records_from": 44825,
+   "records_to": 44925
+  },
+  {
+   "block_index": 451,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2510.21585 (per-paper endpoint)",
+   "rate": 0.01,
+   "records_from": 44925,
+   "records_to": 45025
+  },
+  {
+   "block_index": 452,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "semantic_scholar:citations of ARXIV:2506.23075 (per-paper endpoint)",
+   "rate": 0.0,
+   "records_from": 45025,
+   "records_to": 45125
+  },
+  {
+   "block_index": 453,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2506.23075 (per-paper endpoint)",
+   "rate": 0.02,
+   "records_from": 45125,
+   "records_to": 45225
+  },
+  {
+   "block_index": 454,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2506.23075 (per-paper endpoint)",
+   "rate": 0.0,
+   "records_from": 45225,
+   "records_to": 45325
+  },
+  {
+   "block_index": 455,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "semantic_scholar:references of ARXIV:2604.09569 (per-paper endpoint)",
+   "rate": 0.01,
+   "records_from": 45325,
+   "records_to": 45425
+  },
+  {
+   "block_index": 456,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG emotion recognition stimulus overlap video memorization evaluation",
+   "rate": 0.01,
+   "records_from": 45425,
+   "records_to": 45525
+  },
+  {
+   "block_index": 457,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition stimulus overlap video memorization evaluation",
+   "rate": 0.02,
+   "records_from": 45525,
+   "records_to": 45625
+  },
+  {
+   "block_index": 458,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition checkpoint selection evaluation bias",
+   "rate": 0.04,
+   "records_from": 45625,
+   "records_to": 45725
+  },
+  {
+   "block_index": 459,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG emotion recognition checkpoint selection evaluation bias",
+   "rate": 0.06,
+   "records_from": 45725,
+   "records_to": 45825
+  },
+  {
+   "block_index": 460,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG mental workload cross-dataset transfer deep learning",
+   "rate": 0.06,
+   "records_from": 45825,
+   "records_to": 45925
+  },
+  {
+   "block_index": 461,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG mental workload cross-dataset transfer deep learning",
+   "rate": 0.0,
+   "records_from": 45925,
+   "records_to": 46025
+  },
+  {
+   "block_index": 462,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG meditation mindfulness state classification deep learning",
+   "rate": 0.01,
+   "records_from": 46025,
+   "records_to": 46125
+  },
+  {
+   "block_index": 463,
+   "frame": 6,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG meditation mindfulness state classification deep learning",
+   "rate": 0.09,
+   "records_from": 46125,
+   "records_to": 46225
+  },
+  {
+   "block_index": 464,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG psychopathology dimensional prediction pretrained transformer children",
+   "rate": 0.05,
+   "records_from": 46225,
+   "records_to": 46325
+  },
+  {
+   "block_index": 465,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG psychopathology dimensional prediction pretrained transformer children",
+   "rate": 0.0,
+   "records_from": 46325,
+   "records_to": 46360
+  }
+ ],
+ "final_blocks": [
+  {
+   "block_index": 456,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG emotion recognition stimulus overlap video memorization evaluation",
+   "rate": 0.01,
+   "records_from": 45425,
+   "records_to": 45525
+  },
+  {
+   "block_index": 457,
+   "frame": 6,
+   "new_unique_relevant": 2,
+   "pass_at_block_end": "openalex:EEG emotion recognition stimulus overlap video memorization evaluation",
+   "rate": 0.02,
+   "records_from": 45525,
+   "records_to": 45625
+  },
+  {
+   "block_index": 458,
+   "frame": 6,
+   "new_unique_relevant": 4,
+   "pass_at_block_end": "openalex:EEG emotion recognition checkpoint selection evaluation bias",
+   "rate": 0.04,
+   "records_from": 45625,
+   "records_to": 45725
+  },
+  {
+   "block_index": 459,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG emotion recognition checkpoint selection evaluation bias",
+   "rate": 0.06,
+   "records_from": 45725,
+   "records_to": 45825
+  },
+  {
+   "block_index": 460,
+   "frame": 6,
+   "new_unique_relevant": 6,
+   "pass_at_block_end": "openalex:EEG mental workload cross-dataset transfer deep learning",
+   "rate": 0.06,
+   "records_from": 45825,
+   "records_to": 45925
+  },
+  {
+   "block_index": 461,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG mental workload cross-dataset transfer deep learning",
+   "rate": 0.0,
+   "records_from": 45925,
+   "records_to": 46025
+  },
+  {
+   "block_index": 462,
+   "frame": 6,
+   "new_unique_relevant": 1,
+   "pass_at_block_end": "openalex:EEG meditation mindfulness state classification deep learning",
+   "rate": 0.01,
+   "records_from": 46025,
+   "records_to": 46125
+  },
+  {
+   "block_index": 463,
+   "frame": 6,
+   "new_unique_relevant": 9,
+   "pass_at_block_end": "openalex:EEG meditation mindfulness state classification deep learning",
+   "rate": 0.09,
+   "records_from": 46125,
+   "records_to": 46225
+  },
+  {
+   "block_index": 464,
+   "frame": 6,
+   "new_unique_relevant": 5,
+   "pass_at_block_end": "openalex:EEG psychopathology dimensional prediction pretrained transformer children",
+   "rate": 0.05,
+   "records_from": 46225,
+   "records_to": 46325
+  },
+  {
+   "block_index": 465,
+   "frame": 6,
+   "new_unique_relevant": 0,
+   "pass_at_block_end": "openalex:EEG psychopathology dimensional prediction pretrained transformer children",
+   "rate": 0.0,
+   "records_from": 46325,
+   "records_to": 46360
+  }
+ ],
+ "frame2_summary": {
+  "blocks": 37,
+  "blocks_below_2pct": [
+   267
+  ],
+  "consecutive_below_2pct_pairs": [],
+  "last_block_rate": 0.1461,
+  "new_unique_relevant": 315,
+  "passes": 27,
+  "rate": 0.0854,
+  "records_examined": 3689,
+  "trailing_100_rate": 0.14
+ },
+ "frame3_summary": {
+  "blocks": 43,
+  "blocks_below_2pct": [
+   283,
+   291,
+   301,
+   303,
+   304,
+   305,
+   309,
+   310,
+   314,
+   316,
+   319
+  ],
+  "consecutive_below_2pct_pairs": [
+   [
+    303,
+    304
+   ],
+   [
+    304,
+    305
+   ],
+   [
+    309,
+    310
+   ]
+  ],
+  "final_partial_block": [
+   319,
+   15,
+   0.0
+  ],
+  "last_two_full_blocks": [
+   [
+    317,
+    0.02
+   ],
+   [
+    318,
+    0.07
+   ]
+  ],
+  "new_unique_relevant": 186,
+  "passes": 29,
+  "rate": 0.0441,
+  "records_examined": 4215,
+  "trailing_100_rate": 0.06
+ },
+ "frame4_summary": {
+  "blocks": 41,
+  "blocks_below_2pct": [
+   332,
+   335,
+   340,
+   347,
+   348,
+   350,
+   353,
+   358
+  ],
+  "by_database": {
+   "arxiv": {
+    "new_unique": 4,
+    "rate": 0.0449,
+    "records": 89
+   },
+   "europepmc": {
+    "new_unique": 25,
+    "rate": 0.025,
+    "records": 1000
+   },
+   "openalex": {
+    "new_unique": 161,
+    "rate": 0.0613,
+    "records": 2628
+   },
+   "semantic_scholar": {
+    "new_unique": 18,
+    "rate": 0.0492,
+    "records": 366
+   }
+  },
+  "consecutive_below_2pct_pairs": [
+   [
+    347,
+    348
+   ]
+  ],
+  "final_partial_block": [
+   360,
+   83,
+   0.0241
+  ],
+  "last_two_full_blocks": [
+   [
+    358,
+    0.01
+   ],
+   [
+    359,
+    0.12
+   ]
+  ],
+  "new_unique_relevant": 208,
+  "passes": 33,
+  "rate": 0.0509,
+  "records_examined": 4083,
+  "trailing_100_rate": 0.02
+ },
+ "frame5_summary": {
+  "blocks": 40,
+  "blocks_below_2pct": [
+   362,
+   364,
+   381,
+   384,
+   388,
+   389,
+   390,
+   392,
+   396
+  ],
+  "by_database": {
+   "arxiv": {
+    "new_unique": 22,
+    "rate": 0.1982,
+    "records": 111
+   },
+   "europepmc": {
+    "new_unique": 23,
+    "rate": 0.0192,
+    "records": 1200
+   },
+   "openalex": {
+    "new_unique": 108,
+    "rate": 0.0423,
+    "records": 2555
+   },
+   "semantic_scholar": {
+    "new_unique": 9,
+    "rate": 0.0756,
+    "records": 119
+   }
+  },
+  "consecutive_below_2pct_pairs": [
+   [
+    388,
+    389
+   ],
+   [
+    389,
+    390
+   ]
+  ],
+  "final_partial_block": [
+   400,
+   85,
+   0.1059
+  ],
+  "last_two_full_blocks": [
+   [
+    398,
+    0.06
+   ],
+   [
+    399,
+    0.18
+   ]
+  ],
+  "new_unique_relevant": 162,
+  "passes": 31,
+  "rate": 0.0407,
+  "records_examined": 3985,
+  "trailing_100_rate": 0.09
+ },
+ "frame6_summary": {
+  "blocks": 65,
+  "blocks_below_2pct": [
+   415,
+   425,
+   429,
+   432,
+   436,
+   441,
+   442,
+   445,
+   446,
+   448,
+   449,
+   451,
+   452,
+   454,
+   455,
+   456,
+   461,
+   462
+  ],
+  "by_database": {
+   "arxiv": {
+    "new_unique": 8,
+    "rate": 0.0548,
+    "records": 146
+   },
+   "europepmc": {
+    "new_unique": 28,
+    "rate": 0.0233,
+    "records": 1200
+   },
+   "openalex": {
+    "new_unique": 187,
+    "rate": 0.043,
+    "records": 4351
+   },
+   "pubmed": {
+    "new_unique": 0,
+    "rate": 0.0,
+    "records": 50
+   },
+   "semantic_scholar": {
+    "new_unique": 10,
+    "rate": 0.0145,
+    "records": 688
+   }
+  },
+  "consecutive_below_2pct_pairs": [
+   [
+    441,
+    442
+   ],
+   [
+    445,
+    446
+   ],
+   [
+    448,
+    449
+   ],
+   [
+    451,
+    452
+   ],
+   [
+    454,
+    455
+   ],
+   [
+    455,
+    456
+   ],
+   [
+    461,
+    462
+   ]
+  ],
+  "final_partial_block": [
+   465,
+   35,
+   0.0
+  ],
+  "last_two_full_blocks": [
+   [
+    463,
+    0.09
+   ],
+   [
+    464,
+    0.05
+   ]
+  ],
+  "new_unique_relevant": 233,
+  "passes": 45,
+  "rate": 0.0362,
+  "records_examined": 6435,
+  "trailing_100_rate": 0.02,
+  "transient_fire_at_blocks": [
+   454,
+   455,
+   456
+  ]
+ },
+ "n_blocks": 466,
+ "passes": [
+  {
+   "cumulative_unique": 742,
+   "database": "openalex",
+   "new_unique_rate": 0.91,
+   "new_unique_relevant": 182,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition deep learning",
+   "records_examined": 200,
+   "screened_relevant": 194
+  },
+  {
+   "cumulative_unique": 835,
+   "database": "openalex",
+   "new_unique_rate": 0.465,
+   "new_unique_relevant": 93,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mental workload deep learning",
+   "records_examined": 200,
+   "screened_relevant": 125
+  },
+  {
+   "cumulative_unique": 891,
+   "database": "openalex",
+   "new_unique_rate": 0.28,
+   "new_unique_relevant": 56,
+   "pass_type": "keyword",
+   "query_or_method": "EEG driver drowsiness fatigue deep learning",
+   "records_examined": 200,
+   "screened_relevant": 69
+  },
+  {
+   "cumulative_unique": 1028,
+   "database": "openalex",
+   "new_unique_rate": 0.685,
+   "new_unique_relevant": 137,
+   "pass_type": "keyword",
+   "query_or_method": "EEG depression detection deep learning",
+   "records_examined": 200,
+   "screened_relevant": 154
+  },
+  {
+   "cumulative_unique": 1089,
+   "database": "openalex",
+   "new_unique_rate": 0.305,
+   "new_unique_relevant": 61,
+   "pass_type": "keyword",
+   "query_or_method": "EEG ADHD autism classification deep learning",
+   "records_examined": 200,
+   "screened_relevant": 69
+  },
+  {
+   "cumulative_unique": 1226,
+   "database": "openalex",
+   "new_unique_rate": 0.685,
+   "new_unique_relevant": 137,
+   "pass_type": "keyword",
+   "query_or_method": "EEG schizophrenia classification deep learning",
+   "records_examined": 200,
+   "screened_relevant": 155
+  },
+  {
+   "cumulative_unique": 1346,
+   "database": "openalex",
+   "new_unique_rate": 0.6,
+   "new_unique_relevant": 120,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition subject-independent cross-subject",
+   "records_examined": 200,
+   "screened_relevant": 140
+  },
+  {
+   "cumulative_unique": 1385,
+   "database": "openalex",
+   "new_unique_rate": 0.195,
+   "new_unique_relevant": 39,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition data leakage inflated accuracy",
+   "records_examined": 200,
+   "screened_relevant": 50
+  },
+  {
+   "cumulative_unique": 1414,
+   "database": "openalex",
+   "new_unique_rate": 0.145,
+   "new_unique_relevant": 29,
+   "pass_type": "keyword",
+   "query_or_method": "consumer-grade wearable EEG mental state deep learning",
+   "records_examined": 200,
+   "screened_relevant": 50
+  },
+  {
+   "cumulative_unique": 1459,
+   "database": "openalex",
+   "new_unique_rate": 0.225,
+   "new_unique_relevant": 45,
+   "pass_type": "keyword",
+   "query_or_method": "EEG attention engagement decoding neural network",
+   "records_examined": 200,
+   "screened_relevant": 61
+  },
+  {
+   "cumulative_unique": 1527,
+   "database": "openalex",
+   "new_unique_rate": 0.34,
+   "new_unique_relevant": 68,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion foundation model pretraining",
+   "records_examined": 200,
+   "screened_relevant": 109
+  },
+  {
+   "cumulative_unique": 1613,
+   "database": "openalex",
+   "new_unique_rate": 0.43,
+   "new_unique_relevant": 86,
+   "pass_type": "keyword",
+   "query_or_method": "EEG stress detection deep learning",
+   "records_examined": 200,
+   "screened_relevant": 142
+  },
+  {
+   "cumulative_unique": 1671,
+   "database": "openalex",
+   "new_unique_rate": 0.29,
+   "new_unique_relevant": 58,
+   "pass_type": "keyword",
+   "query_or_method": "EEG vigilance estimation neural network",
+   "records_examined": 200,
+   "screened_relevant": 95
+  },
+  {
+   "cumulative_unique": 1725,
+   "database": "openalex",
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 54,
+   "pass_type": "keyword",
+   "query_or_method": "EEG working memory load classification convolutional",
+   "records_examined": 200,
+   "screened_relevant": 94
+  },
+  {
+   "cumulative_unique": 1770,
+   "database": "openalex",
+   "new_unique_rate": 0.225,
+   "new_unique_relevant": 45,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion label validity self-report",
+   "records_examined": 200,
+   "screened_relevant": 91
+  },
+  {
+   "cumulative_unique": 1886,
+   "database": "arxiv",
+   "new_unique_rate": 0.58,
+   "new_unique_relevant": 116,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:deep OR abs:neural OR abs:transformer)",
+   "records_examined": 200,
+   "screened_relevant": 163
+  },
+  {
+   "cumulative_unique": 1942,
+   "database": "arxiv",
+   "new_unique_rate": 0.2995,
+   "new_unique_relevant": 56,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:workload OR abs:fatigue OR abs:drowsiness OR abs:vigilance)",
+   "records_examined": 187,
+   "screened_relevant": 80
+  },
+  {
+   "cumulative_unique": 1969,
+   "database": "arxiv",
+   "new_unique_rate": 0.3913,
+   "new_unique_relevant": 27,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:depression OR abs:schizophrenia OR abs:ADHD OR abs:autism) AND (abs:deep OR abs:neural)",
+   "records_examined": 69,
+   "screened_relevant": 53
+  },
+  {
+   "cumulative_unique": 1993,
+   "database": "arxiv",
+   "new_unique_rate": 0.2449,
+   "new_unique_relevant": 24,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:leakage OR abs:cross-subject OR abs:subject-independent)",
+   "records_examined": 98,
+   "screened_relevant": 80
+  },
+  {
+   "cumulative_unique": 2013,
+   "database": "arxiv",
+   "new_unique_rate": 0.137,
+   "new_unique_relevant": 20,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:attention OR abs:engagement OR abs:memory) AND abs:decoding AND abs:neural",
+   "records_examined": 146,
+   "screened_relevant": 34
+  },
+  {
+   "cumulative_unique": 2099,
+   "database": "europepmc",
+   "new_unique_rate": 0.43,
+   "new_unique_relevant": 86,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"emotion recognition\" AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 125
+  },
+  {
+   "cumulative_unique": 2135,
+   "database": "europepmc",
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 36,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (workload OR drowsiness OR fatigue) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 69
+  },
+  {
+   "cumulative_unique": 2189,
+   "database": "europepmc",
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 54,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (depression OR \"major depressive\") AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 101
+  },
+  {
+   "cumulative_unique": 2245,
+   "database": "europepmc",
+   "new_unique_rate": 0.28,
+   "new_unique_relevant": 56,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (ADHD OR autism OR schizophrenia) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 105
+  },
+  {
+   "cumulative_unique": 2255,
+   "database": "europepmc",
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND emotion AND (leakage OR \"cross-subject\") AND \"deep learning\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 109
+  },
+  {
+   "cumulative_unique": 2308,
+   "database": "pubmed",
+   "new_unique_rate": 0.265,
+   "new_unique_relevant": 53,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (emotion[tiab] OR affective[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "records_examined": 200,
+   "screened_relevant": 137
+  },
+  {
+   "cumulative_unique": 2350,
+   "database": "pubmed",
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (workload[tiab] OR drowsiness[tiab] OR fatigue[tiab] OR vigilance[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "records_examined": 200,
+   "screened_relevant": 88
+  },
+  {
+   "cumulative_unique": 2405,
+   "database": "openalex",
+   "new_unique_rate": 0.5446,
+   "new_unique_relevant": 55,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:IEEE Transactions on Affective Computing",
+   "records_examined": 101,
+   "screened_relevant": 74
+  },
+  {
+   "cumulative_unique": 2420,
+   "database": "openalex",
+   "new_unique_rate": 0.1316,
+   "new_unique_relevant": 15,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+   "records_examined": 114,
+   "screened_relevant": 28
+  },
+  {
+   "cumulative_unique": 2423,
+   "database": "openalex",
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 3,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:IEEE Transactions on Biomedical Engineering",
+   "records_examined": 33,
+   "screened_relevant": 4
+  },
+  {
+   "cumulative_unique": 2424,
+   "database": "openalex",
+   "new_unique_rate": 0.0208,
+   "new_unique_relevant": 1,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:neural information processing systems",
+   "records_examined": 48,
+   "screened_relevant": 5
+  },
+  {
+   "cumulative_unique": 2428,
+   "database": "openalex",
+   "new_unique_rate": 0.093,
+   "new_unique_relevant": 4,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:International Conference on Learning Representations",
+   "records_examined": 43,
+   "screened_relevant": 6
+  },
+  {
+   "cumulative_unique": 2436,
+   "database": "openalex",
+   "new_unique_rate": 0.1356,
+   "new_unique_relevant": 8,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:Proceedings of the AAAI Conference on Artificial Intelligence",
+   "records_examined": 59,
+   "screened_relevant": 12
+  },
+  {
+   "cumulative_unique": 2476,
+   "database": "openalex",
+   "new_unique_rate": 0.3922,
+   "new_unique_relevant": 40,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:IEEE Journal of Biomedical and Health Informatics",
+   "records_examined": 102,
+   "screened_relevant": 60
+  },
+  {
+   "cumulative_unique": 2491,
+   "database": "openalex",
+   "new_unique_rate": 0.1923,
+   "new_unique_relevant": 15,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:IEEE Transactions on Cognitive and Developmental Systems",
+   "records_examined": 78,
+   "screened_relevant": 28
+  },
+  {
+   "cumulative_unique": 2494,
+   "database": "openalex",
+   "new_unique_rate": 0.0789,
+   "new_unique_relevant": 3,
+   "pass_type": "venue_filter",
+   "query_or_method": "venue:International Conference on Machine Learning",
+   "records_examined": 38,
+   "screened_relevant": 4
+  },
+  {
+   "cumulative_unique": 2814,
+   "database": "openalex",
+   "new_unique_rate": 0.0963,
+   "new_unique_relevant": 320,
+   "pass_type": "snowball_round_1_backward",
+   "query_or_method": "referenced_works of top-50 seeds (round 1)",
+   "records_examined": 3324,
+   "screened_relevant": 328
+  },
+  {
+   "cumulative_unique": 3960,
+   "database": "openalex",
+   "new_unique_rate": 0.1685,
+   "new_unique_relevant": 1146,
+   "pass_type": "snowball_round_1_forward",
+   "query_or_method": "cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 1)",
+   "records_examined": 6803,
+   "screened_relevant": 2007
+  },
+  {
+   "cumulative_unique": 3980,
+   "database": "openalex",
+   "new_unique_rate": 0.0128,
+   "new_unique_relevant": 20,
+   "pass_type": "snowball_round_2_backward",
+   "query_or_method": "referenced_works of top-50 seeds (round 2)",
+   "records_examined": 1563,
+   "screened_relevant": 20
+  },
+  {
+   "cumulative_unique": 4463,
+   "database": "openalex",
+   "new_unique_rate": 0.0738,
+   "new_unique_relevant": 483,
+   "pass_type": "snowball_round_2_forward",
+   "query_or_method": "cited-by of top-50 seeds, cap 200 most-cited citers/seed (round 2)",
+   "records_examined": 6547,
+   "screened_relevant": 1797
+  },
+  {
+   "cumulative_unique": 4482,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 19,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mind wandering deep learning",
+   "records_examined": 200,
+   "screened_relevant": 40
+  },
+  {
+   "cumulative_unique": 4497,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG student learning engagement classroom deep learning",
+   "records_examined": 200,
+   "screened_relevant": 23
+  },
+  {
+   "cumulative_unique": 4500,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.033,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "Muse Emotiv OpenBCI low-cost EEG emotion classification neural network",
+   "records_examined": 91,
+   "screened_relevant": 14
+  },
+  {
+   "cumulative_unique": 4542,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "query_or_method": "EEG bipolar disorder classification deep learning",
+   "records_examined": 200,
+   "screened_relevant": 94
+  },
+  {
+   "cumulative_unique": 4564,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 22,
+   "pass_type": "keyword",
+   "query_or_method": "EEG anxiety PTSD detection deep learning",
+   "records_examined": 200,
+   "screened_relevant": 52
+  },
+  {
+   "cumulative_unique": 4568,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0417,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "SEED-VIG vigilance regression EEG",
+   "records_examined": 96,
+   "screened_relevant": 39
+  },
+  {
+   "cumulative_unique": 4574,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.0769,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG foundation model LaBraM CBraMod emotion SEED FACED downstream",
+   "records_examined": 78,
+   "screened_relevant": 25
+  },
+  {
+   "cumulative_unique": 4584,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "self-assessment manikin labels reliability EEG emotion",
+   "records_examined": 200,
+   "screened_relevant": 64
+  },
+  {
+   "cumulative_unique": 4591,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition pitfalls reproducibility evaluation critical",
+   "records_examined": 200,
+   "screened_relevant": 35
+  },
+  {
+   "cumulative_unique": 4606,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cognitive load transformer pilots operators",
+   "records_examined": 200,
+   "screened_relevant": 39
+  },
+  {
+   "cumulative_unique": 4621,
+   "database": "openalex",
+   "frame": 2,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG neurodevelopmental disorder infant deep learning",
+   "records_examined": 200,
+   "screened_relevant": 29
+  },
+  {
+   "cumulative_unique": 4647,
+   "database": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.3662,
+   "new_unique_relevant": 26,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"foundation model\" OR abs:pretrain OR abs:\"self-supervised\") AND (abs:emotion OR abs:affective OR abs:depression OR abs:workload)",
+   "records_examined": 71,
+   "screened_relevant": 70
+  },
+  {
+   "cumulative_unique": 4673,
+   "database": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.3467,
+   "new_unique_relevant": 26,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"mind wandering\" OR abs:engagement OR abs:\"cognitive load\" OR abs:stress) AND (abs:transformer OR abs:\"deep learning\" OR abs:network)",
+   "records_examined": 75,
+   "screened_relevant": 47
+  },
+  {
+   "cumulative_unique": 4678,
+   "database": "arxiv",
+   "frame": 2,
+   "new_unique_rate": 0.2632,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"large language model\" OR abs:LLM) AND (abs:emotion OR abs:mental OR abs:depression)",
+   "records_examined": 19,
+   "screened_relevant": 19
+  },
+  {
+   "cumulative_unique": 4692,
+   "database": "europepmc",
+   "frame": 2,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 14,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (bipolar OR anxiety OR PTSD OR \"obsessive\") AND (\"deep learning\" OR \"convolutional\" OR \"transformer\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 77
+  },
+  {
+   "cumulative_unique": 4705,
+   "database": "europepmc",
+   "frame": 2,
+   "new_unique_rate": 0.065,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (dyslexia OR \"autism spectrum\" OR infant OR neonatal) AND (\"deep learning\" OR \"convolutional\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 54
+  },
+  {
+   "cumulative_unique": 4711,
+   "database": "europepmc",
+   "frame": 2,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"mind wandering\" OR engagement OR \"sustained attention\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 46
+  },
+  {
+   "cumulative_unique": 4714,
+   "database": "europepmc",
+   "frame": 2,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (Muse OR Emotiv OR OpenBCI OR \"consumer-grade\" OR wearable) AND (\"deep learning\" OR \"neural network\") AND (emotion OR stress OR workload OR fatigue)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 53
+  },
+  {
+   "cumulative_unique": 4736,
+   "database": "pubmed",
+   "frame": 2,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 22,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (depression[tiab] OR bipolar[tiab] OR schizophrenia[tiab] OR ADHD[tiab] OR autism[tiab]) AND (\"deep learning\"[tiab] OR \"convolutional\"[tiab] OR transformer[tiab]) AND 2019:2026[dp]",
+   "records_examined": 200,
+   "screened_relevant": 83
+  },
+  {
+   "cumulative_unique": 4738,
+   "database": "pubmed",
+   "frame": 2,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (attention[tiab] OR engagement[tiab] OR \"mind wandering\"[tiab] OR \"working memory\"[tiab]) AND (\"deep learning\"[tiab] OR \"neural network\"[tiab]) AND 2019:2026[dp]",
+   "records_examined": 200,
+   "screened_relevant": 43
+  },
+  {
+   "cumulative_unique": 4739,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "citations of arXiv:2505.18175 (per-paper endpoint)",
+   "records_examined": 11,
+   "screened_relevant": 5
+  },
+  {
+   "cumulative_unique": 4742,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.0252,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "references of arXiv:2505.18175 (per-paper endpoint)",
+   "records_examined": 119,
+   "screened_relevant": 50
+  },
+  {
+   "cumulative_unique": 4742,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "citations of arXiv:2601.08094 (per-paper endpoint)",
+   "records_examined": 1,
+   "screened_relevant": 0
+  },
+  {
+   "cumulative_unique": 4742,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "references of arXiv:2601.08094 (per-paper endpoint)",
+   "records_examined": 26,
+   "screened_relevant": 11
+  },
+  {
+   "cumulative_unique": 4744,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.2857,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "citations of arXiv:2501.15062 (per-paper endpoint)",
+   "records_examined": 7,
+   "screened_relevant": 2
+  },
+  {
+   "cumulative_unique": 4750,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.1091,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "references of arXiv:2501.15062 (per-paper endpoint)",
+   "records_examined": 55,
+   "screened_relevant": 26
+  },
+  {
+   "cumulative_unique": 4778,
+   "database": "semantic_scholar",
+   "frame": 2,
+   "new_unique_rate": 0.1167,
+   "new_unique_relevant": 28,
+   "pass_type": "snowball",
+   "query_or_method": "snowball_round_3_forward: citations of extracted leakage-audit papers (per-paper endpoint)",
+   "records_examined": 240,
+   "screened_relevant": 63
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 14,
+   "pass_type": "keyword",
+   "query_or_method": "EEG post-traumatic stress disorder neural network classification",
+   "records_examined": 200,
+   "screened_relevant": 40
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.055,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "query_or_method": "EEG bipolar depression differentiation convolutional network",
+   "records_examined": 200,
+   "screened_relevant": 80
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.045,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "large brain model fine-tuning FACED emotion EEG",
+   "records_examined": 200,
+   "screened_relevant": 107
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG pretrained model downstream emotion SEED-V benchmark",
+   "records_examined": 200,
+   "screened_relevant": 71
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "naturalistic in-the-wild EEG emotion recognition deep learning",
+   "records_examined": 200,
+   "screened_relevant": 23
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.045,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "on-road real driving EEG drowsiness detection neural network",
+   "records_examined": 200,
+   "screened_relevant": 48
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "ear-EEG in-ear headband mental state classification",
+   "records_examined": 200,
+   "screened_relevant": 28
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition label noise self-assessment deep learning",
+   "records_examined": 200,
+   "screened_relevant": 148
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 24,
+   "pass_type": "keyword",
+   "query_or_method": "cross-dataset EEG emotion recognition generalization",
+   "records_examined": 200,
+   "screened_relevant": 153
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.085,
+   "new_unique_relevant": 17,
+   "pass_type": "keyword",
+   "query_or_method": "EEG obsessive compulsive disorder deep learning",
+   "records_examined": 200,
+   "screened_relevant": 42
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.055,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cognitive impairment mental state transformer elderly",
+   "records_examined": 200,
+   "screened_relevant": 26
+  },
+  {
+   "database": "openalex",
+   "frame": 3,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG music-induced emotion deep learning",
+   "records_examined": 200,
+   "screened_relevant": 119
+  },
+  {
+   "database": "europepmc",
+   "frame": 3,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"ear-EEG\" OR \"in-ear\" OR headband OR \"forehead EEG\") AND (\"deep learning\" OR \"neural network\") AND (fatigue OR drowsiness OR emotion OR workload OR stress OR attention)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 42
+  },
+  {
+   "database": "europepmc",
+   "frame": 3,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (naturalistic OR \"real-world\" OR \"in the wild\" OR \"ecological validity\") AND (emotion OR workload OR fatigue OR stress) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 65
+  },
+  {
+   "database": "europepmc",
+   "frame": 3,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (PTSD OR \"post-traumatic\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026] AND OPEN_ACCESS:y",
+   "records_examined": 200,
+   "screened_relevant": 35
+  },
+  {
+   "database": "europepmc",
+   "frame": 3,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"foundation model\" OR \"self-supervised\" OR pretrained) AND (emotion OR depression OR workload OR fatigue)) AND PUB_YEAR:[2021 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 89
+  },
+  {
+   "database": "europepmc",
+   "frame": 3,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND \"mental workload\" AND (\"cross-subject\" OR \"subject-independent\") AND (\"deep learning\" OR transformer OR convolutional)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 71
+  },
+  {
+   "database": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.1081,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"ear-EEG\" OR abs:wearable OR abs:headband) AND (abs:emotion OR abs:fatigue OR abs:stress OR abs:workload)",
+   "records_examined": 37,
+   "screened_relevant": 11
+  },
+  {
+   "database": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:\"cross-dataset\" OR abs:\"domain generalization\" OR abs:\"label noise\")",
+   "records_examined": 25,
+   "screened_relevant": 17
+  },
+  {
+   "database": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.0769,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"brain foundation\" OR abs:LaBraM OR abs:CBraMod) AND (abs:emotion OR abs:FACED OR abs:SEED)",
+   "records_examined": 13,
+   "screened_relevant": 9
+  },
+  {
+   "database": "arxiv",
+   "frame": 3,
+   "new_unique_rate": 0.1429,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:vigilance OR abs:\"driver fatigue\" OR abs:drowsiness) AND (abs:transformer OR abs:\"graph neural\" OR abs:contrastive)",
+   "records_examined": 7,
+   "screened_relevant": 3
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0428,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "query_or_method": "citations of ARXIV:2205.01030 (per-paper endpoint)",
+   "records_examined": 187,
+   "screened_relevant": 113
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "references of ARXIV:2205.01030 (per-paper endpoint)",
+   "records_examined": 66,
+   "screened_relevant": 14
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "citations of ARXIV:2408.09186 (per-paper endpoint)",
+   "records_examined": 5,
+   "screened_relevant": 2
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0308,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "references of ARXIV:2408.09186 (per-paper endpoint)",
+   "records_examined": 65,
+   "screened_relevant": 22
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "citations of DOI:10.3389/fnins.2021.778488 (per-paper endpoint)",
+   "records_examined": 240,
+   "screened_relevant": 159
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "references of DOI:10.3389/fnins.2021.778488 (per-paper endpoint)",
+   "records_examined": 52,
+   "screened_relevant": 17
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0435,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "citations of DOI:10.3389/fnhum.2023.1033420 (per-paper endpoint)",
+   "records_examined": 23,
+   "screened_relevant": 7
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 3,
+   "new_unique_rate": 0.0632,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "references of DOI:10.3389/fnhum.2023.1033420 (per-paper endpoint)",
+   "records_examined": 95,
+   "screened_relevant": 15
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG fatigue detection cross-subject domain adaptation",
+   "records_examined": 200,
+   "screened_relevant": 84
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG sustained attention lapse prediction deep learning",
+   "records_examined": 200,
+   "screened_relevant": 38
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "EEG engagement online learning convolutional neural network",
+   "records_examined": 200,
+   "screened_relevant": 76
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 24,
+   "pass_type": "keyword",
+   "query_or_method": "EEG autism spectrum disorder children convolutional neural network",
+   "records_examined": 200,
+   "screened_relevant": 67
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.115,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword",
+   "query_or_method": "EEG major depressive disorder transformer resting-state",
+   "records_examined": 200,
+   "screened_relevant": 105
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition graph convolutional network DEAP SEED",
+   "records_examined": 200,
+   "screened_relevant": 165
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG n-back workload subject-independent deep learning",
+   "records_examined": 200,
+   "screened_relevant": 89
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.1429,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG stress classification SAM40 deep learning",
+   "records_examined": 28,
+   "screened_relevant": 18
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "EEG drowsiness real vehicle field driving deep learning",
+   "records_examined": 200,
+   "screened_relevant": 42
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition overestimated performance evaluation protocol",
+   "records_examined": 200,
+   "screened_relevant": 43
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG depression external validation independent cohort deep learning",
+   "records_examined": 200,
+   "screened_relevant": 63
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG bipolar disorder resting-state deep learning",
+   "records_examined": 200,
+   "screened_relevant": 67
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mental fatigue transformer",
+   "records_examined": 200,
+   "screened_relevant": 104
+  },
+  {
+   "database": "openalex",
+   "frame": 4,
+   "new_unique_rate": 0.115,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword",
+   "query_or_method": "EEG situational awareness neural network",
+   "records_examined": 200,
+   "screened_relevant": 70
+  },
+  {
+   "database": "europepmc",
+   "frame": 4,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (attention OR \"attention lapse\" OR \"sustained attention\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 59
+  },
+  {
+   "database": "europepmc",
+   "frame": 4,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND bipolar AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 64
+  },
+  {
+   "database": "europepmc",
+   "frame": 4,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (drowsiness OR fatigue) AND (\"real driving\" OR \"on-road\" OR \"real vehicle\" OR \"naturalistic driving\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 40
+  },
+  {
+   "database": "europepmc",
+   "frame": 4,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND emotion AND (\"leave-one-subject-out\" OR LOSO) AND (convolutional OR transformer OR graph)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 91
+  },
+  {
+   "database": "europepmc",
+   "frame": 4,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (autism OR ADHD) AND (\"leave-one-subject-out\" OR \"subject-independent\" OR \"cross-subject\") AND (\"deep learning\" OR convolutional)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 62
+  },
+  {
+   "database": "arxiv",
+   "frame": 4,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:attention AND (abs:lapse OR abs:\"sustained attention\" OR abs:alertness) AND (abs:deep OR abs:neural)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "arxiv",
+   "frame": 4,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"subject identity\" OR abs:\"subject fingerprint\" OR abs:\"subject-specific\") AND (abs:emotion OR abs:depression OR abs:workload)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "arxiv",
+   "frame": 4,
+   "new_unique_rate": 0.1111,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:schizophrenia OR abs:bipolar OR abs:\"major depressive\") AND (abs:transformer OR abs:\"foundation model\" OR abs:pretrained)",
+   "records_examined": 18,
+   "screened_relevant": 14
+  },
+  {
+   "database": "arxiv",
+   "frame": 4,
+   "new_unique_rate": 0.0282,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:benchmark OR abs:\"evaluation protocol\" OR abs:reproducibility)",
+   "records_examined": 71,
+   "screened_relevant": 53
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 1,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2606.00815 (per-paper endpoint)",
+   "records_examined": 10,
+   "screened_relevant": 5
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.029,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2606.00815 (per-paper endpoint)",
+   "records_examined": 69,
+   "screened_relevant": 9
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2602.11558 (per-paper endpoint)",
+   "records_examined": 10,
+   "screened_relevant": 1
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2602.11558 (per-paper endpoint)",
+   "records_examined": 89,
+   "screened_relevant": 11
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 1,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2509.08779 (per-paper endpoint)",
+   "records_examined": 5,
+   "screened_relevant": 3
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 6,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2509.08779 (per-paper endpoint)",
+   "records_examined": 40,
+   "screened_relevant": 13
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.1538,
+   "new_unique_relevant": 4,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of DOI:10.3390/s23208528 (per-paper endpoint)",
+   "records_examined": 26,
+   "screened_relevant": 7
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.0385,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of DOI:10.3390/s23208528 (per-paper endpoint)",
+   "records_examined": 52,
+   "screened_relevant": 15
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of DOI:10.1038/s41598-023-43542-8 (per-paper endpoint)",
+   "records_examined": 37,
+   "screened_relevant": 7
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 4,
+   "new_unique_rate": 0.0714,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of DOI:10.1038/s41598-023-43542-8 (per-paper endpoint)",
+   "records_examined": 28,
+   "screened_relevant": 10
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition subject-dependent versus subject-independent accuracy gap",
+   "records_examined": 200,
+   "screened_relevant": 78
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "EEG schizophrenia versus bipolar disorder classification",
+   "records_examined": 200,
+   "screened_relevant": 29
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.065,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "query_or_method": "EEG depression detection leave-one-subject-out convolutional",
+   "records_examined": 200,
+   "screened_relevant": 99
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mental workload transfer learning pretrained network",
+   "records_examined": 200,
+   "screened_relevant": 80
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition few-shot meta-learning",
+   "records_examined": 200,
+   "screened_relevant": 49
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "query_or_method": "EEG ADHD adults resting-state deep learning",
+   "records_examined": 200,
+   "screened_relevant": 64
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "EEG drowsiness detection single-channel wearable neural network",
+   "records_examined": 200,
+   "screened_relevant": 52
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition DREAMER AMIGOS deep learning",
+   "records_examined": 200,
+   "screened_relevant": 95
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.0387,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG workload STEW dataset deep learning",
+   "records_examined": 155,
+   "screened_relevant": 64
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.115,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword",
+   "query_or_method": "EEG anxiety detection convolutional neural network",
+   "records_examined": 200,
+   "screened_relevant": 118
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG confusion detection MOOC deep learning",
+   "records_examined": 200,
+   "screened_relevant": 16
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG alcoholism substance use disorder deep learning",
+   "records_examined": 200,
+   "screened_relevant": 14
+  },
+  {
+   "database": "openalex",
+   "frame": 5,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition independent replication reproduction",
+   "records_examined": 200,
+   "screened_relevant": 25
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (DREAMER OR AMIGOS OR \"MAHNOB\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 109
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND workload AND (STEW OR \"n-back\" OR \"mental arithmetic\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 42
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND schizophrenia AND bipolar AND classification AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 48
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (alcoholism OR \"alcohol use disorder\" OR \"substance use\") AND (\"deep learning\" OR convolutional OR LSTM)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 37
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND drowsiness AND (\"single-channel\" OR \"single channel\" OR \"two-channel\") AND (\"deep learning\" OR convolutional)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 51
+  },
+  {
+   "database": "europepmc",
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (depression OR MDD) AND (\"leave-one-subject-out\" OR \"subject-wise\" OR \"subject-independent\") AND (\"deep learning\" OR convolutional OR transformer)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 94
+  },
+  {
+   "database": "arxiv",
+   "frame": 5,
+   "new_unique_rate": 0.0645,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:DREAMER OR abs:AMIGOS OR abs:DEAP) AND (abs:transformer OR abs:contrastive OR abs:graph)",
+   "records_examined": 31,
+   "screened_relevant": 29
+  },
+  {
+   "database": "arxiv",
+   "frame": 5,
+   "new_unique_rate": 0.1034,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:bipolar OR abs:anxiety OR abs:PTSD OR abs:alcohol) AND (abs:deep OR abs:neural)",
+   "records_examined": 29,
+   "screened_relevant": 17
+  },
+  {
+   "database": "arxiv",
+   "frame": 5,
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:\"few-shot\" OR abs:\"meta-learning\" OR abs:\"test-time\")",
+   "records_examined": 11,
+   "screened_relevant": 11
+  },
+  {
+   "database": "arxiv",
+   "frame": 5,
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 16,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:confusion OR abs:\"cognitive state\" OR abs:\"mental state\") AND (abs:deep OR abs:transformer)",
+   "records_examined": 40,
+   "screened_relevant": 35
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2610.32067 (per-paper endpoint)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2610.32067 (per-paper endpoint)",
+   "records_examined": 36,
+   "screened_relevant": 3
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2609.32743 (per-paper endpoint)",
+   "records_examined": 3,
+   "screened_relevant": 2
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2609.32743 (per-paper endpoint)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": 0.2759,
+   "new_unique_relevant": 8,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of DOI:10.1016/j.heliyon.2024.e26028 (per-paper endpoint)",
+   "records_examined": 29,
+   "screened_relevant": 18
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": 0.0196,
+   "new_unique_relevant": 1,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of DOI:10.1016/j.heliyon.2024.e26028 (per-paper endpoint)",
+   "records_examined": 51,
+   "screened_relevant": 8
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of DOI:10.1038/s43856-026-01867-1 (per-paper endpoint)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 5,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of DOI:10.1038/s43856-026-01867-1 (per-paper endpoint)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG memory encoding subsequent memory prediction deep learning",
+   "records_examined": 200,
+   "screened_relevant": 60
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.045,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition contrastive learning cross-subject",
+   "records_examined": 200,
+   "screened_relevant": 160
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.045,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition adversarial domain adaptation",
+   "records_examined": 200,
+   "screened_relevant": 166
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG pilot fatigue flight simulator deep learning",
+   "records_examined": 200,
+   "screened_relevant": 52
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition virtual reality deep learning",
+   "records_examined": 200,
+   "screened_relevant": 96
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.045,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword",
+   "query_or_method": "EEG depression detection prefrontal wearable deep learning",
+   "records_examined": 200,
+   "screened_relevant": 80
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "EEG schizophrenia cross-dataset generalization deep learning",
+   "records_examined": 200,
+   "screened_relevant": 105
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "EEG multitask workload MATB neural network",
+   "records_examined": 106,
+   "screened_relevant": 16
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition explainable interpretable deep learning",
+   "records_examined": 200,
+   "screened_relevant": 142
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "EEG driver distraction detection deep learning",
+   "records_examined": 200,
+   "screened_relevant": 49
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword",
+   "query_or_method": "EEG boredom frustration affective learning neural network",
+   "records_examined": 200,
+   "screened_relevant": 28
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.065,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition spiking neural network",
+   "records_examined": 200,
+   "screened_relevant": 103
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "EEG classification block design temporal correlation inflated accuracy",
+   "records_examined": 200,
+   "screened_relevant": 45
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 19,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion SEED-IV transformer",
+   "records_examined": 200,
+   "screened_relevant": 153
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mental state cross-session variability deep learning",
+   "records_examined": 200,
+   "screened_relevant": 94
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "EEG drowsiness detection subject-independent leave-one-subject-out deep learning",
+   "records_examined": 200,
+   "screened_relevant": 88
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "EEG trust human-robot interaction neural network classification",
+   "records_examined": 200,
+   "screened_relevant": 19
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "EEG depression severity regression deep learning",
+   "records_examined": 200,
+   "screened_relevant": 81
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"memory encoding\" OR abs:\"subsequent memory\" OR abs:\"memory recall\") AND (abs:deep OR abs:neural OR abs:transformer)",
+   "records_examined": 4,
+   "screened_relevant": 1
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"virtual reality\" OR abs:VR) AND (abs:emotion OR abs:workload OR abs:stress) AND (abs:deep OR abs:neural)",
+   "records_examined": 9,
+   "screened_relevant": 4
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0125,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:emotion AND (abs:\"domain adaptation\" OR abs:adversarial OR abs:contrastive)",
+   "records_examined": 80,
+   "screened_relevant": 73
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"driver distraction\" OR abs:pilot OR abs:flight OR abs:\"air traffic\") AND (abs:neural OR abs:deep)",
+   "records_examined": 18,
+   "screened_relevant": 13
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:\"temporal correlation\" OR abs:\"block design\" OR abs:\"trial-wise\" OR abs:\"segment-wise\") AND (abs:classification OR abs:decoding)",
+   "records_examined": 13,
+   "screened_relevant": 3
+  },
+  {
+   "database": "arxiv",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0455,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND (abs:depression OR abs:\"major depressive\") AND (abs:\"external validation\" OR abs:\"cross-dataset\" OR abs:generalization)",
+   "records_examined": 22,
+   "screened_relevant": 11
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"memory encoding\" OR \"subsequent memory\") AND (\"deep learning\" OR \"neural network\" OR convolutional)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 29
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"virtual reality\" OR \"VR\") AND (emotion OR stress OR workload) AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 42
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND schizophrenia AND (\"external validation\" OR \"independent dataset\" OR \"cross-dataset\") AND (\"deep learning\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 37
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.035,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (\"driver distraction\" OR pilot OR \"flight simulator\" OR \"air traffic\") AND (\"deep learning\" OR \"neural network\")) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 45
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND emotion AND (\"domain adaptation\" OR adversarial OR \"contrastive learning\") AND (SEED OR DEAP)) AND OPEN_ACCESS:y AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 130
+  },
+  {
+   "database": "europepmc",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "(EEG AND (bipolar OR \"mood disorder\") AND (\"deep learning\" OR \"neural network\" OR convolutional OR transformer)) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screened_relevant": 74
+  },
+  {
+   "database": "pubmed",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (bipolar[tiab] OR \"mood disorder\"[tiab]) AND (\"deep learning\"[tiab] OR \"convolutional\"[tiab] OR \"transformer\"[tiab]) AND 2019:2026[dp]",
+   "records_examined": 38,
+   "screened_relevant": 10
+  },
+  {
+   "database": "pubmed",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "EEG[tiab] AND (drowsiness[tiab] OR fatigue[tiab]) AND (\"real driving\"[tiab] OR \"on-road\"[tiab] OR \"naturalistic driving\"[tiab]) AND 2019:2026[dp]",
+   "records_examined": 12,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0364,
+   "new_unique_relevant": 6,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2510.21585 (per-paper endpoint)",
+   "records_examined": 165,
+   "screened_relevant": 34
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2510.21585 (per-paper endpoint)",
+   "records_examined": 125,
+   "screened_relevant": 5
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0213,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2506.23075 (per-paper endpoint)",
+   "records_examined": 94,
+   "screened_relevant": 17
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2506.23075 (per-paper endpoint)",
+   "records_examined": 119,
+   "screened_relevant": 14
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of DOI:10.3390/bioengineering13070820 (per-paper endpoint)",
+   "records_examined": 1,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of DOI:10.3390/bioengineering13070820 (per-paper endpoint)",
+   "records_examined": 34,
+   "screened_relevant": 1
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "citations of ARXIV:2604.09569 (per-paper endpoint)",
+   "records_examined": 0,
+   "screened_relevant": 0
+  },
+  {
+   "database": "semantic_scholar",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0133,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_per_paper",
+   "query_or_method": "references of ARXIV:2604.09569 (per-paper endpoint)",
+   "records_examined": 150,
+   "screened_relevant": 9
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition stimulus overlap video memorization evaluation",
+   "records_examined": 200,
+   "screened_relevant": 38
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition checkpoint selection evaluation bias",
+   "records_examined": 200,
+   "screened_relevant": 62
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "EEG mental workload cross-dataset transfer deep learning",
+   "records_examined": 200,
+   "screened_relevant": 104
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 14,
+   "pass_type": "keyword",
+   "query_or_method": "EEG meditation mindfulness state classification deep learning",
+   "records_examined": 200,
+   "screened_relevant": 45
+  },
+  {
+   "database": "openalex",
+   "frame": 6,
+   "http_status": 200,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "EEG psychopathology dimensional prediction pretrained transformer children",
+   "records_examined": 45,
+   "screened_relevant": 8
+  }
+ ],
+ "records_examined_total": 46360,
+ "saturation_fired": false,
+ "screen_definition": {
+  "DL": "(deep learning|deep neural|neural network|convolutional|\\bcnn\\b|lstm|recurrent|transformer|attention mechanism|graph neural|\\bgnn\\b|autoencoder|self-supervised|contrastive|foundation model|pre-?train\\w*|deep|eegnet|capsule|domain adaptation|transfer learning|large language|\\bllm)",
+  "EEG": "\\b(eeg|electroencephalo\\w*|brain ?waves?|ear-eeg|neurophysiolog\\w*)\\b",
+  "STATE": "(emotion\\w*|affect\\w*|valence|arousal|\\bmood\\b|sentiment|workload|cognitive load|mental (state|load|fatigue|stress|health|workload|disorder)|vigilan\\w*|drows\\w*|fatigue|sleepiness|alertness|attention(al)? (state|level|decod)|engagement|mind[- ]wandering|memory (state|encoding|load|workload)|working memory|depress\\w*|\\bmdd\\b|adhd|attention[- ]deficit|autis\\w*|\\basd\\b|schizophren\\w*|bipolar|anxiety|\\bstress\\b|psychiatr\\w*|neurodevelopment\\w*|deap\\b|\\bseed[- ]?(iv|v|vii)?\\b|dreamer|amigos|faced|neuromarketing|preference|driver|pilot|cognitive state|consciousness|meditation|boredom|confusion|frustration|pain)"
+ },
+ "snowball_log": [
+  {
+   "after_screen": 1466,
+   "backward_added": 320,
+   "backward_examined": 3324,
+   "cumulative_unique": 3960,
+   "forward_added": 1146,
+   "forward_examined": 6803,
+   "round": 1,
+   "seed_papers": 50
+  },
+  {
+   "after_screen": 503,
+   "backward_added": 20,
+   "backward_examined": 1563,
+   "cumulative_unique": 4463,
+   "forward_added": 483,
+   "forward_examined": 6547,
+   "round": 2,
+   "seed_papers": 50
+  },
+  {
+   "added": 40,
+   "cumulative_unique": 4778,
+   "examined": 459,
+   "frame": 2,
+   "method": "Semantic Scholar per-paper citations of 10 extracted leakage-audit papers (1 seed failed after backoff) + per-paper citations/references of 3 extracted arXiv papers",
+   "round": 3
+  }
+ ],
+ "verdict": "NOT FIRED after frame 6. Frame 6 ran 45 passes (OpenAlex 23, Europe PMC 6, arXiv 6, PubMed 2, Semantic Scholar per-paper 8) over 6435 records: 233 new unique keyword-screened (3.6%). The criterion was met transiently at the end of the Semantic Scholar per-paper snowball (full blocks 454=0.00 and 455=0.01, partial 456=0.011); five further topical OpenAlex passes then yielded 33/845 (3.9%) and the stream ends on full blocks 463=0.09 and 464=0.05 plus a 35-record partial block 465=0.00; trailing-100 rate 2/100 = 2.0% (not <2%). Cumulative: 46360 records, 466 blocks."
+}

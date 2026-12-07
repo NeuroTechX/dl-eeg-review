@@ -1,0 +1,3088 @@
+{
+ "cluster_id": "cluster_01",
+ "cluster_name": "Anchor corpus and the shape of the field (2010-2018 baseline vs 2019-2026)",
+ "comparability_notes": [
+  "Task mix for both corpora uses one identical keyword rule over title+abstract, so the two columns are directly comparable; the dl-eeg-review human coding (baseline_authoritative_coding) is a different instrument and must not be pooled with the keyword-rule numbers.",
+  "Venue buckets are assigned from the OpenAlex primary_location source. Many NeurIPS/ICLR/ICML/AAAI EEG papers are indexed with arXiv as their primary location, so 'ml_conference_NeurIPS_ICLR_ICML_AAAI' is a lower bound and 'preprint_server' absorbs part of the ML-venue share.",
+  "The forward corpus is the citing set of one review, not an exhaustive sample of the 2019-2026 DL-EEG literature; year counts measure citations-to-the-anchor per year, not field output per year.",
+  "2026 counts come from a partial publication year as indexed on the retrieval date.",
+  "Each record may carry more than one task tag and more than one provisional cluster, so task and cluster columns sum to more than the corpus size."
+ ],
+ "generated_from": {
+  "anchor_openalex_id": "https://openalex.org/W2909338255",
+  "baseline_corpus_n": 155,
+  "baseline_definition": "the dl-eeg-review data_items rows (the published review's own corpus) resolved in OpenAlex; the anchor's full referenced_works list (249 records) also contains methodological references outside the 2010-2018 corpus and is NOT used for these tallies",
+  "forward_corpus_n": 1938,
+  "forward_include_n": 1647
+ },
+ "summaries": {
+  "baseline": {
+   "label": "baseline_2010_2018_dleeg_corpus_openalex_metadata",
+   "n": 155,
+   "per_year": {
+    "2010": 4,
+    "2011": 2,
+    "2012": 1,
+    "2013": 3,
+    "2014": 7,
+    "2015": 12,
+    "2016": 26,
+    "2017": 42,
+    "2018": 55,
+    "2019": 3
+   },
+   "task_mix": {
+    "artifact_signal_quality": 6,
+    "attention_cognitive_state": 9,
+    "biometrics_identification": 2,
+    "emotion_affect": 18,
+    "erp_p300": 5,
+    "generic_representation_or_other": 47,
+    "motor_imagery": 13,
+    "pathology_screening": 22,
+    "seizure_epilepsy": 28,
+    "sleep": 16,
+    "speech_language_decoding": 4,
+    "ssvep": 3,
+    "workload_fatigue_vigilance": 9
+   },
+   "task_mix_by_year": {
+    "2010": {
+     "erp_p300": 1,
+     "generic_representation_or_other": 1,
+     "seizure_epilepsy": 2
+    },
+    "2011": {
+     "generic_representation_or_other": 2
+    },
+    "2012": {
+     "sleep": 1
+    },
+    "2013": {
+     "emotion_affect": 1,
+     "generic_representation_or_other": 1,
+     "seizure_epilepsy": 1
+    },
+    "2014": {
+     "emotion_affect": 2,
+     "erp_p300": 1,
+     "generic_representation_or_other": 1,
+     "motor_imagery": 2,
+     "seizure_epilepsy": 1
+    },
+    "2015": {
+     "artifact_signal_quality": 1,
+     "attention_cognitive_state": 1,
+     "emotion_affect": 2,
+     "erp_p300": 1,
+     "generic_representation_or_other": 4,
+     "motor_imagery": 2,
+     "speech_language_decoding": 2,
+     "workload_fatigue_vigilance": 1
+    },
+    "2016": {
+     "artifact_signal_quality": 2,
+     "attention_cognitive_state": 2,
+     "emotion_affect": 4,
+     "generic_representation_or_other": 11,
+     "motor_imagery": 2,
+     "pathology_screening": 4,
+     "seizure_epilepsy": 2,
+     "sleep": 2,
+     "workload_fatigue_vigilance": 1
+    },
+    "2017": {
+     "artifact_signal_quality": 2,
+     "attention_cognitive_state": 2,
+     "emotion_affect": 4,
+     "generic_representation_or_other": 12,
+     "motor_imagery": 1,
+     "pathology_screening": 8,
+     "seizure_epilepsy": 10,
+     "sleep": 6,
+     "speech_language_decoding": 1,
+     "ssvep": 1,
+     "workload_fatigue_vigilance": 3
+    },
+    "2018": {
+     "artifact_signal_quality": 1,
+     "attention_cognitive_state": 4,
+     "biometrics_identification": 2,
+     "emotion_affect": 5,
+     "erp_p300": 2,
+     "generic_representation_or_other": 15,
+     "motor_imagery": 6,
+     "pathology_screening": 8,
+     "seizure_epilepsy": 10,
+     "sleep": 7,
+     "speech_language_decoding": 1,
+     "ssvep": 2,
+     "workload_fatigue_vigilance": 4
+    },
+    "2019": {
+     "pathology_screening": 2,
+     "seizure_epilepsy": 2
+    }
+   },
+   "top_venues": {
+    "(unindexed)": 1,
+    "ACM International Conference on Computing Frontiers (CF)": 1,
+    "Advances in Artificial Neural Systems": 1,
+    "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)": 5,
+    "Biomedical Signal Processing and Control": 3,
+    "Chinese Control Conference (CCC)": 1,
+    "Communications in computer and information science": 2,
+    "Computers in Biology and Medicine": 2,
+    "European Signal Processing Conference (EUSIPCO)": 1,
+    "Frontiers in Computational Neuroscience": 1,
+    "IEEE Access": 2,
+    "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings": 1,
+    "IEEE EMBS International Student Conference": 1,
+    "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)": 1,
+    "IEEE International Conference on Multimedia and Expo (ICME)": 1,
+    "IEEE International Symposium on Circuits and Systems proceedings": 1,
+    "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing": 1,
+    "IEEE Signal Processing in Medicine and Biology Symposium": 4,
+    "IEEE Transactions on Autonomous Mental Development": 1,
+    "IEEE Transactions on Human-Machine Systems": 1,
+    "IEEE Transactions on Neural Systems and Rehabilitation Engineering": 3,
+    "IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)": 4,
+    "International Conference on Big Data and Smart Computing": 1,
+    "International Journal of Advanced Computer Science and Applications": 2,
+    "International Journal of Neural Systems": 1,
+    "International Winter Conference on Brain-Computer Interface (BCI)": 3,
+    "Journal of Neural Engineering": 5,
+    "Journal of Neuroscience Methods": 1,
+    "Lecture notes in computer science": 11,
+    "Machine learning for signal processing ...": 2,
+    "Mathematical Problems in Engineering": 1,
+    "National and International Iranian Conference on Biomedical Engineering (ICBME)": 1,
+    "Neurocomputing": 3,
+    "PLoS ONE": 2,
+    "Proceedings of Machine Learning Research": 1,
+    "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE": 1,
+    "Scientific Reports": 2,
+    "Signal Processing Image Communication": 1,
+    "The Scientific World JOURNAL": 1,
+    "arXiv": 28
+   },
+   "venue_bucket_by_year": {
+    "2010": {
+     "other": 4
+    },
+    "2011": {
+     "domain_venue_TNSRE_TBME_JNE": 1,
+     "other": 1
+    },
+    "2012": {
+     "other": 1
+    },
+    "2013": {
+     "other": 2,
+     "preprint_server": 1
+    },
+    "2014": {
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 5,
+     "preprint_server": 1
+    },
+    "2015": {
+     "other": 8,
+     "preprint_server": 3,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2016": {
+     "domain_venue_TNSRE_TBME_JNE": 1,
+     "other": 19,
+     "preprint_server": 6
+    },
+    "2017": {
+     "domain_venue_TNSRE_TBME_JNE": 2,
+     "other": 34,
+     "preprint_server": 6
+    },
+    "2018": {
+     "domain_venue_TNSRE_TBME_JNE": 5,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 37,
+     "preprint_server": 12
+    },
+    "2019": {
+     "other": 3
+    }
+   },
+   "venue_bucket_total": {
+    "domain_venue_TNSRE_TBME_JNE": 9,
+    "ml_conference_NeurIPS_ICLR_ICML_AAAI": 2,
+    "other": 114,
+    "preprint_server": 29,
+    "unknown_or_unindexed_venue": 1
+   },
+   "work_type_mix": {
+    "article": 56,
+    "conference-abstract": 1,
+    "conference-paper": 66,
+    "preprint": 31,
+    "report": 1
+   }
+  },
+  "forward_all": {
+   "label": "forward_2019_2026_all_retrieved",
+   "n": 1938,
+   "per_year": {
+    "2013": 1,
+    "2019": 30,
+    "2020": 129,
+    "2021": 212,
+    "2022": 202,
+    "2023": 234,
+    "2024": 222,
+    "2025": 373,
+    "2026": 534,
+    "null": 1
+   },
+   "task_mix": {
+    "artifact_signal_quality": 89,
+    "attention_cognitive_state": 85,
+    "biometrics_identification": 21,
+    "emotion_affect": 174,
+    "erp_p300": 77,
+    "generic_representation_or_other": 664,
+    "motor_imagery": 230,
+    "pathology_screening": 473,
+    "seizure_epilepsy": 272,
+    "sleep": 63,
+    "speech_language_decoding": 28,
+    "ssvep": 36,
+    "visual_decoding_reconstruction": 7,
+    "workload_fatigue_vigilance": 137
+   },
+   "task_mix_by_year": {
+    "2013": {
+     "generic_representation_or_other": 1
+    },
+    "2019": {
+     "emotion_affect": 1,
+     "erp_p300": 4,
+     "generic_representation_or_other": 12,
+     "motor_imagery": 2,
+     "pathology_screening": 6,
+     "seizure_epilepsy": 5,
+     "speech_language_decoding": 2,
+     "ssvep": 1,
+     "workload_fatigue_vigilance": 1
+    },
+    "2020": {
+     "artifact_signal_quality": 2,
+     "attention_cognitive_state": 6,
+     "biometrics_identification": 3,
+     "emotion_affect": 7,
+     "erp_p300": 6,
+     "generic_representation_or_other": 45,
+     "motor_imagery": 15,
+     "pathology_screening": 25,
+     "seizure_epilepsy": 16,
+     "sleep": 7,
+     "speech_language_decoding": 5,
+     "ssvep": 1,
+     "workload_fatigue_vigilance": 6
+    },
+    "2021": {
+     "artifact_signal_quality": 5,
+     "attention_cognitive_state": 8,
+     "biometrics_identification": 2,
+     "emotion_affect": 14,
+     "erp_p300": 5,
+     "generic_representation_or_other": 77,
+     "motor_imagery": 29,
+     "pathology_screening": 38,
+     "seizure_epilepsy": 24,
+     "sleep": 15,
+     "speech_language_decoding": 5,
+     "ssvep": 4,
+     "visual_decoding_reconstruction": 1,
+     "workload_fatigue_vigilance": 19
+    },
+    "2022": {
+     "artifact_signal_quality": 7,
+     "attention_cognitive_state": 2,
+     "emotion_affect": 19,
+     "erp_p300": 13,
+     "generic_representation_or_other": 80,
+     "motor_imagery": 27,
+     "pathology_screening": 32,
+     "seizure_epilepsy": 24,
+     "sleep": 8,
+     "speech_language_decoding": 4,
+     "ssvep": 4,
+     "visual_decoding_reconstruction": 1,
+     "workload_fatigue_vigilance": 9
+    },
+    "2023": {
+     "artifact_signal_quality": 7,
+     "attention_cognitive_state": 3,
+     "biometrics_identification": 1,
+     "emotion_affect": 22,
+     "erp_p300": 6,
+     "generic_representation_or_other": 95,
+     "motor_imagery": 25,
+     "pathology_screening": 49,
+     "seizure_epilepsy": 24,
+     "sleep": 9,
+     "speech_language_decoding": 3,
+     "ssvep": 6,
+     "workload_fatigue_vigilance": 13
+    },
+    "2024": {
+     "artifact_signal_quality": 12,
+     "attention_cognitive_state": 10,
+     "biometrics_identification": 2,
+     "emotion_affect": 23,
+     "erp_p300": 7,
+     "generic_representation_or_other": 77,
+     "motor_imagery": 22,
+     "pathology_screening": 55,
+     "seizure_epilepsy": 35,
+     "sleep": 8,
+     "speech_language_decoding": 2,
+     "ssvep": 3,
+     "visual_decoding_reconstruction": 2,
+     "workload_fatigue_vigilance": 14
+    },
+    "2025": {
+     "artifact_signal_quality": 26,
+     "attention_cognitive_state": 18,
+     "biometrics_identification": 6,
+     "emotion_affect": 41,
+     "erp_p300": 14,
+     "generic_representation_or_other": 110,
+     "motor_imagery": 47,
+     "pathology_screening": 132,
+     "seizure_epilepsy": 57,
+     "sleep": 5,
+     "speech_language_decoding": 2,
+     "ssvep": 9,
+     "workload_fatigue_vigilance": 21
+    },
+    "2026": {
+     "artifact_signal_quality": 30,
+     "attention_cognitive_state": 38,
+     "biometrics_identification": 6,
+     "emotion_affect": 47,
+     "erp_p300": 22,
+     "generic_representation_or_other": 167,
+     "motor_imagery": 63,
+     "pathology_screening": 136,
+     "seizure_epilepsy": 87,
+     "sleep": 11,
+     "speech_language_decoding": 5,
+     "ssvep": 8,
+     "visual_decoding_reconstruction": 3,
+     "workload_fatigue_vigilance": 54
+    },
+    "None": {
+     "biometrics_identification": 1
+    }
+   },
+   "top_venues": {
+    "(unindexed)": 26,
+    "Advanced Engineering Informatics": 7,
+    "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)": 25,
+    "Applied Sciences": 28,
+    "Bioengineering": 14,
+    "Biomedical Signal Processing and Control": 43,
+    "Brain Sciences": 18,
+    "Cognitive Neurodynamics": 7,
+    "Communications in computer and information science": 16,
+    "Computers in Biology and Medicine": 19,
+    "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics": 8,
+    "Elsevier eBooks": 13,
+    "Expert Systems with Applications": 10,
+    "Frontiers in Human Neuroscience": 19,
+    "Frontiers in Neuroinformatics": 7,
+    "Frontiers in Neurology": 7,
+    "Frontiers in Neuroscience": 34,
+    "IEEE Access": 49,
+    "IEEE Journal of Biomedical and Health Informatics": 26,
+    "IEEE Transactions on Affective Computing": 6,
+    "IEEE Transactions on Biomedical Engineering": 10,
+    "IEEE Transactions on Neural Systems and Rehabilitation Engineering": 18,
+    "International Winter Conference on Brain-Computer Interface (BCI)": 14,
+    "Journal of Neural Engineering": 60,
+    "Journal of Neuroscience Methods": 10,
+    "Lecture notes in computer science": 56,
+    "Neural Computing and Applications": 7,
+    "Neural Networks": 8,
+    "NeuroImage": 14,
+    "Neurocomputing": 13,
+    "PLoS ONE": 11,
+    "Research Square": 17,
+    "SSRN Electronic Journal": 13,
+    "Scientific Reports": 35,
+    "Sensors": 45,
+    "Springer eBooks": 11,
+    "Wiley eBooks": 11,
+    "arXiv": 89,
+    "bioRxiv (Cold Spring Harbor Laboratory)": 21,
+    "theses.fr (ABES)": 18
+   },
+   "venue_bucket_by_year": {
+    "2013": {
+     "domain_venue_TNSRE_TBME_JNE": 1
+    },
+    "2019": {
+     "domain_venue_TNSRE_TBME_JNE": 1,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 24,
+     "preprint_server": 3,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2020": {
+     "domain_venue_TNSRE_TBME_JNE": 6,
+     "other": 109,
+     "preprint_server": 10,
+     "unknown_or_unindexed_venue": 4
+    },
+    "2021": {
+     "domain_venue_TNSRE_TBME_JNE": 15,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 190,
+     "preprint_server": 5,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2022": {
+     "domain_venue_TNSRE_TBME_JNE": 22,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 2,
+     "other": 175,
+     "preprint_server": 3
+    },
+    "2023": {
+     "domain_venue_TNSRE_TBME_JNE": 11,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 212,
+     "preprint_server": 10
+    },
+    "2024": {
+     "domain_venue_TNSRE_TBME_JNE": 12,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 188,
+     "preprint_server": 16,
+     "unknown_or_unindexed_venue": 5
+    },
+    "2025": {
+     "domain_venue_TNSRE_TBME_JNE": 12,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 3,
+     "other": 325,
+     "preprint_server": 30,
+     "unknown_or_unindexed_venue": 3
+    },
+    "2026": {
+     "domain_venue_TNSRE_TBME_JNE": 8,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 2,
+     "other": 439,
+     "preprint_server": 73,
+     "unknown_or_unindexed_venue": 12
+    },
+    "None": {
+     "other": 1
+    }
+   },
+   "venue_bucket_total": {
+    "domain_venue_TNSRE_TBME_JNE": 88,
+    "ml_conference_NeurIPS_ICLR_ICML_AAAI": 11,
+    "other": 1663,
+    "preprint_server": 150,
+    "unknown_or_unindexed_venue": 26
+   },
+   "work_type_mix": {
+    "article": 1037,
+    "book": 8,
+    "book-chapter": 71,
+    "conference-paper": 430,
+    "data-paper": 6,
+    "dataset": 1,
+    "dissertation": 76,
+    "editorial": 5,
+    "letter": 2,
+    "other": 3,
+    "paratext": 2,
+    "preprint": 156,
+    "review": 140,
+    "software-paper": 1
+   }
+  },
+  "forward_include": {
+   "label": "forward_2019_2026_screened_include",
+   "n": 1647,
+   "per_year": {
+    "2019": 23,
+    "2020": 112,
+    "2021": 180,
+    "2022": 175,
+    "2023": 185,
+    "2024": 180,
+    "2025": 321,
+    "2026": 470,
+    "null": 1
+   },
+   "task_mix": {
+    "artifact_signal_quality": 83,
+    "attention_cognitive_state": 79,
+    "biometrics_identification": 20,
+    "emotion_affect": 151,
+    "erp_p300": 68,
+    "generic_representation_or_other": 499,
+    "motor_imagery": 223,
+    "pathology_screening": 395,
+    "seizure_epilepsy": 257,
+    "sleep": 58,
+    "speech_language_decoding": 25,
+    "ssvep": 36,
+    "visual_decoding_reconstruction": 7,
+    "workload_fatigue_vigilance": 127
+   },
+   "task_mix_by_year": {
+    "2019": {
+     "emotion_affect": 1,
+     "erp_p300": 2,
+     "generic_representation_or_other": 8,
+     "motor_imagery": 2,
+     "pathology_screening": 5,
+     "seizure_epilepsy": 4,
+     "speech_language_decoding": 2,
+     "ssvep": 1,
+     "workload_fatigue_vigilance": 1
+    },
+    "2020": {
+     "artifact_signal_quality": 1,
+     "attention_cognitive_state": 6,
+     "biometrics_identification": 3,
+     "emotion_affect": 6,
+     "erp_p300": 6,
+     "generic_representation_or_other": 37,
+     "motor_imagery": 14,
+     "pathology_screening": 21,
+     "seizure_epilepsy": 15,
+     "sleep": 7,
+     "speech_language_decoding": 5,
+     "ssvep": 1,
+     "workload_fatigue_vigilance": 4
+    },
+    "2021": {
+     "artifact_signal_quality": 5,
+     "attention_cognitive_state": 8,
+     "biometrics_identification": 2,
+     "emotion_affect": 11,
+     "erp_p300": 5,
+     "generic_representation_or_other": 61,
+     "motor_imagery": 28,
+     "pathology_screening": 30,
+     "seizure_epilepsy": 21,
+     "sleep": 12,
+     "speech_language_decoding": 4,
+     "ssvep": 4,
+     "visual_decoding_reconstruction": 1,
+     "workload_fatigue_vigilance": 18
+    },
+    "2022": {
+     "artifact_signal_quality": 7,
+     "attention_cognitive_state": 1,
+     "emotion_affect": 16,
+     "erp_p300": 12,
+     "generic_representation_or_other": 62,
+     "motor_imagery": 25,
+     "pathology_screening": 29,
+     "seizure_epilepsy": 23,
+     "sleep": 8,
+     "speech_language_decoding": 3,
+     "ssvep": 4,
+     "visual_decoding_reconstruction": 1,
+     "workload_fatigue_vigilance": 9
+    },
+    "2023": {
+     "artifact_signal_quality": 6,
+     "attention_cognitive_state": 3,
+     "biometrics_identification": 1,
+     "emotion_affect": 18,
+     "erp_p300": 6,
+     "generic_representation_or_other": 65,
+     "motor_imagery": 25,
+     "pathology_screening": 35,
+     "seizure_epilepsy": 23,
+     "sleep": 8,
+     "speech_language_decoding": 2,
+     "ssvep": 6,
+     "workload_fatigue_vigilance": 10
+    },
+    "2024": {
+     "artifact_signal_quality": 12,
+     "attention_cognitive_state": 8,
+     "biometrics_identification": 2,
+     "emotion_affect": 23,
+     "erp_p300": 7,
+     "generic_representation_or_other": 49,
+     "motor_imagery": 22,
+     "pathology_screening": 43,
+     "seizure_epilepsy": 32,
+     "sleep": 7,
+     "speech_language_decoding": 2,
+     "ssvep": 3,
+     "visual_decoding_reconstruction": 2,
+     "workload_fatigue_vigilance": 14
+    },
+    "2025": {
+     "artifact_signal_quality": 24,
+     "attention_cognitive_state": 17,
+     "biometrics_identification": 6,
+     "emotion_affect": 36,
+     "erp_p300": 12,
+     "generic_representation_or_other": 81,
+     "motor_imagery": 45,
+     "pathology_screening": 117,
+     "seizure_epilepsy": 56,
+     "sleep": 5,
+     "speech_language_decoding": 2,
+     "ssvep": 9,
+     "workload_fatigue_vigilance": 20
+    },
+    "2026": {
+     "artifact_signal_quality": 28,
+     "attention_cognitive_state": 36,
+     "biometrics_identification": 5,
+     "emotion_affect": 40,
+     "erp_p300": 18,
+     "generic_representation_or_other": 136,
+     "motor_imagery": 62,
+     "pathology_screening": 115,
+     "seizure_epilepsy": 83,
+     "sleep": 11,
+     "speech_language_decoding": 5,
+     "ssvep": 8,
+     "visual_decoding_reconstruction": 3,
+     "workload_fatigue_vigilance": 51
+    },
+    "None": {
+     "biometrics_identification": 1
+    }
+   },
+   "top_venues": {
+    "(unindexed)": 19,
+    "Advanced Engineering Informatics": 7,
+    "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)": 24,
+    "Applied Sciences": 26,
+    "Bioengineering": 12,
+    "Biomedical Signal Processing and Control": 41,
+    "Brain Sciences": 16,
+    "Cognitive Neurodynamics": 7,
+    "Communications in computer and information science": 16,
+    "Computers in Biology and Medicine": 18,
+    "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics": 8,
+    "Elsevier eBooks": 11,
+    "Expert Systems with Applications": 10,
+    "Frontiers in Human Neuroscience": 17,
+    "Frontiers in Neuroinformatics": 7,
+    "Frontiers in Neuroscience": 30,
+    "IEEE Access": 45,
+    "IEEE Journal of Biomedical and Health Informatics": 21,
+    "IEEE Sensors Journal": 6,
+    "IEEE Transactions on Affective Computing": 6,
+    "IEEE Transactions on Biomedical Engineering": 8,
+    "IEEE Transactions on Neural Systems and Rehabilitation Engineering": 18,
+    "International Winter Conference on Brain-Computer Interface (BCI)": 14,
+    "Journal of Neural Engineering": 56,
+    "Journal of Neuroscience Methods": 9,
+    "Lecture notes in computer science": 52,
+    "Neural Computing and Applications": 6,
+    "Neural Networks": 8,
+    "NeuroImage": 10,
+    "Neurocomputing": 12,
+    "PLoS ONE": 8,
+    "Research Square": 12,
+    "SSRN Electronic Journal": 13,
+    "Scientific Reports": 32,
+    "Sensors": 40,
+    "Springer eBooks": 9,
+    "Wiley eBooks": 8,
+    "arXiv": 87,
+    "bioRxiv (Cold Spring Harbor Laboratory)": 19,
+    "theses.fr (ABES)": 8
+   },
+   "venue_bucket_by_year": {
+    "2019": {
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 19,
+     "preprint_server": 2,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2020": {
+     "domain_venue_TNSRE_TBME_JNE": 5,
+     "other": 94,
+     "preprint_server": 10,
+     "unknown_or_unindexed_venue": 3
+    },
+    "2021": {
+     "domain_venue_TNSRE_TBME_JNE": 14,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 159,
+     "preprint_server": 5,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2022": {
+     "domain_venue_TNSRE_TBME_JNE": 21,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 2,
+     "other": 149,
+     "preprint_server": 3
+    },
+    "2023": {
+     "domain_venue_TNSRE_TBME_JNE": 11,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 165,
+     "preprint_server": 8
+    },
+    "2024": {
+     "domain_venue_TNSRE_TBME_JNE": 12,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 151,
+     "preprint_server": 14,
+     "unknown_or_unindexed_venue": 2
+    },
+    "2025": {
+     "domain_venue_TNSRE_TBME_JNE": 11,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 3,
+     "other": 276,
+     "preprint_server": 30,
+     "unknown_or_unindexed_venue": 1
+    },
+    "2026": {
+     "domain_venue_TNSRE_TBME_JNE": 8,
+     "ml_conference_NeurIPS_ICLR_ICML_AAAI": 1,
+     "other": 382,
+     "preprint_server": 68,
+     "unknown_or_unindexed_venue": 11
+    },
+    "None": {
+     "other": 1
+    }
+   },
+   "venue_bucket_total": {
+    "domain_venue_TNSRE_TBME_JNE": 82,
+    "ml_conference_NeurIPS_ICLR_ICML_AAAI": 10,
+    "other": 1396,
+    "preprint_server": 140,
+    "unknown_or_unindexed_venue": 19
+   },
+   "work_type_mix": {
+    "article": 896,
+    "book": 2,
+    "book-chapter": 51,
+    "conference-paper": 399,
+    "data-paper": 5,
+    "dataset": 1,
+    "dissertation": 53,
+    "editorial": 2,
+    "other": 2,
+    "paratext": 1,
+    "preprint": 141,
+    "review": 93,
+    "software-paper": 1
+   }
+  }
+ },
+ "tables": {
+  "baseline_authoritative_coding": {
+   "domain_1": [
+    {
+     "n_papers": 135,
+     "value": "Classification of EEG signals"
+    },
+    {
+     "n_papers": 14,
+     "value": "Improvement of processing tools"
+    },
+    {
+     "n_papers": 7,
+     "value": "Generation of data"
+    }
+   ],
+   "domain_2": [
+    {
+     "n_papers": 49,
+     "value": "Clinical"
+    },
+    {
+     "n_papers": 45,
+     "value": "BCI"
+    },
+    {
+     "n_papers": 34,
+     "value": "Monitoring"
+    },
+    {
+     "n_papers": 5,
+     "value": "Signal cleaning"
+    },
+    {
+     "n_papers": 4,
+     "value": "Feature learning"
+    },
+    {
+     "n_papers": 3,
+     "value": "Personal trait/attribute"
+    },
+    {
+     "n_papers": 3,
+     "value": "Data augmentation"
+    },
+    {
+     "n_papers": 3,
+     "value": "Multi-purpose architecture"
+    },
+    {
+     "n_papers": 2,
+     "value": "Generating images conditioned on EEG"
+    },
+    {
+     "n_papers": 2,
+     "value": "Generating EEG"
+    },
+    {
+     "n_papers": 2,
+     "value": "Model interpretability"
+    },
+    {
+     "n_papers": 2,
+     "value": "Hardware optimization"
+    },
+    {
+     "n_papers": 1,
+     "value": "Reduce effect of confounders"
+    },
+    {
+     "n_papers": 1,
+     "value": "Music semantics"
+    }
+   ],
+   "high_level_goal": [
+    {
+     "n_papers": 52,
+     "value": "Improve SOTA"
+    },
+    {
+     "n_papers": 8,
+     "value": "New Approach"
+    },
+    {
+     "n_papers": 7,
+     "value": "New approach"
+    },
+    {
+     "n_papers": 6,
+     "value": "Improve state-of-the-art"
+    },
+    {
+     "n_papers": 4,
+     "value": "Improve State-of-the-Art"
+    },
+    {
+     "n_papers": 2,
+     "value": "Generate EEG signals"
+    },
+    {
+     "n_papers": 2,
+     "value": "Novel Approach"
+    },
+    {
+     "n_papers": 2,
+     "value": "Improve SOTA: EEG for Person Identification"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: Using CNN on Spectrogram for Seizure Detection"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: generating images confitioned on EEG"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: DL for Epilepsy\n(LSTM)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: DL for Sleep\n(CNN + MLP)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: SSVEP with CNN"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: Cascade & Parallel CNN and RNN"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: GAN for EEG Upsampling."
+    },
+    {
+     "n_papers": 1,
+     "value": "Alleviate BCI illiteracy"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA \nFeature visualization/interpretability"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art\n(~New task: predict neighboring classes too)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Using LSTM for seizure detection. (claiming they are the first ones but they are not, so its a Improve SOTA)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach: \"Explore the advantages of using a model qith selective attention applied to automatic sleep staging\""
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: Using RNN to measure levels of cognitive load."
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: Using a Multi-Path Convolutional Recurrent Neural Network (MPCRNN) to improve SOTA on cross-participant classification of cognitive workload"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: Using LSTM for Epilepsy classification"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Data augmentation on Emotion datasets for Deep learning models"
+    },
+    {
+     "n_papers": 1,
+     "value": "Make general framework for EEG classification"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA (their previous work)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Study the Impact of Number of Channels"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach: Reduce effect of confounders in medical data"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve interpretability of CNNs"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Stacking 2 RNN layers for spatial and temporal resolution, for EEG & Facial Expression for emotion classification"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Sleep Stage Scoring (5 stages) with CNN on Single EEG Channel"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach: Exploring Transfer Learning for BCI."
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: DN that can be used for different BCI paradigms"
+    },
+    {
+     "n_papers": 1,
+     "value": "[Classification of 5 different mental tasks, via Wavelet & ANNs (PNN & MLP)]"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach: generating images conditioned on EEG"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: Exploring impact of ICA preprocessing"
+    },
+    {
+     "n_papers": 1,
+     "value": "Transfer learning (from one subject to another)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Brain State Inference with RNN using Alpha Phase Coherence"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: CNN for Sleep Stages"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve State-of-the-Art: MWL classification with RNNs (LSTM)."
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: DL for Robot Error Detection"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA\nFeature visualization/interpretability"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using LSTM on raw EEG to classify emotions (arousal, valence, liking)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using RNN for early seizure dectection"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using CNN+LSTM for Sleep Stage Scoring from Raw EEG"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using Mixed NN on 1 channel EEG for Sleep Stage Scoring"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: Image classification based on subject's P300"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Detecting Sex from RS EEG with DL (CNN)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Use DL on the Cloud"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using CNN, RNN, CRNN for Sleep Stage Scoring"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Comparing different deep architectures"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Running DL on Neuromorphic Chips"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA on music semantics"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: CNN for Epilepsy\n(claiming its a new approach, but it's not...)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Hybrid HMM & SdA for Epilepsy"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Compressing joint EEG-EMG with an autoencoder"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA on cross-subject operator functional state recogntion"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: AlexNet on DEAP"
+    },
+    {
+     "n_papers": 1,
+     "value": "New task: classifying bullying stimuli"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA on vowel classification"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach: Transfer Learning"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach - Vision"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: CCNN & CCNN-R\nCCNN:      Channel-wise CNN\nCCNN-R:  Channel-wise CNN + RBM"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Using a Recurrent CNN with Image Based Features. (based on Bashivan et al. (2016) model)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Proof-of-concept"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel Approach - Speech"
+    },
+    {
+     "n_papers": 1,
+     "value": "Extraction of features that can be used for Alzheimer's early diagnosis"
+    },
+    {
+     "n_papers": 1,
+     "value": "Novel approach from removing EOG artifacts"
+    },
+    {
+     "n_papers": 1,
+     "value": "Finding robust (inter-subject) representations from EEG data"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach: Brain Orchestra Approach (BOA)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Prediction of driver’s cognitive states"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: DELM for EEG-BCI"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Reusing downsampling \"wasted\" data for data augmentation"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA: Using Dropout in NN for Seizure Detection"
+    },
+    {
+     "n_papers": 1,
+     "value": "New approach for removing noise and locating brain activity sources"
+    },
+    {
+     "n_papers": 1,
+     "value": "Classify 24 different rhythmic stimuli \n(and identify West vs East population)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Explore DL & Unsupervised learning for Sleep Stage Scoring"
+    },
+    {
+     "n_papers": 1,
+     "value": "Improve SOTA\n(they say they are the first to do CNN on P300 speller)"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach / Improve SOTA\n(The combination of these five essential hand movements has not yet been explored in EEG-based BCI literature [9])"
+    },
+    {
+     "n_papers": 1,
+     "value": "New Approach: Dimensionality Reduction with RNN using Wavelet features"
+    }
+   ],
+   "journal_origin_top": [
+    {
+     "n_papers": 40,
+     "value": "Arxiv"
+    },
+    {
+     "n_papers": 5,
+     "value": "Journal of Neural Engineering"
+    },
+    {
+     "n_papers": 3,
+     "value": "Biomedical Signal Processing and Control"
+    },
+    {
+     "n_papers": 3,
+     "value": "IEEE EMBS International Conference on Biomedical & Health Informatics"
+    },
+    {
+     "n_papers": 3,
+     "value": "Neurocomputing"
+    },
+    {
+     "n_papers": 3,
+     "value": "International Conference on Neural Information Processing"
+    },
+    {
+     "n_papers": 2,
+     "value": "Computers in Biology and Medicine"
+    },
+    {
+     "n_papers": 2,
+     "value": "IEEE Access"
+    },
+    {
+     "n_papers": 1,
+     "value": "IEEE Conference on Advanced Communication Technology"
+    },
+    {
+     "n_papers": 1,
+     "value": "Sleep"
+    },
+    {
+     "n_papers": 1,
+     "value": "IEEE Conference on Electronics, Communications and Computers"
+    },
+    {
+     "n_papers": 1,
+     "value": "AAAI Conference on Artificial Intelligence"
+    },
+    {
+     "n_papers": 1,
+     "value": "Computational Intelligence and Neuroscience"
+    },
+    {
+     "n_papers": 1,
+     "value": "Neurology"
+    },
+    {
+     "n_papers": 1,
+     "value": "Sensors"
+    },
+    {
+     "n_papers": 1,
+     "value": "Clinical Neurophysiology"
+    },
+    {
+     "n_papers": 1,
+     "value": "ICASSP"
+    },
+    {
+     "n_papers": 1,
+     "value": "Scientific Reports (Nature)"
+    },
+    {
+     "n_papers": 1,
+     "value": "BioarXiv"
+    },
+    {
+     "n_papers": 1,
+     "value": "IEEE International Conference on Brain-Computer Interface"
+    },
+    {
+     "n_papers": 1,
+     "value": "NeuroImage: Clinical"
+    },
+    {
+     "n_papers": 1,
+     "value": "Journal of Telecommunication, Electronic and Computer Engineering (JTEC)"
+    },
+    {
+     "n_papers": 1,
+     "value": "IEEE EMBS International Conference on Biomedical & Health Informatics (BHI)"
+    },
+    {
+     "n_papers": 1,
+     "value": "International Conference on Internet Multimedia Computing and Service"
+    },
+    {
+     "n_papers": 1,
+     "value": "International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)"
+    },
+    {
+     "n_papers": 1,
+     "value": "International Conference on Multimedia Modeling"
+    },
+    {
+     "n_papers": 1,
+     "value": "Neural Networks"
+    },
+    {
+     "n_papers": 1,
+     "value": "Pacific Symposium on Biocomputing 2019"
+    },
+    {
+     "n_papers": 1,
+     "value": "NeuroQuantology"
+    },
+    {
+     "n_papers": 1,
+     "value": "Biocybernetics and Biomedical Engineering"
+    }
+   ],
+   "task_paradigm": [
+    {
+     "n_papers": 10,
+     "value": "Sleep"
+    },
+    {
+     "n_papers": 10,
+     "value": "Motor imagery"
+    },
+    {
+     "n_papers": 6,
+     "value": "Resting State, Eyes Open, Eyes Closed, Seizures."
+    },
+    {
+     "n_papers": 6,
+     "value": "Motor Imagery"
+    },
+    {
+     "n_papers": 6,
+     "value": "Ongoing EEG recording, with and without seizures."
+    },
+    {
+     "n_papers": 3,
+     "value": "Ongoing recording with and without seizures"
+    },
+    {
+     "n_papers": 3,
+     "value": "Motor Imagery\n(see eegmmidb dataset)"
+    },
+    {
+     "n_papers": 2,
+     "value": "Resting State EEG."
+    },
+    {
+     "n_papers": 2,
+     "value": "(see TUH dataset paper)"
+    },
+    {
+     "n_papers": 2,
+     "value": "Sleep (PSG)"
+    },
+    {
+     "n_papers": 2,
+     "value": "N/M"
+    },
+    {
+     "n_papers": 2,
+     "value": "Listening to music"
+    },
+    {
+     "n_papers": 2,
+     "value": "SSVEP"
+    },
+    {
+     "n_papers": 2,
+     "value": "Seizure detection"
+    },
+    {
+     "n_papers": 2,
+     "value": "Emotion Classification on DEAP \n(Like or Dislike video)"
+    },
+    {
+     "n_papers": 2,
+     "value": "ACAMS (Automation-enhanced Cabin Air Management System)"
+    },
+    {
+     "n_papers": 2,
+     "value": "Multi-Attribute Task Battery (MATB) environment"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP - 5 Images/s"
+    },
+    {
+     "n_papers": 1,
+     "value": "Existing dataset, no mention of any task.\n(Supposed: Resting Sate)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Rapid Serial Visual Presentation (P300 speller)"
+    },
+    {
+     "n_papers": 1,
+     "value": "BCI Competition III - Dataset V"
+    },
+    {
+     "n_papers": 1,
+     "value": "1) Eriksen Flanker Task\n2) Online GUI to control intelligent robots"
+    },
+    {
+     "n_papers": 1,
+     "value": "Resting state EEG - Seizures."
+    },
+    {
+     "n_papers": 1,
+     "value": "SSVEP (12 classes!)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Rating of 3D Stimulus (1: like very much, 2: like, 3: undecided, 4: do not like, 5: do not like at all)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Hand motor task before and after an acute exercise"
+    },
+    {
+     "n_papers": 1,
+     "value": "Allow or Deny Access based on ID + Image\n(Guard)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Driving Game (GTA)"
+    },
+    {
+     "n_papers": 1,
+     "value": "SSVEP (with LEDs)"
+    },
+    {
+     "n_papers": 1,
+     "value": "?"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching emotional films/clips"
+    },
+    {
+     "n_papers": 1,
+     "value": "N/M*"
+    },
+    {
+     "n_papers": 1,
+     "value": "1 & 2: Motor imagery\n3: Person identification\n4: Pathology (seizure detection)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Eye movements"
+    },
+    {
+     "n_papers": 1,
+     "value": "Students watching MOOC videos"
+    },
+    {
+     "n_papers": 1,
+     "value": "Tested on Epilepsy data, could be used for different tasks"
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery (Left/Right Hand)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Sleep Dataset (CAP)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Sleep Dataset (MIT-BIH)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Emotion Classification for short emotional films/clips\n(SEED dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Resting State, Eyes Open. (300s each)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching emotional movies (clips)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Working memory / workload experiment.\n(showing a set of letters and then showing a letter asking if the letter was part of the set) Sets of 4,6,8,10 letters corresponding to mental workload 1,2,3,4."
+    },
+    {
+     "n_papers": 1,
+     "value": "Auditory Stimuli + Imagined Speech"
+    },
+    {
+     "n_papers": 1,
+     "value": "Pre-Recorded EEG, no mention of any task.\n(Supposed: Resting Sate and sleep)"
+    },
+    {
+     "n_papers": 1,
+     "value": "3 Different Datasets.\n(they claim that Delta has the most personal info)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery (5 classes)\n(see eegmmidb dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Visual P300 \nERN\nMovement-related cortical potentials\nSensory Motor Rhythms"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP. Images from Caltech101 and VOC 2012.\nOddball Paradigm for P300"
+    },
+    {
+     "n_papers": 1,
+     "value": "5 Tasks: Baseline, Multiplications, Rotations, Letter Composition, Visual Counting (not using baseline)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Participant watching short videos of robots \"performing naturalistic actions either in a correct or an erroneous manner\""
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor imagery/execution"
+    },
+    {
+     "n_papers": 1,
+     "value": "Visual presentation of images"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching \"Emotional\" Images from IAPS database."
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery\n(see eegmmidb dataset)\n\n+ Gait (PAMAP2 dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "MI: Feet and Hands, real / imagined."
+    },
+    {
+     "n_papers": 1,
+     "value": "MNIST & EEG Data from Nurse et al., 2015 (BCI-MI)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Ongoing EEG recording, with and without seizures.\n(TUH Dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching music videos\n(DEAP Dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Different activities (sports) while having different sensors"
+    },
+    {
+     "n_papers": 1,
+     "value": "5 Mental Tasks (Baseline, Multiplication, Rotation, Counting, Letter composition)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching natural images from 5 classes"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching videos\n(check out DEAP details)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Speech imagery"
+    },
+    {
+     "n_papers": 1,
+     "value": "Cabin air management simulation (AutoCAMS)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Seizures (Bern-Barcelona Dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP (3 datasets from 1990, 1999, 2013)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching Videos (not much details on the videos)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching stimuli (2D or in VR) of bullying situations"
+    },
+    {
+     "n_papers": 1,
+     "value": "Sleep (Sleep-EDF dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Flight Simulator (4h flight) with specific and controlled events"
+    },
+    {
+     "n_papers": 1,
+     "value": "Looking at Images from ImageNet while recording EEG"
+    },
+    {
+     "n_papers": 1,
+     "value": "EEG Recording of Patients with different diagnosis related to Creutzfeldt-Jakob."
+    },
+    {
+     "n_papers": 1,
+     "value": "Sleep (ongoing Polysomnography)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching fragment of movies and observing images"
+    },
+    {
+     "n_papers": 1,
+     "value": "Driving Simulation"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP blocks of 5 images and the participant press a button if an image is part of a specific class"
+    },
+    {
+     "n_papers": 1,
+     "value": "Affective States (Arousal/Valence/Liking) on DEAP"
+    },
+    {
+     "n_papers": 1,
+     "value": "EEG recording while subjects watched movies"
+    },
+    {
+     "n_papers": 1,
+     "value": "3 modalities (EEG, face tracking, and audio) during imagined and vocalized phonemic and single-word prompts. Looking at a monitor, participants were asked to do the phonemes as instructed. (imagined and/or spoken)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching video clips"
+    },
+    {
+     "n_papers": 1,
+     "value": "Demonstrated on the BCI-MI Competition III dataset IVa"
+    },
+    {
+     "n_papers": 1,
+     "value": "On going EEG recording: Stroke Patients vs Healthy Patients"
+    },
+    {
+     "n_papers": 1,
+     "value": "Resting state"
+    },
+    {
+     "n_papers": 1,
+     "value": "Eye movement (\"state\") classification: eyes open vs. eyes closed"
+    },
+    {
+     "n_papers": 1,
+     "value": "Automation-Enhanced Cabin Air Management System (aCAMS)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Grasp-and-Lift BCI"
+    },
+    {
+     "n_papers": 1,
+     "value": "Self-paced hand squeeze task, left vs. right"
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery (BCI Competition datasets)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Epilepsy data (ongoing EEG)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Mental load (working memory) levels"
+    },
+    {
+     "n_papers": 1,
+     "value": "Watching Movies (emotions)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Music listening or imagery"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP (5 classes of images)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Not clear...\n(4 classes emotions)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Driving in a virtual reality environment"
+    },
+    {
+     "n_papers": 1,
+     "value": "BCI Competition II Datasets IA et IB\nSlow Coritcal Potentials"
+    },
+    {
+     "n_papers": 1,
+     "value": "Emotion Scale Regression (Arousal/Valence/Dominance) on DEAP"
+    },
+    {
+     "n_papers": 1,
+     "value": "\"Normal conditions\", eyes closed, and blinking"
+    },
+    {
+     "n_papers": 1,
+     "value": "Short Movie Clips eliciting positive/negative emotions"
+    },
+    {
+     "n_papers": 1,
+     "value": "Emotion Classification on DEAP"
+    },
+    {
+     "n_papers": 1,
+     "value": "RSVP"
+    },
+    {
+     "n_papers": 1,
+     "value": "Rhythmic stimili"
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery (eegmmidb)"
+    },
+    {
+     "n_papers": 1,
+     "value": "P300 Speller, 6x6 Matrix.\nBCI Competition III Dataset II"
+    },
+    {
+     "n_papers": 1,
+     "value": "Ongoing recording in a clinical settings \n(to record rare anormal events)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Motor Imagery & Real - Finger vs Wrist on the same hand"
+    },
+    {
+     "n_papers": 1,
+     "value": "On going EEG with and without seizures\n(Bonn University Dataset)"
+    },
+    {
+     "n_papers": 1,
+     "value": "Finger Taping. (BCI Motor Task, with real movement)"
+    }
+   ],
+   "type_of_paper": [
+    {
+     "n_papers": 61,
+     "value": "Conference"
+    },
+    {
+     "n_papers": 51,
+     "value": "Journal"
+    },
+    {
+     "n_papers": 43,
+     "value": "Preprint"
+    },
+    {
+     "n_papers": 1,
+     "value": "Supplement"
+    }
+   ],
+   "year": [
+    {
+     "n_papers": 2,
+     "value": "2010"
+    },
+    {
+     "n_papers": 3,
+     "value": "2011"
+    },
+    {
+     "n_papers": 1,
+     "value": "2012"
+    },
+    {
+     "n_papers": 3,
+     "value": "2013"
+    },
+    {
+     "n_papers": 7,
+     "value": "2014"
+    },
+    {
+     "n_papers": 13,
+     "value": "2015"
+    },
+    {
+     "n_papers": 22,
+     "value": "2016"
+    },
+    {
+     "n_papers": 45,
+     "value": "2017"
+    },
+    {
+     "n_papers": 60,
+     "value": "2018"
+    }
+   ]
+  },
+  "provisional_cluster_counts": [
+   {
+    "cluster_id": "cluster_01",
+    "cluster_name": "Anchor corpus and the shape of the field (2010-2018 baseline vs 2019-2026)",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 322
+   },
+   {
+    "cluster_id": "cluster_02",
+    "cluster_name": "Datasets, benchmark infrastructure, challenges and evaluation protocol",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 738
+   },
+   {
+    "cluster_id": "cluster_03",
+    "cluster_name": "Input representations and preprocessing pipelines",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 643
+   },
+   {
+    "cluster_id": "cluster_04",
+    "cluster_name": "Supervised architectures: convolutional, recurrent, hybrid, graph and transformer models",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 902
+   },
+   {
+    "cluster_id": "cluster_05",
+    "cluster_name": "Self-supervised learning and EEG foundation models",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 220
+   },
+   {
+    "cluster_id": "cluster_06",
+    "cluster_name": "Clinical applications: epilepsy, sleep and pathology screening",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 822
+   },
+   {
+    "cluster_id": "cluster_07",
+    "cluster_name": "Brain-computer interfaces: motor imagery, ERP/P300, SSVEP and decoding speech and vision",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 589
+   },
+   {
+    "cluster_id": "cluster_08",
+    "cluster_name": "Cognitive, affective and mental-state monitoring",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 418
+   },
+   {
+    "cluster_id": "cluster_09",
+    "cluster_name": "Transfer, domain adaptation, generalisation and subject-identity confounds",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 323
+   },
+   {
+    "cluster_id": "cluster_10",
+    "cluster_name": "Interpretability and neurophysiological validity",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 372
+   },
+   {
+    "cluster_id": "cluster_11",
+    "cluster_name": "Reproducibility, reporting standards and open release practice",
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 146
+   }
+  ],
+  "publications_per_year": [
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 1,
+    "year": 2013
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 30,
+    "year": 2019
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 129,
+    "year": 2020
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 212,
+    "year": 2021
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 202,
+    "year": 2022
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 234,
+    "year": 2023
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 222,
+    "year": 2024
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 373,
+    "year": 2025
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 534,
+    "year": 2026
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 1,
+    "year": null
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 23,
+    "year": 2019
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 112,
+    "year": 2020
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 180,
+    "year": 2021
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 175,
+    "year": 2022
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 185,
+    "year": 2023
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 180,
+    "year": 2024
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 321,
+    "year": 2025
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 470,
+    "year": 2026
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "year": null
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 4,
+    "year": 2010
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "year": 2011
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "year": 2012
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "year": 2013
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 7,
+    "year": 2014
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 12,
+    "year": 2015
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 26,
+    "year": 2016
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 42,
+    "year": 2017
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 55,
+    "year": 2018
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "year": 2019
+   }
+  ],
+  "screening_verdict_counts": [
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 95,
+    "verdict": "uncertain"
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 196,
+    "verdict": "exclude"
+   },
+   {
+    "corpus": "forward_2019_2026_all_retrieved",
+    "n_papers": 1647,
+    "verdict": "include"
+   }
+  ],
+  "task_mix": [
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 499,
+    "pct_of_corpus": 30.3,
+    "task": "generic_representation_or_other"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 395,
+    "pct_of_corpus": 23.98,
+    "task": "pathology_screening"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 257,
+    "pct_of_corpus": 15.6,
+    "task": "seizure_epilepsy"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 223,
+    "pct_of_corpus": 13.54,
+    "task": "motor_imagery"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 151,
+    "pct_of_corpus": 9.17,
+    "task": "emotion_affect"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 127,
+    "pct_of_corpus": 7.71,
+    "task": "workload_fatigue_vigilance"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 83,
+    "pct_of_corpus": 5.04,
+    "task": "artifact_signal_quality"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 79,
+    "pct_of_corpus": 4.8,
+    "task": "attention_cognitive_state"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 68,
+    "pct_of_corpus": 4.13,
+    "task": "erp_p300"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 58,
+    "pct_of_corpus": 3.52,
+    "task": "sleep"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 36,
+    "pct_of_corpus": 2.19,
+    "task": "ssvep"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 25,
+    "pct_of_corpus": 1.52,
+    "task": "speech_language_decoding"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 20,
+    "pct_of_corpus": 1.21,
+    "task": "biometrics_identification"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 7,
+    "pct_of_corpus": 0.43,
+    "task": "visual_decoding_reconstruction"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 47,
+    "pct_of_corpus": 30.32,
+    "task": "generic_representation_or_other"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 28,
+    "pct_of_corpus": 18.06,
+    "task": "seizure_epilepsy"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 22,
+    "pct_of_corpus": 14.19,
+    "task": "pathology_screening"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 18,
+    "pct_of_corpus": 11.61,
+    "task": "emotion_affect"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 16,
+    "pct_of_corpus": 10.32,
+    "task": "sleep"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 13,
+    "pct_of_corpus": 8.39,
+    "task": "motor_imagery"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 9,
+    "pct_of_corpus": 5.81,
+    "task": "workload_fatigue_vigilance"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 9,
+    "pct_of_corpus": 5.81,
+    "task": "attention_cognitive_state"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 6,
+    "pct_of_corpus": 3.87,
+    "task": "artifact_signal_quality"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 5,
+    "pct_of_corpus": 3.23,
+    "task": "erp_p300"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 4,
+    "pct_of_corpus": 2.58,
+    "task": "speech_language_decoding"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "pct_of_corpus": 1.94,
+    "task": "ssvep"
+   },
+   {
+    "basis": "keyword rule over title+abstract (identical rule both corpora)",
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "pct_of_corpus": 1.29,
+    "task": "biometrics_identification"
+   }
+  ],
+  "top_venues": [
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 87,
+    "venue": "arXiv"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 56,
+    "venue": "Journal of Neural Engineering"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 52,
+    "venue": "Lecture notes in computer science"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 45,
+    "venue": "IEEE Access"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 41,
+    "venue": "Biomedical Signal Processing and Control"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 40,
+    "venue": "Sensors"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 32,
+    "venue": "Scientific Reports"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 30,
+    "venue": "Frontiers in Neuroscience"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 26,
+    "venue": "Applied Sciences"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 24,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 21,
+    "venue": "IEEE Journal of Biomedical and Health Informatics"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 19,
+    "venue": "(unindexed)"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 19,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 18,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 18,
+    "venue": "Computers in Biology and Medicine"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 17,
+    "venue": "Frontiers in Human Neuroscience"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 16,
+    "venue": "Brain Sciences"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 16,
+    "venue": "Communications in computer and information science"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 14,
+    "venue": "International Winter Conference on Brain-Computer Interface (BCI)"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 13,
+    "venue": "SSRN Electronic Journal"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 12,
+    "venue": "Neurocomputing"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 12,
+    "venue": "Bioengineering"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 12,
+    "venue": "Research Square"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 11,
+    "venue": "Elsevier eBooks"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 10,
+    "venue": "NeuroImage"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 10,
+    "venue": "Expert Systems with Applications"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 9,
+    "venue": "Journal of Neuroscience Methods"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 9,
+    "venue": "Springer eBooks"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "IEEE Transactions on Biomedical Engineering"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "Neural Networks"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "PLoS ONE"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "Wiley eBooks"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue": "theses.fr (ABES)"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 7,
+    "venue": "Cognitive Neurodynamics"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 7,
+    "venue": "Frontiers in Neuroinformatics"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 7,
+    "venue": "Advanced Engineering Informatics"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 6,
+    "venue": "IEEE Transactions on Affective Computing"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 6,
+    "venue": "IEEE Sensors Journal"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 6,
+    "venue": "Neural Computing and Applications"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 28,
+    "venue": "arXiv"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 11,
+    "venue": "Lecture notes in computer science"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 5,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 5,
+    "venue": "Journal of Neural Engineering"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 4,
+    "venue": "IEEE Signal Processing in Medicine and Biology Symposium"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 4,
+    "venue": "IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue": "Biomedical Signal Processing and Control"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue": "Neurocomputing"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue": "International Winter Conference on Brain-Computer Interface (BCI)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "International Journal of Advanced Computer Science and Applications"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "Computers in Biology and Medicine"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "PLoS ONE"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "IEEE Access"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "Machine learning for signal processing ..."
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "Communications in computer and information science"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue": "Scientific Reports"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE Transactions on Autonomous Mental Development"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE International Conference on Multimedia and Expo (ICME)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Mathematical Problems in Engineering"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "National and International Iranian Conference on Biomedical Engineering (ICBME)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "The Scientific World JOURNAL"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Journal of Neuroscience Methods"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Advances in Artificial Neural Systems"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Signal Processing Image Communication"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Proceedings of Machine Learning Research"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Frontiers in Computational Neuroscience"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "European Signal Processing Conference (EUSIPCO)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "International Journal of Neural Systems"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "ACM International Conference on Computing Frontiers (CF)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE International Symposium on Circuits and Systems proceedings"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE Transactions on Human-Machine Systems"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "Chinese Control Conference (CCC)"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "International Conference on Big Data and Smart Computing"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "IEEE EMBS International Student Conference"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue": "(unindexed)"
+   }
+  ],
+  "venue_mix_by_year": [
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 19,
+    "venue_bucket": "other",
+    "year": "2019"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2019"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "venue_bucket": "preprint_server",
+    "year": "2019"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2019"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 94,
+    "venue_bucket": "other",
+    "year": "2020"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 3,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2020"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 5,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2020"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 10,
+    "venue_bucket": "preprint_server",
+    "year": "2020"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 159,
+    "venue_bucket": "other",
+    "year": "2021"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 14,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2021"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2021"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 5,
+    "venue_bucket": "preprint_server",
+    "year": "2021"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2021"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 149,
+    "venue_bucket": "other",
+    "year": "2022"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 21,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2022"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2022"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 3,
+    "venue_bucket": "preprint_server",
+    "year": "2022"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 165,
+    "venue_bucket": "other",
+    "year": "2023"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 11,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2023"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2023"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue_bucket": "preprint_server",
+    "year": "2023"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2024"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 151,
+    "venue_bucket": "other",
+    "year": "2024"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 12,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2024"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2024"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 14,
+    "venue_bucket": "preprint_server",
+    "year": "2024"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 276,
+    "venue_bucket": "other",
+    "year": "2025"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 11,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2025"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 30,
+    "venue_bucket": "preprint_server",
+    "year": "2025"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 3,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2025"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2025"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 8,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2026"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 382,
+    "venue_bucket": "other",
+    "year": "2026"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2026"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 68,
+    "venue_bucket": "preprint_server",
+    "year": "2026"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 11,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2026"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "venue_bucket": "other",
+    "year": "None"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 4,
+    "venue_bucket": "other",
+    "year": "2010"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "other",
+    "year": "2011"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2011"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "other",
+    "year": "2012"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue_bucket": "other",
+    "year": "2013"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "preprint_server",
+    "year": "2013"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 5,
+    "venue_bucket": "other",
+    "year": "2014"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "preprint_server",
+    "year": "2014"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2014"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 8,
+    "venue_bucket": "other",
+    "year": "2015"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "unknown_or_unindexed_venue",
+    "year": "2015"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue_bucket": "preprint_server",
+    "year": "2015"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 19,
+    "venue_bucket": "other",
+    "year": "2016"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 6,
+    "venue_bucket": "preprint_server",
+    "year": "2016"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2016"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 34,
+    "venue_bucket": "other",
+    "year": "2017"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 2,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2017"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 6,
+    "venue_bucket": "preprint_server",
+    "year": "2017"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 5,
+    "venue_bucket": "domain_venue_TNSRE_TBME_JNE",
+    "year": "2018"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 37,
+    "venue_bucket": "other",
+    "year": "2018"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 12,
+    "venue_bucket": "preprint_server",
+    "year": "2018"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "venue_bucket": "ml_conference_NeurIPS_ICLR_ICML_AAAI",
+    "year": "2018"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 3,
+    "venue_bucket": "other",
+    "year": "2019"
+   }
+  ],
+  "work_type_mix": [
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 896,
+    "work_type": "article"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 399,
+    "work_type": "conference-paper"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 141,
+    "work_type": "preprint"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 93,
+    "work_type": "review"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 53,
+    "work_type": "dissertation"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 51,
+    "work_type": "book-chapter"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 5,
+    "work_type": "data-paper"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "work_type": "book"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "work_type": "editorial"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 2,
+    "work_type": "other"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "work_type": "software-paper"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "work_type": "paratext"
+   },
+   {
+    "corpus": "forward_2019_2026_screened_include",
+    "n_papers": 1,
+    "work_type": "dataset"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 66,
+    "work_type": "conference-paper"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 56,
+    "work_type": "article"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 31,
+    "work_type": "preprint"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "work_type": "report"
+   },
+   {
+    "corpus": "baseline_2010_2018_dleeg_corpus",
+    "n_papers": 1,
+    "work_type": "conference-abstract"
+   }
+  ]
+ }
+}

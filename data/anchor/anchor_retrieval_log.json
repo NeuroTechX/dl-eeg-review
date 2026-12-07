@@ -1,0 +1,268 @@
+{
+ "actor": "LITREVIEW (Phase 2, cluster_01 anchor retrieval and forward-citation paging)",
+ "anchor": {
+  "cited_by_count": 2005,
+  "doi": "https://doi.org/10.1088/1741-2552/ab260c",
+  "identification": "OpenAlex /works?search='<full title>'; top hit verified on title, six-author list, Journal of Neural Engineering, 2019, biblio 16(5):051001; no DOI typed from memory",
+  "openalex_id": "https://openalex.org/W2909338255",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/31151119",
+  "title": "Deep learning-based electroencephalography analysis: a systematic review",
+  "venue": "Journal of Neural Engineering",
+  "year": 2019
+ },
+ "databases": {
+  "dblp": {
+   "evidence": [
+    {
+     "body_excerpt": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><meta name=\"robots\" content=\"noindex,nofollow\"><style>\n        body,\n        html {\n            height: 100%;\n            display: flex;\n            justify-c",
+     "bot_check_detected": true,
+     "content_type": "text/html; charset=utf-8",
+     "params": {
+      "format": "json",
+      "h": 5,
+      "q": "deep learning electroencephalography systematic review"
+     },
+     "status_code": 202,
+     "url": "https://dblp.org/search/publ/api",
+     "usable_json": false
+    },
+    {
+     "body_excerpt": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><meta name=\"robots\" content=\"noindex,nofollow\"><style>\n        body,\n        html {\n            height: 100%;\n            display: flex;\n            justify-c",
+     "bot_check_detected": true,
+     "content_type": "text/html; charset=utf-8",
+     "params": {
+      "format": "json",
+      "h": 5,
+      "q": "EEG deep learning"
+     },
+     "status_code": 202,
+     "url": "https://dblp.org/search/publ/api",
+     "usable_json": false
+    }
+   ],
+   "status": "unavailable",
+   "verdict": "bot-check interstitial served on every request; not circumvented"
+  },
+  "github_dl_eeg_review": {
+   "files_retrieved": [
+    "data/data_items.csv (164x91)",
+    "data/reporting_results.csv (734x10)",
+    "README.md"
+   ],
+   "http_status": 200,
+   "licence": "MIT",
+   "repo": "github.com/hubertjb/dl-eeg-review",
+   "status": "available",
+   "use": "baseline corpus list and its data-item coding"
+  },
+  "openalex": {
+   "api_key": "configured credential sent as api_key= on every request; mailto never sent",
+   "backward": {
+    "note": "one referenced work id returned no record from /works?filter=openalex_id:<batch>, consistent with a merged or withdrawn OpenAlex record",
+    "referenced_works_listed": 250,
+    "retrieved": 249,
+    "unretrievable_ids": [
+     "https://openalex.org/W1936852542"
+    ]
+   },
+   "baseline_title_searches": {
+    "resolved": 7,
+    "titles_searched": 10,
+    "unresolved": [
+     "Mental Tasks Classification using EEG signal, Discrete Wavelet Transform and Neural Network",
+     "DeepKey: An EEG and Gait Based Dual-Authentication System",
+     "Deep learning of EEG signals for emotion recognition"
+    ]
+   },
+   "forward_citation_paging": {
+    "cursor": "* followed to meta.next_cursor exhaustion",
+    "filter": "cites:W2909338255",
+    "meta_count": 1938,
+    "pages": 10,
+    "per_page": 200,
+    "records_retrieved": 1938,
+    "records_screened": 1938,
+    "retrieved_equals_screened": true,
+    "sampling": "none - full enumeration, no sort applied"
+   },
+   "queries": [
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "filter": "cites:W2909338255",
+     "meta_count": 1938,
+     "pages": 10,
+     "paging": "cursor to exhaustion",
+     "per_page": 200,
+     "records_returned": 1938
+    },
+    {
+     "batches": 5,
+     "db": "openalex",
+     "endpoint": "/works",
+     "filter": "openalex_id:<referenced_works batches>",
+     "records_returned": 249,
+     "requested": 250
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Spectrographic Seizure Detection Using Deep Learning With Convolutional Neural Networks",
+     "query_type": "title_search_baseline",
+     "results": 39
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Spatial-Temporal Recurrent Neural Network for Emotion Recognition",
+     "query_type": "title_search_baseline",
+     "results": 25598
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "EEGNet: A Compact Convolutional Neural Network for EEG-based Brain-Computer Interfaces",
+     "query_type": "title_search_baseline",
+     "results": 3157
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": false,
+     "query": "Mental Tasks Classification using EEG signal, Discrete Wavelet Transform and Neural Network",
+     "query_type": "title_search_baseline",
+     "results": 5676
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": false,
+     "query": "DeepKey: An EEG and Gait Based Dual-Authentication System",
+     "query_type": "title_search_baseline",
+     "results": 27
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": false,
+     "query": "Deep learning of EEG signals for emotion recognition",
+     "query_type": "title_search_baseline",
+     "results": 36858
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Single-trial classification of ERPs in rapid serial visual presentation tasks using supervised spatial filtering",
+     "query_type": "title_search_baseline",
+     "results": 838
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Using convolutional neural networks to recognize rhythm stimuli from EEG recordings",
+     "query_type": "title_search_baseline",
+     "results": 2358
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Convolutional neural networks for P300 detection with application to BCIs",
+     "query_type": "title_search_baseline",
+     "results": 2626
+    },
+    {
+     "db": "openalex",
+     "endpoint": "/works",
+     "matched": true,
+     "query": "Modeling EEG waveforms with semi-supervised deep belief nets: fast classification and anomaly measurement",
+     "query_type": "title_search_baseline",
+     "results": 136
+    },
+    {
+     "citationCount": 1567,
+     "db": "semantic_scholar",
+     "endpoint": "/paper/DOI:{anchor_doi}",
+     "error": null,
+     "ok": true,
+     "query": "DOI:10.1088/1741-2552/ab260c"
+    }
+   ],
+   "status": "available"
+  },
+  "semantic_scholar": {
+   "anchor_citationCount": 1567,
+   "anchor_paperId": "656bd33ebf7acd8887d3598e1513e53e8fb69d41",
+   "anchor_referenceCount": 273,
+   "endpoint_used": "/graph/v1/paper/DOI:{doi from OpenAlex response}",
+   "externalIds": {
+    "ArXiv": "1901.05498",
+    "CorpusId": 58014179,
+    "DBLP": "journals/corr/abs-1901-05498",
+    "DOI": "10.1088/1741-2552/ab260c",
+    "MAG": "2952243461",
+    "PubMed": "31151119"
+   },
+   "policy": "keyword search avoided per scope note; per-paper endpoint used with exponential backoff (up to 6 tries, 1-32 s)",
+   "rate_limit_events": [],
+   "status": "available for per-paper endpoint"
+  }
+ },
+ "deviations": [
+  "none"
+ ],
+ "retrieved_utc": "2026-11-27T16:30:07.771866Z",
+ "retrieved_vs_cited_by_count": {
+  "anchor_cited_by_count": 2005,
+  "evidence": {
+   "cited_by_count_second_read": 2005,
+   "cites_filter_meta_count": 1938,
+   "counts_by_year": {
+    "2013": 1,
+    "2019": 33,
+    "2020": 136,
+    "2021": 224,
+    "2022": 210,
+    "2023": 253,
+    "2024": 232,
+    "2025": 382,
+    "2026": 534
+   },
+   "per_year_shortfall": {
+    "2013": 0,
+    "2019": 3,
+    "2020": 7,
+    "2021": 12,
+    "2022": 8,
+    "2023": 19,
+    "2024": 10,
+    "2025": 9,
+    "2026": 0
+   },
+   "records_retrieved_equals_meta_count": true,
+   "retrieved_by_year": {
+    "2013": 1,
+    "2019": 30,
+    "2020": 129,
+    "2021": 212,
+    "2022": 202,
+    "2023": 234,
+    "2024": 222,
+    "2025": 373,
+    "2026": 534
+   },
+   "semantic_scholar_citationCount": 1567,
+   "sum_counts_by_year": 2005
+  },
+  "explanation": "Cursor paging was exhaustive: the number of records returned (1938) equals meta.count of the cites: filter (1938), so no page was dropped and no sampling was applied. The 67-record gap is between OpenAlex's denormalised cited_by_count stored on the work (2005, confirmed on a second read and equal to the sum of its counts_by_year) and the live citation index that the cites: filter enumerates. The gap is spread across 2019-2025 and is zero for 2026, which is the pattern expected when citing records counted at an earlier snapshot have since been merged into duplicates, withdrawn, or had their reference lists re-parsed, without the stored counter being recomputed. Semantic Scholar independently reports 1567 citations for the same work, confirming that no single database counter is authoritative for this quantity.",
+  "forward_records_retrieved": 1938,
+  "forward_records_screened": 1938,
+  "shortfall": 67,
+  "shortfall_pct": 3.34
+ }
+}

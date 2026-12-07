@@ -1,0 +1,4602 @@
+{
+ "cluster_id": "cluster_09",
+ "consecutive_fixed_window_pairs_below_threshold": 9,
+ "consecutive_passes_below_threshold": 2,
+ "criterion": "<2% new unique in last 100",
+ "fixed_window_curve": [
+  {
+   "new_unique_in_window": 88,
+   "rate": 0.88,
+   "records_screened": 100
+  },
+  {
+   "new_unique_in_window": 85,
+   "rate": 0.85,
+   "records_screened": 200
+  },
+  {
+   "new_unique_in_window": 40,
+   "rate": 0.4,
+   "records_screened": 300
+  },
+  {
+   "new_unique_in_window": 54,
+   "rate": 0.54,
+   "records_screened": 400
+  },
+  {
+   "new_unique_in_window": 78,
+   "rate": 0.78,
+   "records_screened": 500
+  },
+  {
+   "new_unique_in_window": 58,
+   "rate": 0.58,
+   "records_screened": 600
+  },
+  {
+   "new_unique_in_window": 26,
+   "rate": 0.26,
+   "records_screened": 700
+  },
+  {
+   "new_unique_in_window": 63,
+   "rate": 0.63,
+   "records_screened": 800
+  },
+  {
+   "new_unique_in_window": 64,
+   "rate": 0.64,
+   "records_screened": 900
+  },
+  {
+   "new_unique_in_window": 48,
+   "rate": 0.48,
+   "records_screened": 1000
+  },
+  {
+   "new_unique_in_window": 43,
+   "rate": 0.43,
+   "records_screened": 1100
+  },
+  {
+   "new_unique_in_window": 23,
+   "rate": 0.23,
+   "records_screened": 1200
+  },
+  {
+   "new_unique_in_window": 33,
+   "rate": 0.33,
+   "records_screened": 1300
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened": 1400
+  },
+  {
+   "new_unique_in_window": 44,
+   "rate": 0.44,
+   "records_screened": 1500
+  },
+  {
+   "new_unique_in_window": 21,
+   "rate": 0.21,
+   "records_screened": 1600
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 1700
+  },
+  {
+   "new_unique_in_window": 28,
+   "rate": 0.28,
+   "records_screened": 1800
+  },
+  {
+   "new_unique_in_window": 30,
+   "rate": 0.3,
+   "records_screened": 1900
+  },
+  {
+   "new_unique_in_window": 44,
+   "rate": 0.44,
+   "records_screened": 2000
+  },
+  {
+   "new_unique_in_window": 69,
+   "rate": 0.69,
+   "records_screened": 2100
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 2200
+  },
+  {
+   "new_unique_in_window": 37,
+   "rate": 0.37,
+   "records_screened": 2300
+  },
+  {
+   "new_unique_in_window": 42,
+   "rate": 0.42,
+   "records_screened": 2400
+  },
+  {
+   "new_unique_in_window": 50,
+   "rate": 0.5,
+   "records_screened": 2500
+  },
+  {
+   "new_unique_in_window": 25,
+   "rate": 0.25,
+   "records_screened": 2600
+  },
+  {
+   "new_unique_in_window": 52,
+   "rate": 0.52,
+   "records_screened": 2700
+  },
+  {
+   "new_unique_in_window": 52,
+   "rate": 0.52,
+   "records_screened": 2800
+  },
+  {
+   "new_unique_in_window": 32,
+   "rate": 0.32,
+   "records_screened": 2900
+  },
+  {
+   "new_unique_in_window": 26,
+   "rate": 0.26,
+   "records_screened": 3000
+  },
+  {
+   "new_unique_in_window": 24,
+   "rate": 0.24,
+   "records_screened": 3100
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 3200
+  },
+  {
+   "new_unique_in_window": 32,
+   "rate": 0.32,
+   "records_screened": 3300
+  },
+  {
+   "new_unique_in_window": 39,
+   "rate": 0.39,
+   "records_screened": 3400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 3500
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 3600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 3700
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 3800
+  },
+  {
+   "new_unique_in_window": 20,
+   "rate": 0.2,
+   "records_screened": 3900
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 4000
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 4100
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 4200
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 4300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 4400
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 4500
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 4600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 4700
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 4800
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened": 4900
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 5000
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened": 5100
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 5200
+  },
+  {
+   "new_unique_in_window": 14,
+   "rate": 0.14,
+   "records_screened": 5300
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 5400
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened": 5500
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 5600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 5700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 5800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 5900
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 6000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 6100
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 6200
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 6300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 6400
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 6500
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 6600
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 6700
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 6800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 6900
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 7000
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 7100
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 7200
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 7300
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened": 7400
+  },
+  {
+   "new_unique_in_window": 25,
+   "rate": 0.25,
+   "records_screened": 7500
+  },
+  {
+   "new_unique_in_window": 26,
+   "rate": 0.26,
+   "records_screened": 7600
+  },
+  {
+   "new_unique_in_window": 18,
+   "rate": 0.18,
+   "records_screened": 7700
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 7800
+  },
+  {
+   "new_unique_in_window": 17,
+   "rate": 0.17,
+   "records_screened": 7900
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened": 8000
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 8100
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened": 8200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 8300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 8400
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 8500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 8600
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened": 8700
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 8800
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 8900
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 9000
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 9100
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 9200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 9300
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 9400
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 9500
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 9600
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 9700
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened": 9800
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 9900
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 10000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 10100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 10200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 10300
+  },
+  {
+   "new_unique_in_window": 18,
+   "rate": 0.18,
+   "records_screened": 10400
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 10500
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 10600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 10700
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 10800
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 10900
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 11000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 11100
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 11200
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 11300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 11400
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 11500
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened": 11600
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 11700
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened": 11800
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened": 11900
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 12000
+  },
+  {
+   "new_unique_in_window": 21,
+   "rate": 0.21,
+   "records_screened": 12100
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 12200
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 12300
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 12400
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 12500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 12600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 12700
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 12800
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 12900
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 13000
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 13100
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened": 13200
+  },
+  {
+   "new_unique_in_window": 14,
+   "rate": 0.14,
+   "records_screened": 13300
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 13400
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 13500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 13600
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 13700
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 13800
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened": 13900
+  },
+  {
+   "new_unique_in_window": 14,
+   "rate": 0.14,
+   "records_screened": 14000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 14100
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 14200
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 14300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 14400
+  },
+  {
+   "new_unique_in_window": 17,
+   "rate": 0.17,
+   "records_screened": 14500
+  },
+  {
+   "new_unique_in_window": 18,
+   "rate": 0.18,
+   "records_screened": 14600
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 14700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 14800
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 14900
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 15000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 15100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 15200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 15300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 15400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 15500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 15600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 15700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 15800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 15900
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 16000
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 16100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 16200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 16300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 16400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 16500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 16600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 16700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 16800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 16900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 17000
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 17100
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 17200
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 17300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 17400
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 17500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 17600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 17700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 17800
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 17900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 18000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 18100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 18200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 18300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 18400
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 18500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 18600
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 18700
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 18800
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 18900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 19000
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 19100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 19200
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 19300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 19400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 19500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 19600
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 19700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 19800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 19900
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 20000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 20100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 20200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 20300
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 20400
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 20500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 20600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 20700
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 20800
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 20900
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 21000
+  },
+  {
+   "new_unique_in_window": 30,
+   "rate": 0.3,
+   "records_screened": 21100
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 21200
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 21300
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened": 21400
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened": 21500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 21600
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 21700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 21800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 21900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 22000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 22100
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 22200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 22300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 22400
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 22500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 22600
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 22700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 22800
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened": 22900
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 23000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 23100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 23200
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 23300
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 23400
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened": 23500
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 23600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 23700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 23800
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 23900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 24000
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 24100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 24200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 24300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 24400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened": 24500
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 24600
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened": 24700
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 24800
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened": 24900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 25000
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 25100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 25200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 25300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 25400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 25500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened": 25600
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened": 25700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened": 25800
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 25900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 26000
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened": 26100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 26200
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 26300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened": 26400
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened": 26500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened": 26600
+  }
+ ],
+ "fixed_windows_below_threshold": 32,
+ "frame2_summary": {
+  "aggregate_rate": 0.1377,
+  "max_consecutive_passes_below_threshold_any_size": 1,
+  "max_consecutive_passes_below_threshold_ge100_records": 1,
+  "new_unique_relevant": 238,
+  "note": "No two consecutive passes fell below 2%. Only one pass with >=100 records was below 2% (Semantic Scholar venue-filtered \"EEG domain adaptation\", 0/100); the next pass was 13.5%. Three tiny arXiv passes (0-6 records) returned 0 new but are too small to evaluate the per-100 criterion. Frame-2 expansions used new vocabulary, so the aggregate new-unique rate (13.8%) is higher than frame-1 trailing rates (4.4-6%). Screen is rule-based title/abstract (EEG/BCI term AND cluster term), not manual.",
+  "passes": 27,
+  "passes_below_threshold": [
+   [
+    "arXiv",
+    "abs:EEG AND abs:\"dry electrode\" AND abs:transfer",
+    1,
+    0.0
+   ],
+   [
+    "arXiv",
+    "abs:EEG AND abs:\"session-to-session\"",
+    6,
+    0.0
+   ],
+   [
+    "arXiv",
+    "abs:EEG AND abs:\"foundation model\" AND abs:benchmark AND abs:\"linear prob\"",
+    0,
+    0.0
+   ],
+   [
+    "SemanticScholar",
+    "EEG domain adaptation [venue: NeurIPS/ICLR/ICML/AAAI]",
+    100,
+    0.0
+   ]
+  ],
+  "records_examined": 1729
+ },
+ "frame3_summary": {
+  "aggregate_rate": 0.12,
+  "max_consecutive_passes_below_threshold_ge100_records": 0,
+  "new_unique_relevant": 107,
+  "note": "Frame 3: 16 expansion passes (1 arXiv pass failed with an empty/invalid response and was not retried after the findings budget was reached). Only two consecutive passes fell below 2% (arXiv procrustes 3 records; Europe PMC Riemannian procrustes 25 records), both far below 100 records and so not evaluable against the per-100 criterion. Every pass with >=100 records yielded 4-21% new unique screened-in records; new vocabulary (federated, cross-species, privacy) keeps yields high. Fixed 100-record windows were not computed for frame 3 because per-record order was not retained; per-pass rates are logged. Screen is rule-based title/abstract (EEG/BCI term AND cluster term), not manual.",
+  "passes": 16,
+  "passes_below_threshold": [
+   [
+    "arXiv",
+    "abs:EEG AND abs:procrustes",
+    3,
+    0.0
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"Riemannian procrustes\"",
+    25,
+    0.0
+   ]
+  ],
+  "records_examined": 892
+ },
+ "frame4_fixed_window_curve": [
+  {
+   "new_unique_in_window_legacy": 9,
+   "new_unique_in_window_strict": 1,
+   "rate_legacy": 0.09,
+   "rate_strict": 0.01,
+   "records_screened_frame4_ordered": 100
+  },
+  {
+   "new_unique_in_window_legacy": 9,
+   "new_unique_in_window_strict": 2,
+   "rate_legacy": 0.09,
+   "rate_strict": 0.02,
+   "records_screened_frame4_ordered": 200
+  },
+  {
+   "new_unique_in_window_legacy": 3,
+   "new_unique_in_window_strict": 2,
+   "rate_legacy": 0.03,
+   "rate_strict": 0.02,
+   "records_screened_frame4_ordered": 300
+  },
+  {
+   "new_unique_in_window_legacy": 1,
+   "new_unique_in_window_strict": 0,
+   "rate_legacy": 0.01,
+   "rate_strict": 0.0,
+   "records_screened_frame4_ordered": 400
+  },
+  {
+   "new_unique_in_window_legacy": 2,
+   "new_unique_in_window_strict": 2,
+   "rate_legacy": 0.02,
+   "rate_strict": 0.02,
+   "records_screened_frame4_ordered": 500
+  },
+  {
+   "new_unique_in_window_legacy": 6,
+   "new_unique_in_window_strict": 5,
+   "rate_legacy": 0.06,
+   "rate_strict": 0.05,
+   "records_screened_frame4_ordered": 600
+  },
+  {
+   "new_unique_in_window_legacy": 1,
+   "new_unique_in_window_strict": 0,
+   "rate_legacy": 0.01,
+   "rate_strict": 0.0,
+   "records_screened_frame4_ordered": 700
+  },
+  {
+   "new_unique_in_window_legacy": 3,
+   "new_unique_in_window_strict": 0,
+   "rate_legacy": 0.03,
+   "rate_strict": 0.0,
+   "records_screened_frame4_ordered": 800
+  },
+  {
+   "new_unique_in_window_legacy": 3,
+   "new_unique_in_window_strict": 2,
+   "rate_legacy": 0.03,
+   "rate_strict": 0.02,
+   "records_screened_frame4_ordered": 900
+  },
+  {
+   "new_unique_in_window_legacy": 6,
+   "new_unique_in_window_strict": 1,
+   "rate_legacy": 0.06,
+   "rate_strict": 0.01,
+   "records_screened_frame4_ordered": 1000
+  },
+  {
+   "new_unique_in_window_legacy": 6,
+   "new_unique_in_window_strict": 2,
+   "rate_legacy": 0.06,
+   "rate_strict": 0.02,
+   "records_screened_frame4_ordered": 1100
+  },
+  {
+   "new_unique_in_window_legacy": 12,
+   "new_unique_in_window_strict": 6,
+   "rate_legacy": 0.12,
+   "rate_strict": 0.06,
+   "records_screened_frame4_ordered": 1200
+  },
+  {
+   "new_unique_in_window_legacy": 6,
+   "new_unique_in_window_strict": 4,
+   "rate_legacy": 0.06,
+   "rate_strict": 0.04,
+   "records_screened_frame4_ordered": 1300
+  },
+  {
+   "new_unique_in_window_legacy": 10,
+   "new_unique_in_window_strict": 5,
+   "rate_legacy": 0.1,
+   "rate_strict": 0.05,
+   "records_screened_frame4_ordered": 1400
+  }
+ ],
+ "frame4_summary": {
+  "aggregate_rate_legacy_screen": 0.1206,
+  "aggregate_rate_strict": 0.0434,
+  "failed_passes": [
+   "arXiv: abs:EEG AND abs:\"channel-agnostic\" — empty/invalid Atom response or read timeout after 4 attempts with backoff",
+   "SemanticScholar: EEG foundation model [venue: NeurIPS/ICLR/ICML/AAAI] — HTTP 429 after 7 exponential-backoff attempts"
+  ],
+  "fixed_window_note": "Strict-screen fixed 100-record windows at records 600-800 of the frame-4 ordered stream (inside the snowball round 3 backward pass) were 0%, i.e. two consecutive windows below 2%; per the logged rule these are windows inside one pass, not passes, and the pass itself yielded 2.98%. Reported here so the coordinator can apply a window-level reading if preferred.",
+  "max_consecutive_passes_below_2pct_ge100_legacy": 1,
+  "max_consecutive_passes_below_2pct_ge100_strict": 1,
+  "new_unique_relevant_legacy_screen": 314,
+  "new_unique_relevant_strict": 113,
+  "passes": 23,
+  "passes_ge100_records_in_order": [
+   [
+    "EEG personalization",
+    100,
+    0.08,
+    0.86
+   ],
+   [
+    "inter-dataset harmonization EEG",
+    100,
+    0.19,
+    0.26
+   ],
+   [
+    "EEG channel-agnostic transfer",
+    100,
+    0.03,
+    0.1
+   ],
+   [
+    "EEG domain-incremental learning",
+    100,
+    0.05,
+    0.13
+   ],
+   [
+    "EEG montage heterogeneous transfer",
+    100,
+    0.0,
+    0.11
+   ],
+   [
+    "EEG subject fingerprint shortcut",
+    100,
+    0.03,
+    0.02
+   ],
+   [
+    "EEG calibration-free brain-computer interface",
+    100,
+    0.07,
+    0.13
+   ],
+   [
+    "EEG unsupervised domain adaptation sleep staging",
+    100,
+    0.07,
+    0.14
+   ],
+   [
+    "EEG seizure detection cross-patient generalization",
+    100,
+    0.14,
+    0.1
+   ],
+   [
+    "EEG foundation model fine-tuning cross-subject evaluation",
+    100,
+    0.01,
+    0.05
+   ],
+   [
+    "abs:EEG AND abs:personalization",
+    100,
+    0.02,
+    0.3
+   ],
+   [
+    "EEG foundation model [venue filter: NeurIPS/ICLR/ICML/AAAI s",
+    100,
+    0.01,
+    0.09
+   ],
+   [
+    "EEG transfer [venue filter: NeurIPS/ICLR/ICML/AAAI source id",
+    100,
+    0.02,
+    0.09
+   ],
+   [
+    "EEG domain adaptation [venue filter: NeurIPS/ICLR/ICML/AAAI ",
+    100,
+    0.02,
+    0.03
+   ],
+   [
+    "electroencephalography subject [venue filter: NeurIPS/ICLR/I",
+    100,
+    0.0,
+    0.01
+   ],
+   [
+    "snowball_round_3_backward: referenced_works of top-50 cited ",
+    1040,
+    0.0298,
+    0.0615
+   ]
+  ],
+  "records_examined": 2603,
+  "saturation_fired": false,
+  "screen_change": "Frame 4 introduced a stricter title/abstract screen (EEG/BCI term AND a transfer-specific term such as cross-subject, domain adaptation, LOSO, calibration-free, Euclidean alignment, test-time, source-free, continual learning) because the legacy screen admitted off-topic records (e.g. 86/100 for an \"EEG personalization\" query, mostly personalised-medicine papers). Only strict-screen records were added to the pool; legacy-screen counts are logged alongside for continuity. The stricter screen lowers yields, so frame-4 rates are not directly comparable with frames 1-3, and saturation is evaluated on both.",
+  "trailing_last_100_rate_legacy": 0.15,
+  "trailing_last_100_rate_strict": 0.07
+ },
+ "frame5_fixed_window_curve": [
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 12,
+   "rate_strict": 0.12,
+   "records_screened_frame5_ordered": 200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 5,
+   "rate_strict": 0.05,
+   "records_screened_frame5_ordered": 600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 11,
+   "rate_strict": 0.11,
+   "records_screened_frame5_ordered": 700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 7,
+   "rate_strict": 0.07,
+   "records_screened_frame5_ordered": 800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 1000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame5_ordered": 1100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 1200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame5_ordered": 1300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 1400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame5_ordered": 1500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame5_ordered": 1600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame5_ordered": 1700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame5_ordered": 1800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 1900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 2000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 2100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 2200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 2300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame5_ordered": 2400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame5_ordered": 2500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 2600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame5_ordered": 2700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 2800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame5_ordered": 2900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame5_ordered": 3000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame5_ordered": 3100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 5,
+   "rate_strict": 0.05,
+   "records_screened_frame5_ordered": 3200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 3300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 6,
+   "rate_strict": 0.06,
+   "records_screened_frame5_ordered": 3400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 11,
+   "rate_strict": 0.11,
+   "records_screened_frame5_ordered": 3500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame5_ordered": 3600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame5_ordered": 3700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame5_ordered": 3712,
+   "window_size": 12
+  }
+ ],
+ "frame5_summary": {
+  "aggregate_rate_strict": 0.0383,
+  "consecutive_fixed_window_pairs_below_2pct": 2,
+  "consecutive_ge100_passes_below_2pct": [
+   [
+    "EEG covariate shift deep learning",
+    "EEG batch normalization domain adaptation"
+   ]
+  ],
+  "failed_passes": [],
+  "fixed_windows": 38,
+  "fixed_windows_below_2pct": 10,
+  "interpretation": "The literal two-consecutive-pass condition was met once (OpenAlex \"EEG covariate shift deep learning\" 1/100 then \"EEG batch normalization domain adaptation\" 1/100). It was not sustained: of the 7 later passes with >=100 records, 5 were at or above 2% (Europe PMC \"data leakage\" 16%, snowball round 4 forward 7.0%, backward 2.5%, OpenAlex biometric 4%, Europe PMC re-identification 2%) and the frame-5 aggregate was 3.83%. The near-0 trailing window reflects the final Semantic Scholar coverage-item pass (169 records, mostly already seen). The yield depends on pass order and on vocabulary, so the trigger is reported but not treated as cluster saturation; saturation_fired stays false.",
+  "new_unique_relevant_strict": 142,
+  "passes": 28,
+  "passes_ge100_records_in_order": [
+   [
+    "OpenAlex",
+    "EEG test-time adaptation foundation model",
+    100,
+    0.01
+   ],
+   [
+    "OpenAlex",
+    "EEG subject embedding leakage",
+    100,
+    0.12
+   ],
+   [
+    "OpenAlex",
+    "EEG re-identification pretrained features",
+    100,
+    0.03
+   ],
+   [
+    "OpenAlex",
+    "EEG dry wet electrodes device shift",
+    100,
+    0.02
+   ],
+   [
+    "OpenAlex",
+    "EEG adapter fine-tuning pretrained model",
+    100,
+    0.02
+   ],
+   [
+    "OpenAlex",
+    "EEG prompt tuning pretrained model",
+    100,
+    0.05
+   ],
+   [
+    "OpenAlex",
+    "EEG zero-shot cross-subject decoding",
+    100,
+    0.11
+   ],
+   [
+    "OpenAlex",
+    "EEG optimal transport domain adaptation",
+    100,
+    0.07
+   ],
+   [
+    "OpenAlex",
+    "EEG covariate shift deep learning",
+    100,
+    0.01
+   ],
+   [
+    "OpenAlex",
+    "EEG batch normalization domain adaptation",
+    100,
+    0.01
+   ],
+   [
+    "OpenAlex",
+    "EEG biometric subject identification deep learning confound",
+    100,
+    0.04
+   ],
+   [
+    "OpenAlex",
+    "EEG cross-montage channel mapping transfer",
+    100,
+    0.01
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"re-identification\" AND (deep OR \"foundation model\")",
+    100,
+    0.02
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"data leakage\" AND (subject OR \"cross-validation\") AND PUB_YEAR:[2019 TO",
+    100,
+    0.16
+   ],
+   [
+    "OpenAlex",
+    "snowball_round_4_backward: referenced_works of top-50 cited frame-4/5 additions ",
+    1614,
+    0.0254
+   ],
+   [
+    "OpenAlex",
+    "snowball_round_4_forward: cited-by (cap 100/seed) of top-50 cited frame-4/5 addi",
+    270,
+    0.0704
+   ],
+   [
+    "SemanticScholar",
+    "per-paper citations+references of arXiv 2606.06647, 2610.14497, 2605.24523",
+    169,
+    0.0059
+   ]
+  ],
+  "records_examined": 3712,
+  "screen": "strict rule-based title/abstract screen (EEG/BCI term AND transfer-specific term, frame-4 vocabulary plus channel-agnostic/optimal transport/covariate shift/re-identification/data leakage/parameter-efficient); a looser first draft that matched bare \"identity\"/\"leakage\"/\"adapter\" was discarded before logging",
+  "trailing_last_1000_rate": 0.039,
+  "trailing_last_100_rate": 0.0
+ },
+ "frame6_fixed_window_curve": [
+  {
+   "new_unique_in_window_strict": 14,
+   "rate_strict": 0.14,
+   "records_screened_frame6_ordered": 100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 7,
+   "rate_strict": 0.07,
+   "records_screened_frame6_ordered": 200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame6_ordered": 300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 11,
+   "rate_strict": 0.11,
+   "records_screened_frame6_ordered": 400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame6_ordered": 500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame6_ordered": 600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 22,
+   "rate_strict": 0.22,
+   "records_screened_frame6_ordered": 700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 6,
+   "rate_strict": 0.06,
+   "records_screened_frame6_ordered": 800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 5,
+   "rate_strict": 0.05,
+   "records_screened_frame6_ordered": 900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 1000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 11,
+   "rate_strict": 0.11,
+   "records_screened_frame6_ordered": 1100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 5,
+   "rate_strict": 0.05,
+   "records_screened_frame6_ordered": 1200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 18,
+   "rate_strict": 0.18,
+   "records_screened_frame6_ordered": 1300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 14,
+   "rate_strict": 0.14,
+   "records_screened_frame6_ordered": 1400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 5,
+   "rate_strict": 0.05,
+   "records_screened_frame6_ordered": 1500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 9,
+   "rate_strict": 0.09,
+   "records_screened_frame6_ordered": 1600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 13,
+   "rate_strict": 0.13,
+   "records_screened_frame6_ordered": 1700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 8,
+   "rate_strict": 0.08,
+   "records_screened_frame6_ordered": 1800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 7,
+   "rate_strict": 0.07,
+   "records_screened_frame6_ordered": 1900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame6_ordered": 2000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 2100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 2200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 2300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame6_ordered": 2400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 2500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame6_ordered": 2600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 2700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 2800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 2900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 6,
+   "rate_strict": 0.06,
+   "records_screened_frame6_ordered": 3000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 3100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 1,
+   "rate_strict": 0.01,
+   "records_screened_frame6_ordered": 3200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 3300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame6_ordered": 3400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 3500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 2,
+   "rate_strict": 0.02,
+   "records_screened_frame6_ordered": 3600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame6_ordered": 3700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 0,
+   "rate_strict": 0.0,
+   "records_screened_frame6_ordered": 3800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame6_ordered": 3900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 4000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 6,
+   "rate_strict": 0.06,
+   "records_screened_frame6_ordered": 4100,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 6,
+   "rate_strict": 0.06,
+   "records_screened_frame6_ordered": 4200,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 13,
+   "rate_strict": 0.13,
+   "records_screened_frame6_ordered": 4300,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 7,
+   "rate_strict": 0.07,
+   "records_screened_frame6_ordered": 4400,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 9,
+   "rate_strict": 0.09,
+   "records_screened_frame6_ordered": 4500,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 12,
+   "rate_strict": 0.12,
+   "records_screened_frame6_ordered": 4600,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 4,
+   "rate_strict": 0.04,
+   "records_screened_frame6_ordered": 4700,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 16,
+   "rate_strict": 0.16,
+   "records_screened_frame6_ordered": 4800,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 7,
+   "rate_strict": 0.07,
+   "records_screened_frame6_ordered": 4900,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 12,
+   "rate_strict": 0.12,
+   "records_screened_frame6_ordered": 5000,
+   "window_size": 100
+  },
+  {
+   "new_unique_in_window_strict": 3,
+   "rate_strict": 0.03,
+   "records_screened_frame6_ordered": 5100,
+   "window_size": 100
+  }
+ ],
+ "frame6_summary": {
+  "aggregate_rate_strict": 0.0609,
+  "failed_passes": [],
+  "fixed_windows": 51,
+  "fixed_windows_below_threshold": 10,
+  "max_consecutive_fixed_windows_below_threshold": 3,
+  "max_consecutive_passes_below_threshold_ge100_records": 1,
+  "new_unique_relevant_strict": 312,
+  "note": "Frame 6: 30 passes (12 OpenAlex, 11 arXiv, 6 Europe PMC keyword expansions; snowball round 5 backward/forward; Semantic Scholar per-paper for 2 of 3 identity papers, 1 returned HTTP 404). Among 18 passes with >=100 records, new-unique rates ranged 1.0%-22.0%; only two fell below 2% (OpenAlex 'EEG large brain model downstream linear probing' 1.0%, followed by 11.0%; Semantic Scholar per-paper 1.71%, preceded by forward snowball 7.5%). Two consecutive sub-100-record arXiv passes returned 0 new (gradient reversal 1 record; style transfer 4 records) and are too small to evaluate per-100. Trailing 100-record window = 0 new but lies inside one pass. Saturation criterion ('<2% in two consecutive passes') did NOT fire.",
+  "passes": 32,
+  "passes_ge100_records_in_order": [
+   [
+    "OpenAlex",
+    "EEG transductive inductive cross-subject",
+    100,
+    0.14
+   ],
+   [
+    "OpenAlex",
+    "EEG subject-balanced sampling fine-tuning",
+    100,
+    0.07
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark protocol reproducibility foundation model",
+    100,
+    0.02
+   ],
+   [
+    "OpenAlex",
+    "EEG gradient reversal subject adversarial",
+    100,
+    0.11
+   ],
+   [
+    "OpenAlex",
+    "EEG leave-one-subject-out overestimation",
+    100,
+    0.08
+   ],
+   [
+    "OpenAlex",
+    "EEG style transfer subject normalization",
+    100,
+    0.02
+   ],
+   [
+    "OpenAlex",
+    "EEG knowledge distillation cross-subject",
+    100,
+    0.22
+   ],
+   [
+    "OpenAlex",
+    "EEG cross-task transfer learning",
+    100,
+    0.06
+   ],
+   [
+    "OpenAlex",
+    "EEG mixup data augmentation domain generalization",
+    100,
+    0.05
+   ],
+   [
+    "OpenAlex",
+    "EEG large brain model downstream linear probing",
+    100,
+    0.01
+   ],
+   [
+    "OpenAlex",
+    "EEG individual differences generalization unseen subjects",
+    100,
+    0.11
+   ],
+   [
+    "OpenAlex",
+    "EEG self-supervised pretraining cross-dataset transfer",
+    100,
+    0.05
+   ],
+   [
+    "arXiv",
+    "abs:EEG AND abs:\"inter-subject\"",
+    100,
+    0.18
+   ],
+   [
+    "EuropePMC",
+    "(EEG) AND (\"leave-one-subject-out\") AND (\"deep learning\")",
+    100,
+    0.17
+   ],
+   [
+    "EuropePMC",
+    "(EEG) AND (\"unseen subjects\")",
+    100,
+    0.09
+   ],
+   [
+    "OpenAlex",
+    "snowball_round_5_backward: referenced_works of top-50 cited extracted papers not previousl",
+    1688,
+    0.0231
+   ],
+   [
+    "OpenAlex",
+    "snowball_round_5_forward: cited-by (cap 100/seed, sorted by cited_by_count) of the same 50",
+    1334,
+    0.075
+   ],
+   [
+    "SemanticScholar",
+    "per-paper citations+references of frame-5 identity/leakage papers (10.3390/s26196180, 10.2",
+    117,
+    0.0171
+   ]
+  ],
+  "records_examined": 5126
+ },
+ "note": "Only snowball_round_2_backward (1.98%) fell below 2%; the following pass (round 2 forward) was 4.46%. Fixed 100-record windows below 2% occur inside single snowball passes and are not passes. | Frame 2: No two consecutive passes fell below 2%. Only one pass with >=100 records was below 2% (Semantic Scholar venue-filtered \"EEG domain adaptation\", 0/100); the next pass was 13.5%. Three tiny arXiv passes (0-6 records) returned 0 new but are too small to evaluate the per-100 criterion. Frame-2 expansions used new vocabulary, so the aggregate new-unique rate (13.8%) is higher than frame-1 trailing rates (4.4-6%). Screen is rule-based title/abstract (EEG/BCI term AND cluster term), not manual. | Frame 3: 16 expansion passes (1 arXiv pass failed with an empty/invalid response and was not retried after the findings budget was reached). Only two consecutive passes fell below 2% (arXiv procrustes 3 records; Europe PMC Riemannian procrustes 25 records), both far below 100 records and so not evaluable against the per-100 criterion. Every pass with >=100 records yielded 4-21% new unique screened-in records; new vocabulary (federated, cross-species, privacy) keeps yields high. Fixed 100-record windows were not computed for frame 3 because per-record order was not retained; per-pass rates are logged. Screen is rule-based title/abstract (EEG/BCI term AND cluster term), not manual. | Frame 4: 23 passes (2 failed). Under the strict screen, no two consecutive passes with >=100 records fell below 2% (max run 1); under the legacy screen max run 1. Single sub-2% passes: OpenAlex 'EEG montage heterogeneous transfer' (0/100 strict), 'EEG foundation model fine-tuning cross-subject evaluation' (1/100), venue-filtered 'EEG foundation model' (1/100) and 'electroencephalography subject' (0/100); each was followed by a pass at >=2%. Snowball round 3 backward: 31/1040 strict (2.98%). Saturation did NOT fire. | Frame 5: literal two-consecutive-pass trigger met once (covariate shift -> batch normalization, both 1/100) but not sustained (later >=100-record passes at 2-16%; aggregate 3.83%); saturation not declared. | Frame 6: 30 passes (12 OpenAlex, 11 arXiv, 6 Europe PMC keyword expansions; snowball round 5 backward/forward; Semantic Scholar per-paper for 2 of 3 identity papers, 1 returned HTTP 404). Among 18 passes with >=100 records, new-unique rates ranged 1.0%-22.0%; only two fell below 2% (OpenAlex 'EEG large brain model downstream linear probing' 1.0%, followed by 11.0%; Semantic Scholar per-paper 1.71%, preceded by forward snowball 7.5%). Two consecutive sub-100-record arXiv passes returned 0 new (gradient reversal 1 record; style transfer 4 records) and are too small to evaluate per-100. Trailing 100-record window = 0 new but lies inside one pass. Saturation criterion ('<2% in two consecutive passes') did NOT fire.",
+ "passes": [
+  {
+   "cumulative_screened_in": 467,
+   "cumulative_unique": 467,
+   "database": "arXiv",
+   "new_unique_rate": 0.9259,
+   "new_unique_relevant": 75,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"domain adaptation\"",
+   "records_examined": 81
+  },
+  {
+   "cumulative_screened_in": 552,
+   "cumulative_unique": 552,
+   "database": "arXiv",
+   "new_unique_rate": 0.85,
+   "new_unique_relevant": 85,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"cross-subject\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 558,
+   "cumulative_unique": 558,
+   "database": "arXiv",
+   "new_unique_rate": 0.6,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"euclidean alignment\"",
+   "records_examined": 10
+  },
+  {
+   "cumulative_screened_in": 568,
+   "cumulative_unique": 568,
+   "database": "arXiv",
+   "new_unique_rate": 0.7143,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"test-time adaptation\"",
+   "records_examined": 14
+  },
+  {
+   "cumulative_screened_in": 571,
+   "cumulative_unique": 571,
+   "database": "arXiv",
+   "new_unique_rate": 0.2143,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"source-free\"",
+   "records_examined": 14
+  },
+  {
+   "cumulative_screened_in": 576,
+   "cumulative_unique": 576,
+   "database": "arXiv",
+   "new_unique_rate": 0.4167,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"continual learning\"",
+   "records_examined": 12
+  },
+  {
+   "cumulative_screened_in": 591,
+   "cumulative_unique": 591,
+   "database": "arXiv",
+   "new_unique_rate": 0.6,
+   "new_unique_relevant": 15,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"domain generalization\"",
+   "records_examined": 25
+  },
+  {
+   "cumulative_screened_in": 598,
+   "cumulative_unique": 598,
+   "database": "arXiv",
+   "new_unique_rate": 0.6364,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"subject identity\"",
+   "records_examined": 11
+  },
+  {
+   "cumulative_screened_in": 618,
+   "cumulative_unique": 618,
+   "database": "arXiv",
+   "new_unique_rate": 0.3125,
+   "new_unique_relevant": 20,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"foundation model\" AND abs:\"fine-tuning\"",
+   "records_examined": 64
+  },
+  {
+   "cumulative_screened_in": 629,
+   "cumulative_unique": 629,
+   "database": "arXiv",
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"parameter-efficient\"",
+   "records_examined": 22
+  },
+  {
+   "cumulative_screened_in": 658,
+   "cumulative_unique": 658,
+   "database": "arXiv",
+   "new_unique_rate": 0.7073,
+   "new_unique_relevant": 29,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"cross-dataset\"",
+   "records_examined": 41
+  },
+  {
+   "cumulative_screened_in": 662,
+   "cumulative_unique": 662,
+   "database": "arXiv",
+   "new_unique_rate": 0.3077,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"negative transfer\"",
+   "records_examined": 13
+  },
+  {
+   "cumulative_screened_in": 743,
+   "cumulative_unique": 743,
+   "database": "arXiv",
+   "new_unique_rate": 0.81,
+   "new_unique_relevant": 81,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"subject-independent\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 799,
+   "cumulative_unique": 799,
+   "database": "arXiv",
+   "new_unique_rate": 0.56,
+   "new_unique_relevant": 56,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"transfer learning\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 801,
+   "cumulative_unique": 801,
+   "database": "arXiv",
+   "new_unique_rate": 0.1818,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"riemannian\" AND abs:\"transfer\"",
+   "records_examined": 11
+  },
+  {
+   "cumulative_screened_in": 814,
+   "cumulative_unique": 814,
+   "database": "arXiv",
+   "new_unique_rate": 0.4194,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"cross-session\"",
+   "records_examined": 31
+  },
+  {
+   "cumulative_screened_in": 828,
+   "cumulative_unique": 828,
+   "database": "arXiv",
+   "new_unique_rate": 0.1944,
+   "new_unique_relevant": 14,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"montage\"",
+   "records_examined": 72
+  },
+  {
+   "cumulative_screened_in": 894,
+   "cumulative_unique": 894,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.66,
+   "new_unique_relevant": 66,
+   "pass_type": "keyword",
+   "query_or_method": "EEG domain adaptation deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 961,
+   "cumulative_unique": 961,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.67,
+   "new_unique_relevant": 67,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cross-subject transfer learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1002,
+   "cumulative_unique": 1002,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.41,
+   "new_unique_relevant": 41,
+   "pass_type": "keyword",
+   "query_or_method": "EEG euclidean alignment",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1045,
+   "cumulative_unique": 1045,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.43,
+   "new_unique_relevant": 43,
+   "pass_type": "keyword",
+   "query_or_method": "EEG riemannian alignment transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1065,
+   "cumulative_unique": 1065,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 20,
+   "pass_type": "keyword",
+   "query_or_method": "EEG test-time adaptation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1098,
+   "cumulative_unique": 1098,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.33,
+   "new_unique_relevant": 33,
+   "pass_type": "keyword",
+   "query_or_method": "EEG source-free domain adaptation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1123,
+   "cumulative_unique": 1123,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 25,
+   "pass_type": "keyword",
+   "query_or_method": "EEG continual learning cross-session",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1166,
+   "cumulative_unique": 1166,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.43,
+   "new_unique_relevant": 43,
+   "pass_type": "keyword",
+   "query_or_method": "EEG domain generalization",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1183,
+   "cumulative_unique": 1183,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "keyword",
+   "query_or_method": "EEG subject identity shortcut",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1201,
+   "cumulative_unique": 1201,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "keyword",
+   "query_or_method": "EEG foundation model fine-tuning parameter-efficient",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1230,
+   "cumulative_unique": 1230,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.29,
+   "new_unique_relevant": 29,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cross-dataset generalization",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1263,
+   "cumulative_unique": 1263,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.33,
+   "new_unique_relevant": 33,
+   "pass_type": "keyword",
+   "query_or_method": "EEG negative transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1315,
+   "cumulative_unique": 1315,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.52,
+   "new_unique_relevant": 52,
+   "pass_type": "keyword",
+   "query_or_method": "EEG adversarial domain adaptation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1377,
+   "cumulative_unique": 1377,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.62,
+   "new_unique_relevant": 62,
+   "pass_type": "keyword",
+   "query_or_method": "brain-computer interface calibration transfer learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1393,
+   "cumulative_unique": 1393,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.16,
+   "new_unique_relevant": 16,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cross-device heterogeneous electrode montage",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1432,
+   "cumulative_unique": 1432,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.39,
+   "new_unique_relevant": 39,
+   "pass_type": "keyword",
+   "query_or_method": "EEG inter-subject variability deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1477,
+   "cumulative_unique": 1477,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.45,
+   "new_unique_relevant": 45,
+   "pass_type": "keyword",
+   "query_or_method": "motor imagery cross-subject deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1525,
+   "cumulative_unique": 1525,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.48,
+   "new_unique_relevant": 48,
+   "pass_type": "keyword",
+   "query_or_method": "EEG emotion recognition cross-subject domain adaptation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1543,
+   "cumulative_unique": 1543,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "keyword",
+   "query_or_method": "EEG few-shot meta-learning subject",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1604,
+   "cumulative_unique": 1604,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.61,
+   "new_unique_relevant": 61,
+   "pass_type": "keyword",
+   "query_or_method": "EEG subject-independent classification",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1654,
+   "cumulative_unique": 1654,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 50,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"domain adaptation\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1687,
+   "cumulative_unique": 1687,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.33,
+   "new_unique_relevant": 33,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"cross-subject\" AND \"deep learning\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1710,
+   "cumulative_unique": 1710,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"transfer learning\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1728,
+   "cumulative_unique": 1728,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.2647,
+   "new_unique_relevant": 18,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND (\"euclidean alignment\" OR \"riemannian alignment\")",
+   "records_examined": 68
+  },
+  {
+   "cumulative_screened_in": 1731,
+   "cumulative_unique": 1731,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.0357,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND (\"test-time adaptation\" OR \"source-free\")",
+   "records_examined": 84
+  },
+  {
+   "cumulative_screened_in": 1750,
+   "cumulative_unique": 1750,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"domain generalization\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1804,
+   "cumulative_unique": 1804,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.54,
+   "new_unique_relevant": 54,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"subject-independent\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1807,
+   "cumulative_unique": 1807,
+   "database": "EuropePMC",
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword",
+   "query_or_method": "EEG AND \"foundation model\" AND (\"fine-tuning\" OR \"transfer\")",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1816,
+   "cumulative_unique": 1816,
+   "database": "PubMed",
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword_title_only_screen",
+   "query_or_method": "EEG[tiab] AND (domain adaptation[tiab] OR transfer learning[tiab]) AND deep learning[tiab]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1820,
+   "cumulative_unique": 1820,
+   "database": "PubMed",
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword_title_only_screen",
+   "query_or_method": "EEG[tiab] AND cross-subject[tiab]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1828,
+   "cumulative_unique": 1828,
+   "database": "PubMed",
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword_title_only_screen",
+   "query_or_method": "EEG[tiab] AND (euclidean alignment[tiab] OR riemannian[tiab]) AND transfer[tiab]",
+   "records_examined": 40
+  },
+  {
+   "cumulative_screened_in": 1830,
+   "cumulative_unique": 1830,
+   "database": "PubMed",
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword_title_only_screen",
+   "query_or_method": "EEG[tiab] AND subject-independent[tiab]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1853,
+   "cumulative_unique": 1853,
+   "database": "SemanticScholar",
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword",
+   "query_or_method": "EEG cross-subject domain adaptation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1854,
+   "cumulative_unique": 1854,
+   "database": "arXiv",
+   "new_unique_rate": 0.0667,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "abs:EEG AND abs:\"calibration-free\"",
+   "records_examined": 15
+  },
+  {
+   "cumulative_screened_in": 2016,
+   "cumulative_unique": 2016,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.0719,
+   "new_unique_relevant": 162,
+   "pass_type": "snowball_round_1_backward",
+   "query_or_method": "OpenAlex referenced_works of top-50 cited seeds",
+   "records_examined": 2253
+  },
+  {
+   "cumulative_screened_in": 2932,
+   "cumulative_unique": 2932,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.1032,
+   "new_unique_relevant": 916,
+   "pass_type": "snowball_round_1_forward",
+   "query_or_method": "OpenAlex cites: of top-50 seeds, first 200 per seed by cited_by_count",
+   "records_examined": 8872
+  },
+  {
+   "cumulative_screened_in": 2965,
+   "cumulative_unique": 2965,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.0198,
+   "new_unique_relevant": 33,
+   "pass_type": "snowball_round_2_backward",
+   "query_or_method": "OpenAlex referenced_works of top-50 cited seeds",
+   "records_examined": 1663
+  },
+  {
+   "cumulative_screened_in": 3407,
+   "cumulative_unique": 3407,
+   "database": "OpenAlex",
+   "new_unique_rate": 0.0446,
+   "new_unique_relevant": 442,
+   "pass_type": "snowball_round_2_forward",
+   "query_or_method": "OpenAlex cites: of top-50 seeds, first 200 per seed by cited_by_count",
+   "records_examined": 9919
+  },
+  {
+   "cumulative_screened_in": 3416,
+   "cumulative_unique": 3416,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.36,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:\"subject-invariant\"",
+   "records_examined": 25
+  },
+  {
+   "cumulative_screened_in": 3430,
+   "cumulative_unique": 3430,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG subject-invariant",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3433,
+   "cumulative_unique": 3433,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.1111,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:contrastive AND abs:\"cross-subject\"",
+   "records_examined": 27
+  },
+  {
+   "cumulative_screened_in": 3442,
+   "cumulative_unique": 3442,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG contrastive cross-subject",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3444,
+   "cumulative_unique": 3444,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:headset AND abs:transfer",
+   "records_examined": 6
+  },
+  {
+   "cumulative_screened_in": 3458,
+   "cumulative_unique": 3458,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG cross-headset",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3458,
+   "cumulative_unique": 3458,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:\"dry electrode\" AND abs:transfer",
+   "records_examined": 1
+  },
+  {
+   "cumulative_screened_in": 3473,
+   "cumulative_unique": 3473,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 15,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG dry electrode transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3473,
+   "cumulative_unique": 3473,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:\"session-to-session\"",
+   "records_examined": 6
+  },
+  {
+   "cumulative_screened_in": 3490,
+   "cumulative_unique": 3490,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG session-to-session drift deep",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3495,
+   "cumulative_unique": 3495,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.625,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:BCI AND abs:\"online adaptation\"",
+   "records_examined": 8
+  },
+  {
+   "cumulative_screened_in": 3507,
+   "cumulative_unique": 3507,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG online adaptation BCI deep",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3516,
+   "cumulative_unique": 3516,
+   "database": "EuropePMC",
+   "frame": 2,
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG AND \"subject-invariant\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3530,
+   "cumulative_unique": 3530,
+   "database": "EuropePMC",
+   "frame": 2,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG AND \"contrastive\" AND \"cross-subject\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3538,
+   "cumulative_unique": 3538,
+   "database": "EuropePMC",
+   "frame": 2,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG AND (\"cross-headset\" OR \"cross-device\") AND transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3543,
+   "cumulative_unique": 3543,
+   "database": "EuropePMC",
+   "frame": 2,
+   "new_unique_rate": 0.0758,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG AND \"online adaptation\" AND (\"deep learning\" OR \"neural network\")",
+   "records_examined": 66
+  },
+  {
+   "cumulative_screened_in": 3543,
+   "cumulative_unique": 3543,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:\"foundation model\" AND abs:benchmark AND abs:\"linear prob\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 3548,
+   "cumulative_unique": 3548,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:pretrain AND abs:\"from scratch\"",
+   "records_examined": 10
+  },
+  {
+   "cumulative_screened_in": 3560,
+   "cumulative_unique": 3560,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.5217,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:leakage AND abs:subject",
+   "records_examined": 23
+  },
+  {
+   "cumulative_screened_in": 3564,
+   "cumulative_unique": 3564,
+   "database": "arXiv",
+   "frame": 2,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "abs:EEG AND abs:\"leave-one-subject-out\" AND abs:deep",
+   "records_examined": 20
+  },
+  {
+   "cumulative_screened_in": 3583,
+   "cumulative_unique": 3583,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG foundation model benchmark fails to outperform baseline",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3604,
+   "cumulative_unique": 3604,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 21,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG data leakage subject split deep learning overestimation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3622,
+   "cumulative_unique": 3622,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG pretraining random initialization comparison downstream",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3635,
+   "cumulative_unique": 3635,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.13,
+   "new_unique_relevant": 13,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG Riemannian procrustes analysis transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3640,
+   "cumulative_unique": 3640,
+   "database": "OpenAlex",
+   "frame": 2,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG zero-calibration deep learning motor imagery",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3640,
+   "cumulative_unique": 3640,
+   "database": "SemanticScholar",
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG domain adaptation [venue: NeurIPS/ICLR/ICML/AAAI]",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3645,
+   "cumulative_unique": 3645,
+   "database": "SemanticScholar",
+   "frame": 2,
+   "new_unique_rate": 0.1351,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame2",
+   "query_or_method": "EEG cross-subject transfer [venue: NeurIPS/ICLR/ICML/AAAI]",
+   "records_examined": 37
+  },
+  {
+   "cumulative_screened_in": 3645,
+   "cumulative_unique": 3645,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:procrustes",
+   "records_examined": 3
+  },
+  {
+   "cumulative_screened_in": 3645,
+   "cumulative_unique": 3645,
+   "database": "EuropePMC",
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG AND \"Riemannian procrustes\"",
+   "records_examined": 25
+  },
+  {
+   "cumulative_screened_in": 3651,
+   "cumulative_unique": 3651,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "multi-source domain adaptation EEG",
+   "records_examined": 100
+  },
+  {
+   "database": "arXiv",
+   "error": "syntax error: line 1, column 0",
+   "frame": 3,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:\"multi-source\""
+  },
+  {
+   "cumulative_screened_in": 3655,
+   "cumulative_unique": 3655,
+   "database": "EuropePMC",
+   "frame": 3,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG AND \"multi-source\" AND \"domain adaptation\"",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3665,
+   "cumulative_unique": 3665,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 10,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG label shift",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3666,
+   "cumulative_unique": 3666,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:\"label shift\"",
+   "records_examined": 4
+  },
+  {
+   "cumulative_screened_in": 3687,
+   "cumulative_unique": 3687,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 21,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "federated learning EEG transfer",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3701,
+   "cumulative_unique": 3701,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:federated",
+   "records_examined": 28
+  },
+  {
+   "cumulative_screened_in": 3710,
+   "cumulative_unique": 3710,
+   "database": "EuropePMC",
+   "frame": 3,
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG AND federated AND (\"transfer learning\" OR \"domain adaptation\")",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3727,
+   "cumulative_unique": 3727,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "cross-species EEG transfer learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3728,
+   "cumulative_unique": 3728,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:\"membership inference\"",
+   "records_examined": 3
+  },
+  {
+   "cumulative_screened_in": 3743,
+   "cumulative_unique": 3743,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 15,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG foundation model privacy membership inference",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3744,
+   "cumulative_unique": 3744,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.0556,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:\"domain shift\"",
+   "records_examined": 18
+  },
+  {
+   "cumulative_screened_in": 3746,
+   "cumulative_unique": 3746,
+   "database": "arXiv",
+   "frame": 3,
+   "new_unique_rate": 0.1818,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "abs:EEG AND abs:LoRA",
+   "records_examined": 11
+  },
+  {
+   "cumulative_screened_in": 3752,
+   "cumulative_unique": 3752,
+   "database": "OpenAlex",
+   "frame": 3,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_frame3",
+   "query_or_method": "EEG low-rank adaptation pretrained model fine-tuning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 3760,
+   "cumulative_unique": 3760,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.08,
+   "new_unique_rate_legacy_screen": 0.86,
+   "new_unique_relevant": 8,
+   "new_unique_relevant_legacy_screen": 86,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG personalization",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3779,
+   "cumulative_unique": 3779,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.19,
+   "new_unique_rate_legacy_screen": 0.26,
+   "new_unique_relevant": 19,
+   "new_unique_relevant_legacy_screen": 26,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "inter-dataset harmonization EEG",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3782,
+   "cumulative_unique": 3782,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.03,
+   "new_unique_rate_legacy_screen": 0.1,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_legacy_screen": 10,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG channel-agnostic transfer",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3787,
+   "cumulative_unique": 3787,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.05,
+   "new_unique_rate_legacy_screen": 0.13,
+   "new_unique_relevant": 5,
+   "new_unique_relevant_legacy_screen": 13,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG domain-incremental learning",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3787,
+   "cumulative_unique": 3787,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_rate_legacy_screen": 0.11,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_legacy_screen": 11,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG montage heterogeneous transfer",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3790,
+   "cumulative_unique": 3790,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.03,
+   "new_unique_rate_legacy_screen": 0.02,
+   "new_unique_relevant": 3,
+   "new_unique_relevant_legacy_screen": 2,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG subject fingerprint shortcut",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3797,
+   "cumulative_unique": 3797,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.07,
+   "new_unique_rate_legacy_screen": 0.13,
+   "new_unique_relevant": 7,
+   "new_unique_relevant_legacy_screen": 13,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG calibration-free brain-computer interface",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3804,
+   "cumulative_unique": 3804,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.07,
+   "new_unique_rate_legacy_screen": 0.14,
+   "new_unique_relevant": 7,
+   "new_unique_relevant_legacy_screen": 14,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG unsupervised domain adaptation sleep staging",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3818,
+   "cumulative_unique": 3818,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.14,
+   "new_unique_rate_legacy_screen": 0.1,
+   "new_unique_relevant": 14,
+   "new_unique_relevant_legacy_screen": 10,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG seizure detection cross-patient generalization",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3819,
+   "cumulative_unique": 3819,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.01,
+   "new_unique_rate_legacy_screen": 0.05,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_legacy_screen": 5,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG foundation model fine-tuning cross-subject evaluation",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3825,
+   "cumulative_unique": 3825,
+   "database": "arXiv",
+   "frame": 4,
+   "new_unique_rate": 0.2857,
+   "new_unique_rate_legacy_screen": 0.2857,
+   "new_unique_relevant": 6,
+   "new_unique_relevant_legacy_screen": 6,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:\"multi-source\"",
+   "records_examined": 21,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3827,
+   "cumulative_unique": 3827,
+   "database": "arXiv",
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_rate_legacy_screen": 0.3,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_legacy_screen": 30,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:personalization",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "database": "arXiv",
+   "failed": true,
+   "failure": "empty/invalid Atom response or read timeout after 4 attempts with backoff",
+   "frame": 4,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:\"channel-agnostic\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 3827,
+   "cumulative_unique": 3827,
+   "database": "arXiv",
+   "frame": 4,
+   "new_unique_rate": null,
+   "new_unique_rate_legacy_screen": null,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_legacy_screen": 0,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:\"domain-incremental\"",
+   "records_examined": 0,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3827,
+   "cumulative_unique": 3827,
+   "database": "arXiv",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_rate_legacy_screen": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_legacy_screen": 0,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:\"inter-dataset\"",
+   "records_examined": 2,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3827,
+   "cumulative_unique": 3827,
+   "database": "arXiv",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_rate_legacy_screen": 0.0,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_legacy_screen": 0,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "abs:EEG AND abs:\"subject-invariant\"",
+   "records_examined": 25,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "database": "SemanticScholar",
+   "failed": true,
+   "failure": "HTTP 429 after 7 exponential-backoff attempts",
+   "frame": 4,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG foundation model [venue: NeurIPS/ICLR/ICML/AAAI]",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 3828,
+   "cumulative_unique": 3828,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.01,
+   "new_unique_rate_legacy_screen": 0.09,
+   "new_unique_relevant": 1,
+   "new_unique_relevant_legacy_screen": 9,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG foundation model [venue filter: NeurIPS/ICLR/ICML/AAAI source ids]",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3830,
+   "cumulative_unique": 3830,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_rate_legacy_screen": 0.09,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_legacy_screen": 9,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG transfer [venue filter: NeurIPS/ICLR/ICML/AAAI source ids]",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3832,
+   "cumulative_unique": 3832,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_rate_legacy_screen": 0.03,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_legacy_screen": 3,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "EEG domain adaptation [venue filter: NeurIPS/ICLR/ICML/AAAI source ids]",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3832,
+   "cumulative_unique": 3832,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_rate_legacy_screen": 0.01,
+   "new_unique_relevant": 0,
+   "new_unique_relevant_legacy_screen": 1,
+   "pass_type": "expansion_frame4",
+   "query_or_method": "electroencephalography subject [venue filter: NeurIPS/ICLR/ICML/AAAI source ids]",
+   "records_examined": 100,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3863,
+   "cumulative_unique": 3863,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.0298,
+   "new_unique_rate_legacy_screen": 0.0615,
+   "new_unique_relevant": 31,
+   "new_unique_relevant_legacy_screen": 64,
+   "pass_type": "snowball_round_3_backward",
+   "query_or_method": "snowball_round_3_backward: referenced_works of top-50 cited frame-2/3 extracted papers",
+   "records_examined": 1040,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3865,
+   "cumulative_unique": 3865,
+   "database": "OpenAlex",
+   "frame": 4,
+   "new_unique_rate": 0.1333,
+   "new_unique_rate_legacy_screen": 0.1333,
+   "new_unique_relevant": 2,
+   "new_unique_relevant_legacy_screen": 2,
+   "pass_type": "snowball_round_3_forward",
+   "query_or_method": "snowball_round_3_forward: cited-by (cap 100/seed) of top-50 cited frame-2/3 extracted papers",
+   "records_examined": 15,
+   "screen": "strict (frame 4); legacy-screen count also logged"
+  },
+  {
+   "cumulative_screened_in": 3866,
+   "cumulative_unique": 3866,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG test-time adaptation foundation model",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 43
+  },
+  {
+   "cumulative_screened_in": 3878,
+   "cumulative_unique": 3878,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG subject embedding leakage",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 53
+  },
+  {
+   "cumulative_screened_in": 3881,
+   "cumulative_unique": 3881,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG re-identification pretrained features",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 26
+  },
+  {
+   "cumulative_screened_in": 3883,
+   "cumulative_unique": 3883,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG dry wet electrodes device shift",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 7
+  },
+  {
+   "cumulative_screened_in": 3885,
+   "cumulative_unique": 3885,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG adapter fine-tuning pretrained model",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 35
+  },
+  {
+   "cumulative_screened_in": 3890,
+   "cumulative_unique": 3890,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG prompt tuning pretrained model",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 23
+  },
+  {
+   "cumulative_screened_in": 3901,
+   "cumulative_unique": 3901,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG zero-shot cross-subject decoding",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 56
+  },
+  {
+   "cumulative_screened_in": 3908,
+   "cumulative_unique": 3908,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG optimal transport domain adaptation",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 51
+  },
+  {
+   "cumulative_screened_in": 3909,
+   "cumulative_unique": 3909,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG covariate shift deep learning",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 22
+  },
+  {
+   "cumulative_screened_in": 3910,
+   "cumulative_unique": 3910,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG batch normalization domain adaptation",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 74
+  },
+  {
+   "cumulative_screened_in": 3914,
+   "cumulative_unique": 3914,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG biometric subject identification deep learning confound",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 27
+  },
+  {
+   "cumulative_screened_in": 3915,
+   "cumulative_unique": 3915,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG cross-montage channel mapping transfer",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 41
+  },
+  {
+   "cumulative_screened_in": 3916,
+   "cumulative_unique": 3916,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 1,
+   "pass_type": "retry_frame4_failed",
+   "query_or_method": "abs:EEG AND abs:\"channel-agnostic\"",
+   "records_examined": 2,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 2
+  },
+  {
+   "cumulative_screened_in": 3921,
+   "cumulative_unique": 3921,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0556,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:adapter AND abs:pretrained",
+   "records_examined": 90,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 42
+  },
+  {
+   "cumulative_screened_in": 3921,
+   "cumulative_unique": 3921,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"prompt tuning\"",
+   "records_examined": 1,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 1
+  },
+  {
+   "cumulative_screened_in": 3924,
+   "cumulative_unique": 3924,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.375,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"optimal transport\"",
+   "records_examined": 8,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 7
+  },
+  {
+   "cumulative_screened_in": 3924,
+   "cumulative_unique": 3924,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"covariate shift\"",
+   "records_examined": 5,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 5
+  },
+  {
+   "cumulative_screened_in": 3926,
+   "cumulative_unique": 3926,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0526,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"zero-shot\" AND abs:subject",
+   "records_examined": 38,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 27
+  },
+  {
+   "cumulative_screened_in": 3926,
+   "cumulative_unique": 3926,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"re-identification\"",
+   "records_examined": 2,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 2
+  },
+  {
+   "cumulative_screened_in": 3926,
+   "cumulative_unique": 3926,
+   "database": "arXiv",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "abs:EEG AND abs:\"batch normalization\" AND abs:adaptation",
+   "records_examined": 10,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 9
+  },
+  {
+   "cumulative_screened_in": 3926,
+   "cumulative_unique": 3926,
+   "database": "EuropePMC",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG AND \"test-time adaptation\"",
+   "records_examined": 24,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 12
+  },
+  {
+   "cumulative_screened_in": 3926,
+   "cumulative_unique": 3926,
+   "database": "EuropePMC",
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG AND \"optimal transport\" AND \"domain adaptation\"",
+   "records_examined": 36,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 13
+  },
+  {
+   "cumulative_screened_in": 3928,
+   "cumulative_unique": 3928,
+   "database": "EuropePMC",
+   "frame": 5,
+   "new_unique_rate": 0.0465,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG AND (adapter OR \"prompt tuning\") AND (pretrained OR \"foundation model\")",
+   "records_examined": 43,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 6
+  },
+  {
+   "cumulative_screened_in": 3930,
+   "cumulative_unique": 3930,
+   "database": "EuropePMC",
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG AND \"re-identification\" AND (deep OR \"foundation model\")",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 6
+  },
+  {
+   "cumulative_screened_in": 3946,
+   "cumulative_unique": 3946,
+   "database": "EuropePMC",
+   "frame": 5,
+   "new_unique_rate": 0.16,
+   "new_unique_relevant": 16,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "EEG AND \"data leakage\" AND (subject OR \"cross-validation\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 100,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 59
+  },
+  {
+   "cumulative_screened_in": 3987,
+   "cumulative_unique": 3987,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.0254,
+   "new_unique_relevant": 41,
+   "pass_type": "snowball_round_4_backward",
+   "query_or_method": "snowball_round_4_backward: referenced_works of top-50 cited frame-4/5 additions (52 of 54 resolved in OpenAlex)",
+   "records_examined": 1614,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 365
+  },
+  {
+   "cumulative_screened_in": 4006,
+   "cumulative_unique": 4006,
+   "database": "OpenAlex",
+   "frame": 5,
+   "new_unique_rate": 0.0704,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_4_forward",
+   "query_or_method": "snowball_round_4_forward: cited-by (cap 100/seed) of top-50 cited frame-4/5 additions",
+   "records_examined": 270,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 116
+  },
+  {
+   "cumulative_screened_in": 4007,
+   "cumulative_unique": 4007,
+   "database": "SemanticScholar",
+   "frame": 5,
+   "new_unique_rate": 0.0059,
+   "new_unique_relevant": 1,
+   "pass_type": "snowball_round_4_coverage_items",
+   "query_or_method": "per-paper citations+references of arXiv 2606.06647, 2610.14497, 2605.24523",
+   "records_examined": 169,
+   "screen": "strict (frame-4 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 26
+  },
+  {
+   "cumulative_screened_in": 4021,
+   "cumulative_unique": 4021,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG transductive inductive cross-subject",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 66
+  },
+  {
+   "cumulative_screened_in": 4028,
+   "cumulative_unique": 4028,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.07,
+   "new_unique_relevant": 7,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG subject-balanced sampling fine-tuning",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 66
+  },
+  {
+   "cumulative_screened_in": 4030,
+   "cumulative_unique": 4030,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG benchmark protocol reproducibility foundation model",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 75
+  },
+  {
+   "cumulative_screened_in": 4041,
+   "cumulative_unique": 4041,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG gradient reversal subject adversarial",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 88
+  },
+  {
+   "cumulative_screened_in": 4049,
+   "cumulative_unique": 4049,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG leave-one-subject-out overestimation",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 46
+  },
+  {
+   "cumulative_screened_in": 4051,
+   "cumulative_unique": 4051,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG style transfer subject normalization",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 61
+  },
+  {
+   "cumulative_screened_in": 4073,
+   "cumulative_unique": 4073,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.22,
+   "new_unique_relevant": 22,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG knowledge distillation cross-subject",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 74
+  },
+  {
+   "cumulative_screened_in": 4079,
+   "cumulative_unique": 4079,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG cross-task transfer learning",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 90
+  },
+  {
+   "cumulative_screened_in": 4084,
+   "cumulative_unique": 4084,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG mixup data augmentation domain generalization",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 42
+  },
+  {
+   "cumulative_screened_in": 4085,
+   "cumulative_unique": 4085,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG large brain model downstream linear probing",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 69
+  },
+  {
+   "cumulative_screened_in": 4096,
+   "cumulative_unique": 4096,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG individual differences generalization unseen subjects",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 78
+  },
+  {
+   "cumulative_screened_in": 4101,
+   "cumulative_unique": 4101,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "EEG self-supervised pretraining cross-dataset transfer",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 85
+  },
+  {
+   "cumulative_screened_in": 4119,
+   "cumulative_unique": 4119,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"inter-subject\"",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 98
+  },
+  {
+   "cumulative_screened_in": 4122,
+   "cumulative_unique": 4122,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.3,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"knowledge distillation\" AND abs:subject",
+   "records_examined": 10,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 10
+  },
+  {
+   "cumulative_screened_in": 4126,
+   "cumulative_unique": 4126,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.0976,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"unseen subjects\"",
+   "records_examined": 41,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 41
+  },
+  {
+   "cumulative_screened_in": 4128,
+   "cumulative_unique": 4128,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.1818,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"subject-specific\" AND abs:\"fine-tuning\"",
+   "records_examined": 11,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 11
+  },
+  {
+   "cumulative_screened_in": 4128,
+   "cumulative_unique": 4128,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"gradient reversal\"",
+   "records_examined": 1,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 1
+  },
+  {
+   "cumulative_screened_in": 4128,
+   "cumulative_unique": 4128,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"style transfer\"",
+   "records_examined": 4,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 4
+  },
+  {
+   "cumulative_screened_in": 4131,
+   "cumulative_unique": 4131,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.1765,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"cross-task\"",
+   "records_examined": 17,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 12
+  },
+  {
+   "cumulative_screened_in": 4132,
+   "cumulative_unique": 4132,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"individual differences\" AND abs:\"deep\"",
+   "records_examined": 4,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 4
+  },
+  {
+   "cumulative_screened_in": 4133,
+   "cumulative_unique": 4133,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.1429,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"mixup\"",
+   "records_examined": 7,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 5
+  },
+  {
+   "cumulative_screened_in": 4137,
+   "cumulative_unique": 4137,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.0488,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"inter-subject variability\"",
+   "records_examined": 82,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 81
+  },
+  {
+   "cumulative_screened_in": 4139,
+   "cumulative_unique": 4139,
+   "database": "arXiv",
+   "frame": 6,
+   "new_unique_rate": 0.0385,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "abs:EEG AND abs:\"distribution shift\"",
+   "records_examined": 52,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 43
+  },
+  {
+   "cumulative_screened_in": 4142,
+   "cumulative_unique": 4142,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.0638,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"knowledge distillation\") AND (\"cross-subject\")",
+   "records_examined": 47,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 24
+  },
+  {
+   "cumulative_screened_in": 4159,
+   "cumulative_unique": 4159,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"leave-one-subject-out\") AND (\"deep learning\")",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 82
+  },
+  {
+   "cumulative_screened_in": 4168,
+   "cumulative_unique": 4168,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"unseen subjects\")",
+   "records_examined": 100,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 71
+  },
+  {
+   "cumulative_screened_in": 4170,
+   "cumulative_unique": 4170,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.0256,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"gradient reversal\")",
+   "records_examined": 78,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 42
+  },
+  {
+   "cumulative_screened_in": 4175,
+   "cumulative_unique": 4175,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.0794,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"style transfer\") AND (subject)",
+   "records_examined": 63,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 24
+  },
+  {
+   "cumulative_screened_in": 4178,
+   "cumulative_unique": 4178,
+   "database": "EuropePMC",
+   "frame": 6,
+   "new_unique_rate": 0.0429,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame6",
+   "query_or_method": "(EEG) AND (\"cross-task\") AND (\"transfer learning\")",
+   "records_examined": 70,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 35
+  },
+  {
+   "cumulative_screened_in": 4217,
+   "cumulative_unique": 4217,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.0231,
+   "new_unique_relevant": 39,
+   "pass_type": "snowball_round_5_backward",
+   "query_or_method": "snowball_round_5_backward: referenced_works of top-50 cited extracted papers not previously used as seeds",
+   "records_examined": 1688,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 461
+  },
+  {
+   "cumulative_screened_in": 4317,
+   "cumulative_unique": 4317,
+   "database": "OpenAlex",
+   "frame": 6,
+   "new_unique_rate": 0.075,
+   "new_unique_relevant": 100,
+   "pass_type": "snowball_round_5_forward",
+   "query_or_method": "snowball_round_5_forward: cited-by (cap 100/seed, sorted by cited_by_count) of the same 50 seeds",
+   "records_examined": 1334,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 718
+  },
+  {
+   "cumulative_screened_in": 4319,
+   "cumulative_unique": 4319,
+   "database": "SemanticScholar",
+   "frame": 6,
+   "new_unique_rate": 0.0171,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_round_5_identity_papers",
+   "query_or_method": "per-paper citations+references of frame-5 identity/leakage papers (10.3390/s26196180, 10.20944/preprints202609.1327.v1, arXiv 2507.09882)",
+   "records_examined": 117,
+   "screen": "strict (frame-5 rule: EEG/BCI term AND transfer-specific term), rule-based title/abstract",
+   "screened_in_any": 40
+  }
+ ],
+ "passes_below_threshold": [
+  [
+   "snowball_round_2_backward",
+   "OpenAlex referenced_works of top-50 cited seeds",
+   0.0198
+  ],
+  [
+   "arXiv:abs:EEG AND abs:\"dry electrode\" AND abs:transfer",
+   1,
+   0.0
+  ],
+  [
+   "arXiv:abs:EEG AND abs:\"session-to-session\"",
+   6,
+   0.0
+  ],
+  [
+   "arXiv:abs:EEG AND abs:\"foundation model\" AND abs:benchmark AND abs:\"linear prob\"",
+   0,
+   0.0
+  ],
+  [
+   "SemanticScholar:EEG domain adaptation [venue: NeurIPS/ICLR/ICML/AAAI]",
+   100,
+   0.0
+  ]
+ ],
+ "rule": "criterion must fire in two consecutive passes (comprev-evidence-gathering Saturation Protocol)",
+ "saturation_fired": false,
+ "screen": "rule-based title/abstract screen: EEG/BCI term AND >=1 strong cluster_09 term; records without abstracts screened on title (PubMed esummary and many OpenAlex snowball records). Not a manual screen.",
+ "snowball": [
+  {
+   "after_screen": 1078,
+   "backward_added": 162,
+   "backward_examined": 2253,
+   "cumulative_unique": 2932,
+   "forward_added": 916,
+   "forward_cap_per_seed": 200,
+   "forward_examined": 8872,
+   "round": 1,
+   "seed_papers": 50
+  },
+  {
+   "after_screen": 475,
+   "backward_added": 33,
+   "backward_examined": 1663,
+   "cumulative_unique": 3407,
+   "forward_added": 442,
+   "forward_cap_per_seed": 200,
+   "forward_examined": 9919,
+   "round": 2,
+   "seed_papers": 50
+  },
+  {
+   "backward_added": 31,
+   "backward_examined": 1040,
+   "cumulative_unique": 3865,
+   "forward_added": 2,
+   "forward_cap_per_seed": 100,
+   "forward_examined": 15,
+   "round": 3,
+   "screen": "strict",
+   "seed_papers": 40,
+   "seed_set": "top-50 by cited_by_count among 80 frame-2/3 extracted papers"
+  },
+  {
+   "after_screen": 61,
+   "backward_records": 1614,
+   "cumulative_unique": 4007,
+   "forward_records": 270,
+   "frame": 5,
+   "round": 4,
+   "seed_papers": 50,
+   "seed_pool": 54,
+   "seeds_resolved_openalex": 52
+  },
+  {
+   "backward_added": 39,
+   "backward_examined": 1688,
+   "cumulative_unique": 4319,
+   "forward_added": 100,
+   "forward_cap_per_seed": 100,
+   "forward_examined": 1334,
+   "round": 5,
+   "screen": "strict",
+   "seed_papers": 50,
+   "seed_set": "top-50 by cited_by_count among extracted papers not previously used as seeds (153 resolved in OpenAlex)"
+  }
+ ],
+ "trailing_last_1000_rate": 0.039,
+ "trailing_last_100_rate": 0.0
+}

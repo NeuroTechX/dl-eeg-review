@@ -1,0 +1,3408 @@
+{
+ "cluster_id": "cluster_10",
+ "criterion": "<2% new unique in last 100",
+ "fired": true,
+ "fired_scope": "pass-level rule at stream end in frame 5 (passes 90-94); record-level trailing-100 = 0/100 at stream end",
+ "frame4_summary": {
+  "consecutive_pass_pairs_below_2pct": 3,
+  "final_window_new_per_100": 3,
+  "last_pass_rate": 0.0235,
+  "new_unique": 19,
+  "note": "Passes 75-78 ran four in a row below 2% (0.50%, 0.50%, 0.00%, 0.00%), so the two-consecutive-pass criterion was met mid-stream. The final pass (Semantic Scholar per-paper citations of 4 core papers) ran at 2.35% and its last 100 records held 3 new unique; the criterion therefore did not hold at stream end. Pass 73 was exactly 2.00% (not <2%).",
+  "pass_rates": [
+   0.02,
+   0.04,
+   0.005,
+   0.005,
+   0.0,
+   0.0,
+   0.0235
+  ],
+  "passes_logged": 7,
+  "records_examined": 1235
+ },
+ "frame5_summary": "Frame 5: 15 passes (80-94), 2491 records examined, 1115 new after dedup against 27,429 seen keys, 50 screened in. Pass-level rule (<2% new unique in a pass, two consecutive passes) FIRED: passes 90-94 were all below 2% (0.0%, 0.5%, 0.0%, 1.19%, 0.96%), including both snowball-round-3 continuation passes (S2 citations of 6 seeds 1.19%; S2 references of 6 seeds 0.96%). Per-record trailing-100 window at stream end 0/100; the preceding non-overlapping 100-record block was 2/100 (=2%, not strictly below), so the record-level reading fires on the last window only. Caveats: pass 92 (PubMed) was screened on titles only (esummary carries no abstract); yield depends on query choice; the screened-in backlog (about 2,000 candidates, most screened by rule_v1 at precision 0.671) is not extracted.",
+ "passes": [
+  {
+   "cumulative_screened_in": 239,
+   "cumulative_unique": 239,
+   "llm_screened": 553,
+   "new_unique_rate": 0.4322,
+   "new_unique_relevant": 239,
+   "pass_type": "corpus_forward",
+   "query_or_method": "anchor_forward_corpus: cluster_10-assigned + uncertain + rule-score>=3 records, ordered by rule score",
+   "records_examined": 553,
+   "screener": "dual-rater union (utility-tier and reasoning-tier LLM, title+abstract)",
+   "screening": "dual-rater union (utility-tier and reasoning-tier LLM, title+abstract)"
+  },
+  {
+   "cumulative_screened_in": 259,
+   "cumulative_unique": 259,
+   "llm_screened": 211,
+   "new_unique_rate": 0.0781,
+   "new_unique_relevant": 20,
+   "pass_type": "corpus_backward",
+   "query_or_method": "anchor_backward_corpus: all 256 baseline records",
+   "records_examined": 256,
+   "screener": "llm"
+  },
+  {
+   "cumulative_screened_in": 334,
+   "cumulative_unique": 334,
+   "llm_screened": 176,
+   "new_unique_rate": 0.375,
+   "new_unique_relevant": 75,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning interpretability",
+   "records_examined": 200,
+   "screener": "llm_reasoning_tier"
+  },
+  {
+   "cumulative_screened_in": 376,
+   "cumulative_unique": 376,
+   "llm_screened": 94,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG explainable artificial intelligence saliency",
+   "records_examined": 200,
+   "screener": "llm_reasoning_tier"
+  },
+  {
+   "cumulative_screened_in": 416,
+   "cumulative_unique": 416,
+   "llm_screened": 151,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 40,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG layer-wise relevance propagation",
+   "records_examined": 200,
+   "screener": "llm_reasoning_tier"
+  },
+  {
+   "cumulative_screened_in": 443,
+   "cumulative_unique": 443,
+   "llm_screened": 109,
+   "new_unique_rate": 0.135,
+   "new_unique_relevant": 27,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG Grad-CAM convolutional neural network",
+   "records_examined": 200,
+   "screener": "llm_reasoning_tier"
+  },
+  {
+   "cumulative_screened_in": 552,
+   "cumulative_unique": 552,
+   "new_unique_rate": 0.545,
+   "new_unique_relevant": 109,
+   "newly_screened": 137,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG SHAP deep learning",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 573,
+   "cumulative_unique": 573,
+   "new_unique_rate": 0.105,
+   "new_unique_relevant": 21,
+   "newly_screened": 157,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG neural network learned filters spectral interpretation",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 593,
+   "cumulative_unique": 593,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 20,
+   "newly_screened": 177,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG decoding confound eye movement muscle artifact deep learning",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 647,
+   "cumulative_unique": 647,
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 54,
+   "newly_screened": 183,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG foundation model representation probing",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 669,
+   "cumulative_unique": 669,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 22,
+   "newly_screened": 161,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:saliency map evaluation EEG simulated ground truth",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 688,
+   "cumulative_unique": 688,
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 19,
+   "newly_screened": 159,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:neural mass model deep learning EEG",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 708,
+   "cumulative_unique": 708,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 20,
+   "newly_screened": 125,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning topographic source interpretation",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 727,
+   "cumulative_unique": 727,
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 19,
+   "newly_screened": 186,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning shortcut spurious correlation",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 802,
+   "cumulative_unique": 802,
+   "new_unique_rate": 0.375,
+   "new_unique_relevant": 75,
+   "newly_screened": 144,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND \"deep learning\" AND (interpretab* OR explainab* OR saliency) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 860,
+   "cumulative_unique": 860,
+   "new_unique_rate": 0.29,
+   "new_unique_relevant": 58,
+   "newly_screened": 121,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND (\"Grad-CAM\" OR \"relevance propagation\" OR SHAP OR \"integrated gradients\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 872,
+   "cumulative_unique": 872,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 12,
+   "newly_screened": 134,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND \"neural network\" AND (confound OR artifact OR artefact) AND (decoding OR classification) AND interpretation AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 880,
+   "cumulative_unique": 880,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 8,
+   "newly_screened": 79,
+   "pass_type": "keyword",
+   "query_or_method": "pubmed:(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp] (title-only screen; esummary carries no abstract)",
+   "records_examined": 200,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 936,
+   "cumulative_unique": 936,
+   "new_unique_rate": 0.3733,
+   "new_unique_relevant": 56,
+   "newly_screened": 105,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:interpretability OR abs:explainability OR abs:saliency)",
+   "records_examined": 150,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 936,
+   "cumulative_unique": 936,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 0,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"relevance propagation\"",
+   "records_examined": 5,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 949,
+   "cumulative_unique": 949,
+   "new_unique_rate": 0.0867,
+   "new_unique_relevant": 13,
+   "newly_screened": 75,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"foundation model\" AND (abs:probing OR abs:interpretability OR abs:representations)",
+   "records_examined": 150,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 964,
+   "cumulative_unique": 964,
+   "new_unique_rate": 0.2113,
+   "new_unique_relevant": 15,
+   "newly_screened": 48,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:shortcut OR abs:confound OR abs:spurious)",
+   "records_examined": 71,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 965,
+   "cumulative_unique": 965,
+   "new_unique_rate": 0.0909,
+   "new_unique_relevant": 1,
+   "newly_screened": 5,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"deep learning\" AND (abs:artifacts OR abs:artefacts) AND abs:decoding",
+   "records_examined": 11,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 971,
+   "cumulative_unique": 971,
+   "new_unique_rate": 0.1667,
+   "new_unique_relevant": 6,
+   "newly_screened": 27,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"neural mass\" OR abs:biophysical OR abs:\"physiologically informed\")",
+   "records_examined": 36,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 973,
+   "cumulative_unique": 973,
+   "new_unique_rate": 0.0714,
+   "new_unique_relevant": 2,
+   "newly_screened": 15,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:attribution AND abs:neural",
+   "records_examined": 28,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 997,
+   "cumulative_unique": 997,
+   "new_unique_rate": 0.24,
+   "new_unique_relevant": 24,
+   "newly_screened": 74,
+   "pass_type": "keyword",
+   "query_or_method": "semanticscholar:EEG interpretability explainability deep learning [venue filter: DBLP venues]",
+   "records_examined": 100,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1013,
+   "cumulative_unique": 1013,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 16,
+   "newly_screened": 353,
+   "pass_type": "keyword_venue",
+   "query_or_method": "openalex-venue[ML conferences (NeurIPS/ICLR/ICML/AAAI)]:EEG",
+   "records_examined": 400,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1056,
+   "cumulative_unique": 1056,
+   "new_unique_rate": 0.1075,
+   "new_unique_relevant": 43,
+   "newly_screened": 309,
+   "pass_type": "keyword_venue",
+   "query_or_method": "openalex-venue[TNSRE/TBME/JNE]:EEG interpretability OR explainability OR saliency OR attribution",
+   "records_examined": 400,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1066,
+   "cumulative_unique": 1066,
+   "new_unique_rate": 0.0314,
+   "new_unique_relevant": 10,
+   "newly_screened": 184,
+   "pass_type": "keyword_venue",
+   "query_or_method": "openalex-venue[TNSRE/TBME/JNE]:EEG deep learning visualization learned features",
+   "records_examined": 318,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1112,
+   "cumulative_unique": 1112,
+   "new_unique_rate": 0.0182,
+   "new_unique_relevant": 46,
+   "newly_screened": 2156,
+   "pass_type": "snowball_round_1_backward",
+   "query_or_method": "OpenAlex referenced_works of top-50 most-cited pool papers",
+   "records_examined": 2524,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1586,
+   "cumulative_unique": 1586,
+   "new_unique_rate": 0.0502,
+   "new_unique_relevant": 474,
+   "newly_screened": 6182,
+   "pass_type": "snowball_round_1_forward",
+   "query_or_method": "OpenAlex cited-by of top-50 most-cited pool papers (cap 400/seed, most-cited first)",
+   "records_examined": 9448,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1619,
+   "cumulative_unique": 1619,
+   "new_unique_rate": 0.0157,
+   "new_unique_relevant": 33,
+   "newly_screened": 1562,
+   "pass_type": "snowball_round_2_backward",
+   "query_or_method": "OpenAlex referenced_works of top-50 most-cited pool papers",
+   "records_examined": 2098,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1975,
+   "cumulative_unique": 1975,
+   "new_unique_rate": 0.0303,
+   "new_unique_relevant": 356,
+   "newly_screened": 8662,
+   "pass_type": "snowball_round_2_forward",
+   "query_or_method": "OpenAlex cited-by of top-50 most-cited pool papers (cap 400/seed, most-cited first)",
+   "records_examined": 11731,
+   "screener": "rule_v1"
+  },
+  {
+   "cumulative_screened_in": 1995,
+   "cumulative_unique": 1995,
+   "frame": 2,
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 20,
+   "newly_screened": 109,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG integrated gradients",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 1996,
+   "cumulative_unique": 1996,
+   "frame": 2,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "newly_screened": 119,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG occlusion sensitivity deep learning",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2001,
+   "cumulative_unique": 2001,
+   "frame": 2,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "newly_screened": 73,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG transformer attention weights interpretation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2004,
+   "cumulative_unique": 2004,
+   "frame": 2,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "newly_screened": 106,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:interpretable prototype EEG neural network",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2009,
+   "cumulative_unique": 2009,
+   "frame": 2,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "newly_screened": 150,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG counterfactual explanation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2010,
+   "cumulative_unique": 2010,
+   "frame": 2,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "newly_screened": 123,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG subject identification deep learning biometric",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2015,
+   "cumulative_unique": 2015,
+   "frame": 2,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "newly_screened": 36,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG foundation model linear probing",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2031,
+   "cumulative_unique": 2031,
+   "frame": 2,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 16,
+   "newly_screened": 126,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:representational similarity analysis EEG deep neural network",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2032,
+   "cumulative_unique": 2032,
+   "frame": 2,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "newly_screened": 116,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG saliency explanation unreliable",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2035,
+   "cumulative_unique": 2035,
+   "frame": 2,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "newly_screened": 106,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EMG contamination EEG decoding",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2041,
+   "cumulative_unique": 2041,
+   "frame": 2,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "newly_screened": 50,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG convolutional network learned kernels frequency bands",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2043,
+   "cumulative_unique": 2043,
+   "frame": 2,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "newly_screened": 65,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning ERP component interpretation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2044,
+   "cumulative_unique": 2044,
+   "frame": 2,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "newly_screened": 101,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:concept-based explanation EEG",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2049,
+   "cumulative_unique": 2049,
+   "frame": 2,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "newly_screened": 86,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:explainability evaluation faithfulness EEG",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2050,
+   "cumulative_unique": 2050,
+   "frame": 2,
+   "new_unique_rate": 0.1667,
+   "new_unique_relevant": 1,
+   "newly_screened": 2,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"integrated gradients\"",
+   "records_examined": 6,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2056,
+   "cumulative_unique": 2056,
+   "frame": 2,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 6,
+   "newly_screened": 69,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:attention AND (abs:interpretation OR abs:visualization OR abs:interpretable)",
+   "records_examined": 150,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2058,
+   "cumulative_unique": 2058,
+   "frame": 2,
+   "new_unique_rate": 0.0769,
+   "new_unique_relevant": 2,
+   "newly_screened": 2,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"linear probing\" OR abs:\"linear probe\")",
+   "records_examined": 26,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2059,
+   "cumulative_unique": 2059,
+   "frame": 2,
+   "new_unique_rate": 0.0667,
+   "new_unique_relevant": 1,
+   "newly_screened": 4,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:CKA OR abs:\"representational similarity\")",
+   "records_examined": 15,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2059,
+   "cumulative_unique": 2059,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 16,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:prototype OR abs:concept) AND abs:interpretable",
+   "records_examined": 42,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2059,
+   "cumulative_unique": 2059,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 0,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:counterfactual",
+   "records_examined": 2,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2059,
+   "cumulative_unique": 2059,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 4,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"subject identification\" OR abs:fingerprint OR abs:fingerprinting) AND abs:deep",
+   "records_examined": 5,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2059,
+   "cumulative_unique": 2059,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 124,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND (occlusion OR \"perturbation analysis\") AND (\"deep learning\" OR convolutional) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2061,
+   "cumulative_unique": 2061,
+   "frame": 2,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "newly_screened": 96,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND (EMG OR \"muscle artifact\" OR \"eye movement\") AND \"deep learning\" AND (decoding OR classification) AND (confound OR contamination) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2065,
+   "cumulative_unique": 2065,
+   "frame": 2,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "newly_screened": 152,
+   "pass_type": "keyword",
+   "query_or_method": "europepmc:(EEG OR electroencephalography) AND (\"representational similarity\" OR \"linear probing\" OR probing) AND (\"neural network\" OR \"foundation model\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2065,
+   "cumulative_unique": 2065,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 6,
+   "pass_type": "keyword_venue",
+   "query_or_method": "semanticscholar:EEG saliency attribution neural network [venue filter: DBLP venues]",
+   "records_examined": 13,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2065,
+   "cumulative_unique": 2065,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 53,
+   "pass_type": "keyword_venue",
+   "query_or_method": "semanticscholar:EEG foundation model representations analysis [venue filter: DBLP venues]",
+   "records_examined": 100,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_screened_in": 2065,
+   "cumulative_unique": 2065,
+   "frame": 2,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "newly_screened": 10,
+   "pass_type": "keyword_venue",
+   "query_or_method": "semanticscholar:EEG decoding artifacts confounds [venue filter: DBLP venues]",
+   "records_examined": 31,
+   "screener": "utility-tier LLM (title+abstract) + reasoning-tier second rater on keyword-positive exclusions (union)"
+  },
+  {
+   "cumulative_unique": 2066,
+   "frame": 3,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_index": 61,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG convolutional network spatial activation patterns forward model weights interpretation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2067,
+   "frame": 3,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_index": 62,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG source space deep learning interpretation cortical",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2073,
+   "frame": 3,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_index": 63,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:simulation-based inference neural mass model EEG",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2078,
+   "frame": 3,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_index": 64,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:physics-informed neural network EEG",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2080,
+   "frame": 3,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_index": 65,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG transformer attention explanation faithfulness",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2082,
+   "frame": 3,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_index": 66,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG foundation model explainability attribution",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2083,
+   "frame": 3,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_index": 67,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning clever hans",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2086,
+   "frame": 3,
+   "new_unique_rate": 0.015,
+   "new_unique_relevant": 3,
+   "pass_index": 68,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG decoding ocular artifact deep network attribution",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2086,
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_index": 69,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"simulation-based inference\" OR abs:\"neural posterior\" OR abs:\"physics-informed\")",
+   "records_examined": 8,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2086,
+   "frame": 3,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_index": 70,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"foundation model\" AND (abs:explainab* OR abs:attribution OR abs:saliency OR abs:\"attention map\")",
+   "records_examined": 8,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2087,
+   "frame": 3,
+   "new_unique_rate": 0.0278,
+   "new_unique_relevant": 1,
+   "pass_index": 71,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"spatial pattern\" OR abs:\"activation pattern\" OR abs:\"forward model\") AND (abs:\"neural network\" OR abs:convolutional)",
+   "records_examined": 36,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2119,
+   "frame": 3,
+   "new_unique_rate": 0.0804,
+   "new_unique_relevant": 32,
+   "pass_index": 72,
+   "pass_type": "keyword",
+   "query_or_method": "pubmed:(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp] [records 201-609]",
+   "records_examined": 398,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2123,
+   "frame": 4,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "note": "",
+   "pass_index": 73,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning sex age confound",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2131,
+   "frame": 4,
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 8,
+   "note": "1 screened-in record(s) removed as duplicates after DOI resolution",
+   "pass_index": 74,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning frequency band importance perturbation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2132,
+   "frame": 4,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "note": "",
+   "pass_index": 75,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:self-supervised EEG representations neurophysiological interpretation",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2133,
+   "frame": 4,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "note": "",
+   "pass_index": 76,
+   "pass_type": "keyword",
+   "query_or_method": "epmc:(EEG OR electroencephalography) AND (\"Grad-CAM\" OR saliency OR SHAP) AND (sleep OR seizure OR epilepsy) AND \"deep learning\" AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2133,
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "",
+   "pass_index": 77,
+   "pass_type": "keyword",
+   "query_or_method": "epmc:(EEG OR electroencephalography) AND (\"deep learning\" OR \"convolutional neural network\") AND (filters OR kernels) AND (visualiz* OR visualis*) AND (alpha OR spindle OR P300 OR \"sensorimotor rhythm\") AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2133,
+   "frame": 4,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "note": "2 screened-in record(s) removed as duplicates after DOI resolution",
+   "pass_index": 78,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:explanation AND (abs:evaluation OR abs:benchmark OR abs:faithful*)",
+   "records_examined": 22,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2138,
+   "frame": 4,
+   "new_unique_rate": 0.0235,
+   "new_unique_relevant": 5,
+   "note": "",
+   "pass_index": 79,
+   "pass_type": "snowball_round_3_partial",
+   "query_or_method": "s2:per-paper citations of 4 core extracted papers (snowball round 3, partial)",
+   "records_examined": 213,
+   "screener": "utility-tier LLM (title+abstract), batches of 20"
+  },
+  {
+   "cumulative_unique": 2138,
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG neural network gradient saliency sanity check randomization",
+   "records_examined": 168
+  },
+  {
+   "cumulative_unique": 2140,
+   "frame": 5,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning alpha rhythm explanation spectral relevance",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2146,
+   "frame": 5,
+   "new_unique_rate": 0.0517,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:interpretable EEG sinc convolution learned band-pass",
+   "records_examined": 116
+  },
+  {
+   "cumulative_unique": 2150,
+   "frame": 5,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG deep learning brain age explanation",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2157,
+   "frame": 5,
+   "new_unique_rate": 0.0412,
+   "new_unique_relevant": 7,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG decoding electrode artifact line noise neural network shortcut",
+   "records_examined": 170
+  },
+  {
+   "cumulative_unique": 2170,
+   "frame": 5,
+   "new_unique_rate": 0.065,
+   "new_unique_relevant": 13,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG pretrained encoder embeddings neurophysiological features analysis",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2175,
+   "frame": 5,
+   "new_unique_rate": 0.025,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "openalex:EEG explainable artificial intelligence review",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2180,
+   "frame": 5,
+   "new_unique_rate": 0.0342,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:SincNet OR abs:sinc)",
+   "records_examined": 146
+  },
+  {
+   "cumulative_unique": 2181,
+   "frame": 5,
+   "new_unique_rate": 0.125,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"Grad-CAM\" OR abs:GradCAM)",
+   "records_examined": 8
+  },
+  {
+   "cumulative_unique": 2182,
+   "frame": 5,
+   "new_unique_rate": 0.0455,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "arxiv:abs:EEG AND abs:SHAP",
+   "records_examined": 22
+  },
+  {
+   "cumulative_unique": 2182,
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "epmc:(EEG OR electroencephalography) AND (\"explainable artificial intelligence\" OR XAI) AND (\"brain age\" OR dementia OR Alzheimer OR depression OR schizophrenia) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2183,
+   "frame": 5,
+   "new_unique_rate": 0.005,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword",
+   "query_or_method": "epmc:(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"scalp map\") AND (relevance OR saliency OR attribution) AND PUB_YEAR:[2019 TO 2026]",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2183,
+   "frame": 5,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword",
+   "query_or_method": "pubmed:(EEG[tiab] OR electroencephalogra*[tiab]) AND (relevance propagation[tiab] OR Grad-CAM[tiab] OR integrated gradients[tiab] OR occlusion[tiab]) AND 2019:2026[dp]",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2186,
+   "frame": 5,
+   "new_unique_rate": 0.0119,
+   "new_unique_relevant": 3,
+   "pass_type": "snowball_round_3_continuation",
+   "query_or_method": "s2:per-paper citations of 6 extracted core papers (snowball round 3 continuation)",
+   "records_examined": 253
+  },
+  {
+   "cumulative_unique": 2188,
+   "frame": 5,
+   "new_unique_rate": 0.0096,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_round_3_continuation",
+   "query_or_method": "s2:per-paper references of 6 extracted core papers (snowball round 3 backward)",
+   "records_examined": 208
+  }
+ ],
+ "screener_instrument": {
+  "calibration": {
+   "agreement": 0.778,
+   "fn": 51,
+   "fp": 93,
+   "n_labelled": 650,
+   "precision": 0.671,
+   "recall": 0.788,
+   "tn": 316,
+   "tp": 190
+  },
+  "frame_2": {
+   "calibration": {
+    "included_by_frame2_primary": 78,
+    "note": "precision not estimable (no negatives in pool); rates are lower bounds relative to frame-1 instrument",
+    "recall": 0.729,
+    "reference": "random 107 frame-1 LLM-labelled includes with OpenAlex abstracts"
+   },
+   "primary": "utility-tier LLM, title+abstract, batches of 20",
+   "second_rater": "reasoning-tier LLM on 94 keyword-positive exclusions (16 flipped to include; union kept)"
+  },
+  "passes_0": "dual-rater LLM union (utility + reasoning tier) on the forward corpus",
+  "passes_2_5": "reasoning-tier LLM",
+  "passes_6_plus": "rule_v1 regex screener (host.llm per-frame 2.0M token ceiling reached)"
+ },
+ "snowball_rounds": [
+  {
+   "after_screen": 520,
+   "backward_added": 46,
+   "backward_records": 2524,
+   "cumulative_unique": 1586,
+   "forward_added": 474,
+   "forward_cap_per_seed": 400,
+   "forward_records": 9448,
+   "round": 1,
+   "seed_cited_by": [
+    6432,
+    4709,
+    3072,
+    2172,
+    2005,
+    1619,
+    497,
+    460,
+    418,
+    386,
+    322,
+    263,
+    240,
+    220,
+    201,
+    187,
+    186,
+    185,
+    185,
+    180,
+    174,
+    160,
+    159,
+    155,
+    153,
+    152,
+    150,
+    141,
+    123,
+    121,
+    121,
+    117,
+    112,
+    109,
+    109,
+    106,
+    104,
+    104,
+    103,
+    101,
+    95,
+    94,
+    91,
+    90,
+    89,
+    87,
+    87,
+    86,
+    83,
+    81
+   ],
+   "seed_papers": 50
+  },
+  {
+   "after_screen": 389,
+   "backward_added": 33,
+   "backward_records": 2098,
+   "cumulative_unique": 1975,
+   "forward_added": 356,
+   "forward_cap_per_seed": 400,
+   "forward_records": 11731,
+   "round": 2,
+   "seed_cited_by": [
+    17933,
+    5410,
+    3918,
+    2594,
+    2217,
+    1749,
+    1685,
+    1608,
+    1166,
+    750,
+    670,
+    650,
+    604,
+    530,
+    426,
+    337,
+    307,
+    305,
+    288,
+    270,
+    270,
+    250,
+    247,
+    237,
+    204,
+    184,
+    179,
+    178,
+    177,
+    176,
+    158,
+    154,
+    145,
+    139,
+    136,
+    134,
+    127,
+    125,
+    124,
+    117,
+    111,
+    104,
+    103,
+    101,
+    100,
+    98,
+    95,
+    95,
+    93,
+    91
+   ],
+   "seed_papers": 50
+  },
+  {
+   "after_screen": 5,
+   "backward_records": 0,
+   "forward_records": 213,
+   "method": "Semantic Scholar per-paper /citations for 6 extracted core papers (limit 100 each)",
+   "partial": true,
+   "round": 3,
+   "seeds_attempted": 6,
+   "seeds_http_404": 2,
+   "seeds_ok": 4
+  }
+ ],
+ "stop_rule": "criterion must hold in two consecutive passes AND >=150 papers with complete findings",
+ "stop_rule_status": "fired (frame 5); min_papers floor 150 met (200) -> exit conditions met",
+ "summary": {
+  "consecutive_pass_pairs_below_2pct": 0,
+  "final_window_new_per_100": 10,
+  "frame_2": {
+   "consecutive_pairs_below_2pct_both_ge100_records": 3,
+   "consecutive_pass_pairs_below_2pct_raw": 8,
+   "new_unique_relevant": 90,
+   "note": "In frame 2 the '<2 percent new unique in last 100' criterion held in two consecutive passes: raw, 8 consecutive pass pairs; restricted to passes of >=100 records, 3 pairs; after dividing by the screener's 0.729 recall, 2 pair(s). The criterion is therefore reported as fired for the keyword arm. Qualifications: the frame-2 screener differs from frame 1's rule_v1 and is stricter; the citation (snowball) arm was not re-run and last yielded 3.0 percent (round-2 forward); the 150-paper floor is unmet (80), so the cluster exit condition is NOT met.",
+   "pairs_ge100": [
+    [
+     "openalex:EEG saliency explanation unreliable",
+     "openalex:EMG contamination EEG decoding",
+     0.005,
+     0.015
+    ],
+    [
+     "openalex:EEG deep learning ERP component interpretation",
+     "openalex:concept-based explanation EEG",
+     0.01,
+     0.005
+    ],
+    [
+     "europepmc:(EEG OR electroencephalography) AND (occlusion OR \"perturbation analysis\") AND (\"deep learning\" OR convolutional) AND PUB_YEAR:[2019 TO 2026]",
+     "europepmc:(EEG OR electroencephalography) AND (EMG OR \"muscle artifact\" OR \"eye movement\") AND \"deep learning\" AND (decoding OR classification) AND (confound OR contamination) AND PUB_YEAR:[2019 TO 2026]",
+     0.0,
+     0.01
+    ]
+   ],
+   "pairs_recall_corrected": [
+    [
+     "openalex:EEG deep learning ERP component interpretation",
+     "openalex:concept-based explanation EEG"
+    ],
+    [
+     "europepmc:(EEG OR electroencephalography) AND (occlusion OR \"perturbation analysis\") AND (\"deep learning\" OR convolutional) AND PUB_YEAR:[2019 TO 2026]",
+     "europepmc:(EEG OR electroencephalography) AND (EMG OR \"muscle artifact\" OR \"eye movement\") AND \"deep learning\" AND (decoding OR classification) AND (confound OR contamination) AND PUB_YEAR:[2019 TO 2026]"
+    ]
+   ],
+   "pairs_still_below_2pct_after_recall_correction": 2,
+   "passes_logged": 27,
+   "records_examined": 3790,
+   "trailing_100_windows": [
+    13,
+    7,
+    1,
+    0,
+    1,
+    4,
+    2,
+    1,
+    4,
+    1,
+    0,
+    1,
+    5,
+    0,
+    9,
+    7,
+    0,
+    1,
+    3,
+    0,
+    4,
+    2,
+    1,
+    1,
+    1,
+    0,
+    4,
+    1,
+    5,
+    5,
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    1
+   ]
+  },
+  "frame_3": {
+   "consecutive_pass_pairs_below_2pct_both_ge100_records": 4,
+   "last_pass_rate": 0.0804,
+   "new_unique_relevant": 54,
+   "note": "OpenAlex keyword passes ran at 0.5-3.0% and four consecutive pairs fell below 2%; the PubMed tail (records 201-609 of the frame-1 XAI query, never screened beyond title) yielded 32 new relevant of 398 (8.0%), so the most recent pass is far above 2%. Screener: utility-tier LLM on title+abstract; frame-2 recall estimate 0.729 means new-unique counts are lower bounds. Cluster-level saturation not observed.",
+   "pairs": [
+    [
+     "openalex:EEG convolutional network spatial activation patterns forward model weights interpretation",
+     "openalex:EEG source space deep learning interpretation cortical",
+     0.005,
+     0.005
+    ],
+    [
+     "openalex:EEG transformer attention explanation faithfulness",
+     "openalex:EEG foundation model explainability attribution",
+     0.01,
+     0.01
+    ],
+    [
+     "openalex:EEG foundation model explainability attribution",
+     "openalex:EEG deep learning clever hans",
+     0.01,
+     0.005
+    ],
+    [
+     "openalex:EEG deep learning clever hans",
+     "openalex:EEG decoding ocular artifact deep network attribution",
+     0.005,
+     0.015
+    ]
+   ],
+   "passes_logged": 12,
+   "records_examined": 2050
+  },
+  "last_four_pass_rates": [
+   0.0182,
+   0.0502,
+   0.0157,
+   0.0303
+  ],
+  "note": "Per-pass yield never fell below 2% in two consecutive passes. The last passes ran at 1.8% (snowball R1 backward), 5.0% (R1 forward), 1.6% (R2 backward) and 3.0% (R2 forward). 77 of 314 trailing-100 windows fall below 2/100, but they sit inside citation-sorted forward-snowball lists dominated by off-cluster citers of generic EEG-DL papers (EEGNet, Deep ConvNet). The final window holds 10 new per 100. Yields after the first four OpenAlex passes rest on a rule-based screener calibrated against LLM screening (recall 0.788, precision 0.671, agreement 0.778, n=650), so new-unique counts are approximate: precision below 1 inflates them and recall below 1 deflates them. Saturation was not observed.",
+  "passes_logged": 33,
+  "windows_below_2": 77,
+  "windows_total": 314
+ },
+ "trailing_100_windows": [
+  {
+   "new_unique_in_window": 81,
+   "rate": 0.81,
+   "records_screened_cum": 100
+  },
+  {
+   "new_unique_in_window": 56,
+   "rate": 0.56,
+   "records_screened_cum": 200
+  },
+  {
+   "new_unique_in_window": 37,
+   "rate": 0.37,
+   "records_screened_cum": 300
+  },
+  {
+   "new_unique_in_window": 46,
+   "rate": 0.46,
+   "records_screened_cum": 400
+  },
+  {
+   "new_unique_in_window": 16,
+   "rate": 0.16,
+   "records_screened_cum": 500
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 700
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened_cum": 800
+  },
+  {
+   "new_unique_in_window": 51,
+   "rate": 0.51,
+   "records_screened_cum": 900
+  },
+  {
+   "new_unique_in_window": 23,
+   "rate": 0.23,
+   "records_screened_cum": 1000
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened_cum": 1100
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened_cum": 1200
+  },
+  {
+   "new_unique_in_window": 32,
+   "rate": 0.32,
+   "records_screened_cum": 1300
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 1400
+  },
+  {
+   "new_unique_in_window": 27,
+   "rate": 0.27,
+   "records_screened_cum": 1500
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 1600
+  },
+  {
+   "new_unique_in_window": 45,
+   "rate": 0.45,
+   "records_screened_cum": 1700
+  },
+  {
+   "new_unique_in_window": 62,
+   "rate": 0.62,
+   "records_screened_cum": 1800
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 1900
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened_cum": 2000
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 2100
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 2200
+  },
+  {
+   "new_unique_in_window": 38,
+   "rate": 0.38,
+   "records_screened_cum": 2300
+  },
+  {
+   "new_unique_in_window": 17,
+   "rate": 0.17,
+   "records_screened_cum": 2400
+  },
+  {
+   "new_unique_in_window": 14,
+   "rate": 0.14,
+   "records_screened_cum": 2500
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 2600
+  },
+  {
+   "new_unique_in_window": 12,
+   "rate": 0.12,
+   "records_screened_cum": 2700
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 2800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 2900
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 3000
+  },
+  {
+   "new_unique_in_window": 18,
+   "rate": 0.18,
+   "records_screened_cum": 3100
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 3200
+  },
+  {
+   "new_unique_in_window": 33,
+   "rate": 0.33,
+   "records_screened_cum": 3300
+  },
+  {
+   "new_unique_in_window": 38,
+   "rate": 0.38,
+   "records_screened_cum": 3400
+  },
+  {
+   "new_unique_in_window": 24,
+   "rate": 0.24,
+   "records_screened_cum": 3500
+  },
+  {
+   "new_unique_in_window": 35,
+   "rate": 0.35,
+   "records_screened_cum": 3600
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 3700
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 3800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 3900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 4000
+  },
+  {
+   "new_unique_in_window": 37,
+   "rate": 0.37,
+   "records_screened_cum": 4100
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened_cum": 4200
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened_cum": 4300
+  },
+  {
+   "new_unique_in_window": 18,
+   "rate": 0.18,
+   "records_screened_cum": 4400
+  },
+  {
+   "new_unique_in_window": 19,
+   "rate": 0.19,
+   "records_screened_cum": 4500
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 4600
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 4700
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 4800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 4900
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 5000
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 5100
+  },
+  {
+   "new_unique_in_window": 14,
+   "rate": 0.14,
+   "records_screened_cum": 5200
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 5300
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 5400
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 5500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 5600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 5700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 5800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 5900
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 6000
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 6100
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 6200
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 6300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 6400
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 6500
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 6600
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 6700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 6800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 6900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 7000
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 7100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 7200
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 7300
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 7400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 7500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 7600
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 7700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 7800
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 7900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 8000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 8100
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 8200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 8300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 8400
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 8500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 8600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 8700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 8800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 8900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 9000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 9100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 9200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 9300
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 9400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 9500
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 9600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 9700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 9800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 9900
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 10000
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 10100
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 10200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 10300
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 10400
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 10500
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 10600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 10700
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 10800
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 10900
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 11000
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 11100
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 11200
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened_cum": 11300
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened_cum": 11400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 11500
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 11600
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 11700
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 11800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 11900
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12100
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 12200
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12400
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 12600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 12700
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 12800
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 12900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 13000
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 13100
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 13200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 13300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 13400
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 13500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 13600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 13700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 13800
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 13900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 14000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 14100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 14200
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 14300
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 14400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 14500
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 14600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 14700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 14800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 14900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 15000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 15100
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 15200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 15300
+  },
+  {
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 15400
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 15500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 15600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 15700
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 15800
+  },
+  {
+   "new_unique_in_window": 11,
+   "rate": 0.11,
+   "records_screened_cum": 15900
+  },
+  {
+   "new_unique_in_window": 22,
+   "rate": 0.22,
+   "records_screened_cum": 16000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 16100
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened_cum": 16200
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 16300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 16400
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 16500
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 16600
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 16700
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 16800
+  },
+  {
+   "new_unique_in_window": 15,
+   "rate": 0.15,
+   "records_screened_cum": 16900
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 17000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 17100
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 17200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 17300
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 17400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 17500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 17600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 17700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 17800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 17900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 18000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 18100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 18200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 18300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 18400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 18500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 18600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 18700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 18800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 18900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 19000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 19100
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 19200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 19300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 19400
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 19500
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 19600
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 19700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 19800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 19900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 20000
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 20100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 20200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 20300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 20400
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 20500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 20600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 20700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 20800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 20900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 21000
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 21100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 21200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 21300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 21400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 21500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 21600
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 21700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 21800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 21900
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 22000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 22100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 22200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 22300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 22400
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 22500
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 22600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 22700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 22800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 22900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 23000
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 23100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 23200
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 23300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 23400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 23500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 23600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 23700
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 23800
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 23900
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 24000
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 24100
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 24200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 24300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 24400
+  },
+  {
+   "new_unique_in_window": 8,
+   "rate": 0.08,
+   "records_screened_cum": 24500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 24600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 24700
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 24800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 24900
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 25000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 25100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 25200
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 25300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 25400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 25500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 25600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 25700
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 25800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 25900
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 26000
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 26100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 26200
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 26300
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 26400
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 26500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 26600
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 26700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 26800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 26900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 27000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 27100
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 27200
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 27300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 27400
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 27500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 27600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 27700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 27800
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 27900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 28000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 28100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 28200
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 28300
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 28400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 28500
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 28600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 28700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 28800
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 28900
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 29000
+  },
+  {
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 29100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 29200
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 29300
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 29400
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 29500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 29600
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 29700
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 29800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 29900
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 30000
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 30100
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 30200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 30300
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 30400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 30500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 30600
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 30700
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 30800
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 30900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 31000
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 31100
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 31200
+  },
+  {
+   "new_unique_in_window": 17,
+   "rate": 0.17,
+   "records_screened_cum": 31300
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 31400
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 13,
+   "rate": 0.13,
+   "records_screened_cum": 31500
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 31600
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 31700
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 31800
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 31900
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 32000
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 32100
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 32200
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 32300
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 32400
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 32500
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 32600
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 32700
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 32800
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 32900
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 33000
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 33100
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 33200
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 33300
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 33400
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 33500
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 33600
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 33700
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 33800
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 33900
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 34000
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 4,
+   "rate": 0.04,
+   "records_screened_cum": 34100
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 34200
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 34300
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 34400
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 34500
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 34600
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 34700
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 34800
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 34900
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 35000
+  },
+  {
+   "frame": 2,
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 35100
+  }
+ ],
+ "trailing_100_windows_frame3": [
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 300
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 400
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 500
+  },
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 600
+  },
+  {
+   "new_unique_in_window": 5,
+   "rate": 0.05,
+   "records_screened_cum": 700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 800
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 900
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1200
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1300
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 1400
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1500
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 1600
+  },
+  {
+   "new_unique_in_window": 7,
+   "rate": 0.07,
+   "records_screened_cum": 1700
+  },
+  {
+   "new_unique_in_window": 9,
+   "rate": 0.09,
+   "records_screened_cum": 1800
+  },
+  {
+   "new_unique_in_window": 10,
+   "rate": 0.1,
+   "records_screened_cum": 1900
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 2000
+  }
+ ],
+ "trailing_100_windows_frame4": [
+  {
+   "new_unique_in_window": 3,
+   "rate": 0.03,
+   "records_screened_cum": 100
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 200
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 300
+  },
+  {
+   "new_unique_in_window": 6,
+   "rate": 0.06,
+   "records_screened_cum": 400
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 500
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 600
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 700
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 800
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 900
+  },
+  {
+   "new_unique_in_window": 0,
+   "rate": 0.0,
+   "records_screened_cum": 1000
+  },
+  {
+   "new_unique_in_window": 1,
+   "rate": 0.01,
+   "records_screened_cum": 1100
+  },
+  {
+   "new_unique_in_window": 2,
+   "rate": 0.02,
+   "records_screened_cum": 1200
+  }
+ ],
+ "trailing_100_windows_frame5": {
+  "final_trailing_100": 0,
+  "last_8_nonoverlapping_100_blocks_newest_first": [
+   0,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "new_included": 50,
+  "stream_records": 2491,
+  "trailing_100_at_pass_ends": [
+   {
+    "cum_records": 168,
+    "new_in_last_100": 0,
+    "pass_": "openalex:EEG neural network gradient saliency sanity ch"
+   },
+   {
+    "cum_records": 368,
+    "new_in_last_100": 0,
+    "pass_": "openalex:EEG deep learning alpha rhythm explanation spe"
+   },
+   {
+    "cum_records": 484,
+    "new_in_last_100": 5,
+    "pass_": "openalex:interpretable EEG sinc convolution learned ban"
+   },
+   {
+    "cum_records": 684,
+    "new_in_last_100": 4,
+    "pass_": "openalex:EEG deep learning brain age explanation"
+   },
+   {
+    "cum_records": 854,
+    "new_in_last_100": 1,
+    "pass_": "openalex:EEG decoding electrode artifact line noise neu"
+   },
+   {
+    "cum_records": 1054,
+    "new_in_last_100": 4,
+    "pass_": "openalex:EEG pretrained encoder embeddings neurophysiol"
+   },
+   {
+    "cum_records": 1254,
+    "new_in_last_100": 1,
+    "pass_": "openalex:EEG explainable artificial intelligence review"
+   },
+   {
+    "cum_records": 1400,
+    "new_in_last_100": 3,
+    "pass_": "arxiv:abs:EEG AND (abs:SincNet OR abs:sinc)"
+   },
+   {
+    "cum_records": 1408,
+    "new_in_last_100": 4,
+    "pass_": "arxiv:abs:EEG AND (abs:\"Grad-CAM\" OR abs:GradCAM)"
+   },
+   {
+    "cum_records": 1430,
+    "new_in_last_100": 5,
+    "pass_": "arxiv:abs:EEG AND abs:SHAP"
+   },
+   {
+    "cum_records": 1630,
+    "new_in_last_100": 0,
+    "pass_": "epmc:(EEG OR electroencephalography) AND (\"explainable "
+   },
+   {
+    "cum_records": 1830,
+    "new_in_last_100": 1,
+    "pass_": "epmc:(EEG OR electroencephalography) AND (\"deep learnin"
+   },
+   {
+    "cum_records": 2030,
+    "new_in_last_100": 0,
+    "pass_": "pubmed:(EEG[tiab] OR electroencephalogra*[tiab]) AND (r"
+   },
+   {
+    "cum_records": 2283,
+    "new_in_last_100": 3,
+    "pass_": "s2:per-paper citations of 6 extracted core papers (snow"
+   },
+   {
+    "cum_records": 2491,
+    "new_in_last_100": 0,
+    "pass_": "s2:per-paper references of 6 extracted core papers (sno"
+   }
+  ]
+ }
+}

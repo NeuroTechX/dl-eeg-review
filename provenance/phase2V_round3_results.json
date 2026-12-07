@@ -1,0 +1,2903 @@
+{
+  "Final check A": {
+    "status": "completed",
+    "gate": "fail",
+    "report": "d57f1886-f0b5-4b4b-bb48-7e71c5d7e7f2",
+    "failures": [
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_01",
+        "detail": {
+          "finding_index": 16,
+          "doi": "10.48550/arxiv.2506.23075",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "Extensive experiments across 11 representative EEG tasks and 16 datasets demonstrate that CSBrain consistently outperforms both task-specific models and strong foundation baselines.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_01",
+        "detail": {
+          "finding_index": 22,
+          "doi": "10.1016/j.neuroimage.2020.117021",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "europepmc",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "We \ufb01nd accuracies across both approaches in an astonishingly narrow range from 81\u201386%.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_01",
+        "detail": {
+          "finding_index": 23,
+          "doi": "10.1016/j.neuroimage.2022.119521",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "europepmc",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "Our results suggest that, regardless of whether classical machine learning or deep learning was used, the highest performance was reached by pipelines and architectures involving spatially aware representations of the M/EEG signals, leading to R^2 scores between 0.60-0.71.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_01",
+        "detail": {
+          "finding_index": 102,
+          "doi": "10.48550/arxiv.2611.21781",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "Furthermore, our external validation on an independent EEG/EOG dataset and the downstream BCI Competition IV-2a dataset for motor-imagery task shows that TriX-EEG rankings remain broadly consistent under dataset shift, with higher-ranked denoisers generally preserving more task-relevant information ",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_01",
+        "detail": {
+          "finding_index": 309,
+          "doi": "10.1093/schbul/sbae150",
+          "text_access": "abstract_only",
+          "found_in_abstract_sources": [],
+          "abstract_sources_checked": [
+            "crossref",
+            "europepmc",
+            "openalex",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "Study results The classification models robustly discriminated SCZ from HC (balanced accuracy, BAC = 72.7%, P Conclusions ML models can extract electrophysiological signatures of MDD and SCZ for potential clinical use.",
+          "reason": "sentence is not a verbatim substring of any retrieved abstract (EPMC, CrossRef, OpenAlex, S2 checked); EPMC abstract reads \"BAC = 72.7%, P < .001), MDD from HC ...\" \u2014 the \"< .001) ... \" span is missing from the stored sentence"
+        }
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_01",
+        "detail": {
+          "reason": "saturation criterion \"<2% new unique in last 100\" not met at termination; documented sanity-cap exit (not converted to pass)",
+          "detail": {
+            "terminal": "last 4 passes 9.4%-27.8% new; frame-8 blocks end at 18%-55%; actor saturation_assessment.fired=false; exit_reason frame_budget_reached; manifest terminated_on sanity_cap",
+            "mid_run": "passes 40-42 each 0% new but on 10+25+13=48 records (< the 100-record window); the only >=100-record window below 2% is a single window ending at pass 43 (1.96%); 18 passes carry null new-unique counts; blocks-of-100 curves never show two consecutive full blocks <2%"
+          }
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 44,
+          "doi": "10.48550/arxiv.2607.22778",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "Using a common MOABB LeftRightImagery setting, two frequency bands (8\u201315 Hz and 8\u201330 Hz), and a broad combination of feature extraction, preprocessing, and classification steps, we analyzed 216,714 raw evaluation pipelines, corresponding after aggregation to 61464 subject-level observations in Cho20",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 85,
+          "doi": "10.48550/arxiv.2608.27719",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "arxiv_api",
+            "openalex",
+            "semantic_scholar",
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "Under a rigorous subject-independent 5-fold cross-validation protocol, the method achieves an ROC-AUC of 89.36% \u00b1 3.49%, PR AUC of 81.45% \u00b1 4.43%, and Balanced Accuracy of 82.44% \u00b1 4.34% in distinguishing dementia patients from healthy controls.",
+          "reason": "fulltext finding; sentence is verbatim in the database abstract"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 90,
+          "doi": "10.48550/arxiv.2507.13716",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "arxiv_api",
+            "openalex",
+            "semantic_scholar",
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "In this study, we conduct a systematic benchmark of traditional machine learning (ML) and deep learning (DL) models for classifying PD using a publicly available oddball task dataset.",
+          "reason": "fulltext finding; sentence is verbatim in the database abstract"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 114,
+          "doi": "10.48550/arxiv.2604.10293",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "In particular, SVM with radial basis function kernel exhibited a performance decrease of approximately 5% under nested cross-validation, indicating overestimation in standard evaluation.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 120,
+          "doi": "10.48550/arxiv.2609.31195",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "Across this setting, GEDAI and SQI-guided GEDAI were the only methods with consistent gains over baseline in age prediction performance across all datasets and architectures ( \u0394 \\Delta MAE = \u2212 0.77 / \u2212 0.64 =-0.77/-0.64 years, \u0394 R 2 = + 0.083 / + 0.072 \\Delta R^{2}=+0.083/+0.072 , respectively).",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 155,
+          "doi": "10.48550/arxiv.2506.20354",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "MVPFormer leverages MVPA to achieve strong generalization across subjects, demonstrating expert-level performance in seizure detection and outperforming state-of-the-art Transformer baselines on our SWEC, the MAYO, and the FNUSA dataset.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 157,
+          "doi": "10.48550/arxiv.2510.06063",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "Benchmarking state-of-the-art time series, language, and reasoning models reveals that existing approaches struggle with the abrupt, noisy, and high-variance dynamics of observability data.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 212,
+          "doi": "10.48550/arxiv.2609.03231",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "The 2026 PNPL competition responds to this challenge with LibriBrain100 ( Mantegna et al., 2026 ) , an extended LibriBrain dataset with 32 additional subjects ( \u223c 40 {\\sim}40 minutes each) plus even more within-subject data ( \u223c 80 {\\sim}80 hours).",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 215,
+          "doi": "10.48550/arxiv.2509.17920",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "When evaluated as a fixed feature extractor across six motor imagery and cognitive tasks, aggregated single-channel representations consistently outperformed leading multi-channel foundation models and handcrafted baselines.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 222,
+          "doi": "10.48550/arxiv.2610.00397",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "On KU Leuven, DTU, and NJU at 5 s, AttuneFlow lifts per-segment source-AAD by 9%\u201316% over the strongest non-generative baseline and shrinks across-subject variance by \u223c 3 \u00d7 {\\sim}3\\times ; trial-level fusion exceeds 93% on two of three datasets.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 266,
+          "doi": "10.48550/arxiv.2606.28202",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "Experiments on the DEAP, SEED, and DREAMER datasets show consistent improvements over state-of-the-art SF-UDA methods for both binary and multi-class classification, achieving 69.56% and 63.03% accuracy on SEED and DREAMER when trained on DEAP, and 61.38% and 68.90% when trained on SEED.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 273,
+          "doi": "10.48550/arxiv.2308.11654",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "For example, AdaCE on the pre-trained Swin-Transformer achieves 99.6%, an absolute improvement of 9.2%, on the EEG-decoding task of human activity recognition (UCI HAR).",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_02",
+        "detail": {
+          "finding_index": 276,
+          "doi": "10.48550/arxiv.2507.12645",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "The results demonstrate state-of-the-art performance, with achieved accuracies of 99.96% , 99.78% , and 100% , respectively.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_02",
+        "detail": {
+          "replication_unknown_equivalent_labels_counted": [
+            "replication_unknown"
+          ],
+          "unknown": 250,
+          "n": 304,
+          "rate": 0.8224,
+          "raw_replication_unknown_rate": 0.8224,
+          "verdict": "fail",
+          "histogram": {
+            "replication_unknown": 250,
+            "independently_replicated": 26,
+            "contested": 20,
+            "replicated": 7,
+            "disputed": 1
+          }
+        }
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_02",
+        "detail": {
+          "reason": "saturation criterion \"<2% new unique in last 100\" not met at termination; documented sanity-cap exit (not converted to pass)",
+          "detail": {
+            "terminal": "last passes 14%-54% new; saturation_log saturation_fired=false (artifact 9ad546dd); manifest terminated_on sanity_cap",
+            "mid_run": "6 consecutive passes <2% exist but each is small; no >=100-record window is below 2%"
+          }
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_03",
+        "detail": {
+          "finding_index": 66,
+          "doi": "10.48550/arxiv.2609.31195",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "The re- maining methods were neutral or detrimental on average (\u2206MAE = +0.22 \u00b1 0.16 years, \u2206R2 = \u22120.023 \u00b1 0.016 across methods).",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_03",
+        "detail": {
+          "finding_index": 91,
+          "doi": "10.48550/arxiv.2607.22778",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "However, these aggregate rankings concealed substantial subject-level heterogeneity: 42 distinct winning pipelines were observed across 52 Cho2017 subjects and 93 across 109 PhysionetMI subjects.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_03",
+        "detail": {
+          "finding_index": 92,
+          "doi": "10.48550/arxiv.2607.22778",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "On Cho2017, the best family-level mean subject-level accuracy was obtained with cov-tgsp in 8\u201330 Hz (0.712 \u00b1 0.140), whereas Zhou2016 favored CSP (0.832 \u00b1 0.121 in 8\u201315 Hz).",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_03",
+        "detail": {
+          "finding_index": 142,
+          "doi": "10.48550/arxiv.2607.24519",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document"
+          ],
+          "claim_source_sentence": "Dataset-membership AUROC was 1.000 for every encoder in full space and after in-fold PCA-50; shuffled-label means were 0.488\u20130.506 and balanced subsamples remained at 1.000.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_03",
+        "detail": {
+          "finding_index": 219,
+          "doi": "10.48550/arxiv.2601.21521",
+          "text_access": "fulltext",
+          "found_in_abstract_sources": [
+            "retrieved_document"
+          ],
+          "abstract_sources_checked": [
+            "arxiv_api",
+            "openalex",
+            "retrieved_document",
+            "semantic_scholar"
+          ],
+          "claim_source_sentence": "(T = 3) further improves performance across all datasets (BCI2a: 99.33%\u00b10.39%, +3.96pp; BCIcha: 99.45%\u00b10.96%, +4.24pp; MAMEM: 99.92%\u00b10.11%, +0.90pp), demonstrating the Transformer\u2019s sequence modeling capacity and reducing variance by 89\u201396% compared to single- token baselines.",
+          "reason": "fulltext finding; sentence is in the abstract section of the retrieved document version (database abstract wording differs slightly or is of another version)"
+        }
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_03",
+        "detail": {
+          "reason": "saturation criterion \"<2% new unique in last 100\" not met at termination; documented sanity-cap exit (not converted to pass)",
+          "detail": {
+            "terminal": "final (frame 6) 100-record windows: 13,24,28,20,15,7,3,8,7,8,10,11,9 new per 100; criterion_fired=false; manifest terminated_on sanity_cap",
+            "mid_run": "the actor's own per_100_window_curve (artifact 282fc3ac) contains runs of consecutive windows <2% mid-run (e.g. windows 171-173, 189-192, 196-198, 217-220 at 0%), later followed by windows of 3%-28%; frames 1-5 used an over-inclusive regex (manifest run condition)"
+          }
+        }
+      }
+    ],
+    "aggregate": {
+      "scope_note": "Cross-cluster figures use the 11 canonical evidence artifacts listed in manifest v3; DOIs of clusters 04-11 were counted from their files but NOT re-verified in this validation (provisional).",
+      "CROSS_CLUSTER_UNIQUE_DOIS": {
+        "unique_dois_all_11_clusters": 2039,
+        "threshold_80pct_of_target": 800,
+        "verdict": "pass",
+        "provisional": true
+      },
+      "BIBLIOGRAPHY_FLOOR_HARD": {
+        "unique_dois_all_11_clusters": 2039,
+        "target": 1000,
+        "verdict": "pass",
+        "provisional": true,
+        "group_A_verified_unique_dois": 755
+      },
+      "FULLTEXT_RATE_OVERALL": {
+        "rate": 0.7166,
+        "fulltext": 2460,
+        "findings": 3433,
+        "verdict": "pass",
+        "provisional": true,
+        "group_A_rate": 0.528
+      },
+      "SHAPE_NOT_UNIFORM": {
+        "per_cluster_unique_finding_dois": {
+          "cluster_01": 310,
+          "cluster_02": 304,
+          "cluster_03": 236,
+          "cluster_04": 241,
+          "cluster_05": 241,
+          "cluster_06": 239,
+          "cluster_07": 240,
+          "cluster_08": 237,
+          "cluster_09": 240,
+          "cluster_10": 200,
+          "cluster_11": 232
+        },
+        "range": [
+          200,
+          310
+        ],
+        "verdict": "pass"
+      },
+      "PAPER_COUNT": {
+        "unique_dois": 2039,
+        "target": 1000,
+        "verdict": "pass",
+        "provisional": true
+      },
+      "CONFLICT_COUNT": {
+        "group_A_conflicts": 77,
+        "verdict": "pass"
+      },
+      "FIGURE_DATA": {
+        "per_cluster": {
+          "cluster_01": 21,
+          "cluster_02": 15,
+          "cluster_03": 24
+        },
+        "verdict": "pass"
+      },
+      "COMPLIANCE_RATE": {
+        "group_A": 0.9753,
+        "verdict": "pass"
+      }
+    },
+    "supp": {
+      "cluster_01": {
+        "effect_size_traceability": {
+          "quantitative_effect_sizes": 258,
+          "own": 194,
+          "supporting": 61,
+          "derivation": 2,
+          "untraced": 1,
+          "untraced_cases": [
+            {
+              "idx": 164,
+              "doi": "10.1101/2024.01.16.24301366",
+              "missing_numbers": [
+                "99.1"
+              ],
+              "effect_size": "99.8% [99.1-100.0%] with segment-based holdout vs 53.0% [43.1-64.8%] with subject-based holdout (chance 50%)",
+              "note": "number present only as a raw substring (PDF text layer dropped the range dash, e.g. \"99.1100.0\"); token-level untraced"
+            }
+          ],
+          "derivation_cases": [
+            {
+              "idx": 210,
+              "doi": "10.21203/rs.3.rs-8011168/v1",
+              "derivation_inputs_verbatim": true,
+              "note": "derivation source_sentence carries a leading \"Abstract\" section label; verbatim after removing it"
+            },
+            {
+              "idx": 214,
+              "doi": "10.1038/s41598-026-65668-1",
+              "derivation_inputs_verbatim": true,
+              "note": null
+            }
+          ],
+          "effect_size_sentences_all_located_verbatim_in_retrieved_text": 248,
+          "low_coverage_effect_sentences(<50% shingles)": [
+            {
+              "idx": 240,
+              "doi": "10.48550/arxiv.2606.09189",
+              "text_access": "fulltext",
+              "coverage": 0.12
+            },
+            {
+              "idx": 280,
+              "doi": "10.48550/arxiv.2606.09189",
+              "text_access": "fulltext",
+              "coverage": 0.33
+            }
+          ]
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 46,
+          "with_all_five_verdicts": 25,
+          "missing_count": 21,
+          "missing": [
+            {
+              "idx": 8,
+              "doi": "10.1088/1741-2552/abca18",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Self-supervised pretext tasks on unlabeled clinical EEG yield linear-probe features competitive with supervised deep networks, and the authors attribute the fie",
+              "matched_fm_term": "Self-supervis"
+            },
+            {
+              "idx": 9,
+              "doi": "10.48550/arxiv.2405.18765",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A unified EEG foundation model pretrained by masked neural-code prediction on about 2,500 hours of heterogeneous EEG scaled to 369M parameters and outperformed ",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 14,
+              "doi": "10.48550/arxiv.2311.03764",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A GPT-style foundation model pretrained on the TUH EEG corpus improved motor-imagery classification over an identical model trained from scratch in a 9-subject ",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 17,
+              "doi": "10.48550/arxiv.2611.03165",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Scaling an established EEG foundation model to 1.97B parameters and 79,910 hours of pretraining data produced capacity-dependent saturation: downstream performa",
+              "matched_fm_term": "REVE"
+            },
+            {
+              "idx": 39,
+              "doi": "10.48550/arxiv.2601.17883",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A unified re-benchmark finds that current EEG foundation models do not consistently or significantly outperform competitive specialist models trained from scrat",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 73,
+              "doi": "10.48550/arxiv.2605.08495",
+              "has_record": false,
+              "present_items": [],
+              "claim": "The advantage of EEG foundation models over task-specific models is task-dependent and disappears for evoked-response and clinical downstream tasks.",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 75,
+              "doi": "10.48550/arxiv.2409.07480",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Multimodal pretraining on EEG paired with free-text clinical reports produces better clinical representations than EEG-only self-supervised learning at low pret",
+              "matched_fm_term": "pretrain"
+            },
+            {
+              "idx": 85,
+              "doi": "10.1088/1741-2552/acfe9c",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Cross-dataset pre-training transfers usefully between motor-imagery datasets with different MI task sets, with the largest benefit in the low-data regime.",
+              "matched_fm_term": "pre-train"
+            },
+            {
+              "idx": 86,
+              "doi": "10.1109/jbhi.2025.3541058",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A pre-train-then-prompt framework for graph neural networks on EEG outperformed conventional fine-tuning across five EEG datasets in accuracy and AUC while redu",
+              "matched_fm_term": "pre-train"
+            },
+            {
+              "idx": 93,
+              "doi": "10.48550/arxiv.2510.22197",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Joint pre-training across multiple emotional-EEG datasets yields zero-shot transfer to a held-out dataset that beats large-scale EEG foundation models, with per",
+              "matched_fm_term": "pre-train"
+            },
+            {
+              "idx": 94,
+              "doi": "10.48550/arxiv.2405.19373",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A multimodal pre-trained framework for cross-subject emotion recognition reports superior performance to state-of-the-art methods on SEED and SEED-V, but the qu",
+              "matched_fm_term": "pre-train"
+            },
+            {
+              "idx": 96,
+              "doi": "10.48550/arxiv.2601.21965",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Features from released brain foundation models (LaBraM, CBraMod) outperform spectral baselines and prior deep models for continuous cognitive-load estimation, b",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 97,
+              "doi": "10.48550/arxiv.2306.13102",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Multi-channel self-supervised pre-training improves seizure detection on large clinical EEG and SEEG corpora, but performance degrades sharply when models must ",
+              "matched_fm_term": "self-supervis"
+            },
+            {
+              "idx": 103,
+              "doi": "10.1186/s40708-026-00322-0",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A hybrid self-supervised objective combining masked reconstruction with mutual-information bounds improves EEG emotion representation learning over state-of-the",
+              "matched_fm_term": "self-supervis"
+            },
+            {
+              "idx": 242,
+              "doi": "10.3390/s20072034",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "random_init_control",
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "Pretrained CNN features applied to cross-subject and cross-dataset EEG emotion recognition gave a modest improvement over a transfer-component-analysis baseline",
+              "matched_fm_term": "Pretrain"
+            },
+            {
+              "idx": 259,
+              "doi": "10.1038/s41746-026-02970-2",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "A sleep-EEG foundation model trained on 11,261 overnight recordings was compared against architecture-matched transformers trained from random initialization an",
+              "matched_fm_term": "foundation model"
+            },
+            {
+              "idx": 266,
+              "doi": "10.48550/arxiv.2508.14073",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "A multi-view contrastive pretraining framework for cross-dataset Parkinson's detection reaches 0.772/0.756 accuracy with no labels and 0.971 with 5% labelled ta",
+              "matched_fm_term": "pre-train"
+            },
+            {
+              "idx": 267,
+              "doi": "10.48550/arxiv.2610.23620",
+              "has_record": true,
+              "present_items": [
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "A physics-based cross-dataset motor-imagery transfer method beat a pretrained EEG foundation-model comparator by 8.2 balanced-accuracy points under a leave-one-",
+              "matched_fm_term": "pretrain"
+            },
+            {
+              "idx": 272,
+              "doi": "10.3389/fnins.2025.1691929",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "Conservative fine-tuning of a pretrained convolutional relational network raised subject-independent motor-imagery accuracy from 63.79% to 86.21% on BCI Competi",
+              "matched_fm_term": "fine-tun"
+            },
+            {
+              "idx": 275,
+              "doi": "10.3390/brainsci15050460",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A mirror-contrastive sliding-window transformer for subject-independent motor imagery reports accuracy gains of 2.82% and 2.17% over prior models under a cross-",
+              "matched_fm_term": "contrastive"
+            },
+            {
+              "idx": 277,
+              "doi": "10.48550/arxiv.2602.19138",
+              "has_record": true,
+              "present_items": [
+                "release_status",
+                "subject_identity_confound"
+              ],
+              "claim": "A bias-factorized cross-site training framework beats published EEG foundation models on a standardized multi-site depression benchmark, and its own ablation sh",
+              "matched_fm_term": "foundation model"
+            }
+          ],
+          "fm_records_in_cluster": 109,
+          "detection_rule": "claim, claim_source_sentence or effect-size sentence contains a pretraining/SSL/foundation-model term AND a benefit term (regex; may include some false positives, e.g. fine-tuning or contrastive-loss papers)"
+        },
+        "replication_status_histogram": {
+          "independently_replicated": 102,
+          "replication_unknown": 171,
+          "contested": 45
+        }
+      },
+      "cluster_02": {
+        "effect_size_traceability": {
+          "quantitative_effect_sizes": 196,
+          "own": 196,
+          "supporting": 0,
+          "derivation": 0,
+          "untraced": 0,
+          "untraced_cases": [],
+          "derivation_cases": [],
+          "effect_size_sentences_all_located_verbatim_in_retrieved_text": 127,
+          "low_coverage_effect_sentences(<50% shingles)": [
+            {
+              "idx": 210,
+              "doi": "10.48550/arxiv.2609.18104",
+              "text_access": "abstract_only",
+              "coverage": 0.08
+            },
+            {
+              "idx": 215,
+              "doi": "10.48550/arxiv.2509.17920",
+              "text_access": "fulltext",
+              "coverage": 0.23
+            }
+          ],
+          "notes": [
+            "finding 215: effect-size sentences are verbatim in the latest arXiv HTML of 2509.17920 but not in the v1 route recorded on the finding (route/version mismatch)",
+            "finding 210 (abstract_only): effect-size sentence text is HTML page header/table-of-contents text of arXiv 2609.18104, i.e. drawn from fulltext although the finding is abstract_only"
+          ]
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 54,
+          "with_all_five_verdicts": 49,
+          "missing_count": 5,
+          "missing": [
+            {
+              "idx": 113,
+              "doi": "10.48550/arxiv.2608.24377",
+              "has_record": true,
+              "present_items": [],
+              "claim": "Replacing the linear probe with the proposed bottleneck improves balanced accuracy on every public-benchmark cell, with gains of +1.7/+4.3 points on TUAB, +2.1/"
+            },
+            {
+              "idx": 206,
+              "doi": "10.1109/tim.2025.3556908",
+              "has_record": true,
+              "present_items": [],
+              "claim": "MixDual-Tuning, a fine-tuning method combining data augmentation with a dual-component loss (cross-entropy + optimized MMD) and flooding regularization, outperf"
+            },
+            {
+              "idx": 224,
+              "doi": "10.48550/arxiv.2605.18897",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "release_status"
+              ],
+              "claim": "CAST, a multi-scale cross-attention transformer trained with a leave-one-subject-out (LOSO) encoder pre-training + decoder calibration scheme, can reconstruct c"
+            },
+            {
+              "idx": 242,
+              "doi": "10.48550/arxiv.2602.10544",
+              "has_record": true,
+              "present_items": [
+                "baseline_artifact_availability",
+                "release_status"
+              ],
+              "claim": "The proposed hybrid architecture achieves 0.51 false alarms per 24h with 10.5s detection latency on TUH, outperforming EEGNet (1.16 FA/24h, 24.2s) and BENDR (0."
+            },
+            {
+              "idx": 244,
+              "doi": "10.48550/arxiv.2605.22379",
+              "has_record": true,
+              "present_items": [
+                "release_status"
+              ],
+              "claim": "The proposed TA2CL framework, using an asynchronous contrastive learning loss (Async-InfoNCE), achieves superior cross-subject EEG emotion recognition accuracy "
+            }
+          ],
+          "fm_records_in_cluster": 304,
+          "detection_rule": "claim, claim_source_sentence or effect-size sentence contains a pretraining/SSL/foundation-model term AND a benefit term (regex; may include some false positives, e.g. fine-tuning or contrastive-loss papers)"
+        },
+        "replication_status_histogram": {
+          "replication_unknown": 250,
+          "independently_replicated": 26,
+          "contested": 20,
+          "replicated": 7,
+          "disputed": 1
+        }
+      },
+      "cluster_03": {
+        "effect_size_traceability": {
+          "quantitative_effect_sizes": 234,
+          "own": 231,
+          "supporting": 0,
+          "derivation": 2,
+          "untraced": 1,
+          "untraced_cases": [
+            {
+              "idx": 47,
+              "doi": "10.1088/1741-2552/abb580",
+              "missing_numbers": [
+                "20000"
+              ],
+              "effect_size": "best accuracy at 1,000 to 20,000 appended samples depending on method",
+              "note": "source sentence gives 1,000 and 10,000 appended samples; 20,000 appears in neither the effect-size sentence nor the claim sentence"
+            }
+          ],
+          "derivation_cases": [
+            {
+              "idx": 15,
+              "doi": "10.1109/bibm58861.2023.10385525",
+              "derivation_inputs_verbatim": true,
+              "note": null
+            },
+            {
+              "idx": 122,
+              "doi": "10.3390/bioengineering13070820",
+              "derivation_inputs_verbatim": true,
+              "note": null
+            }
+          ],
+          "effect_size_sentences_all_located_verbatim_in_retrieved_text": 205,
+          "low_coverage_effect_sentences(<50% shingles)": []
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 35,
+          "with_all_five_verdicts": 31,
+          "missing_count": 4,
+          "missing": [
+            {
+              "idx": 48,
+              "doi": "10.1109/taffc.2022.3170369",
+              "has_record": false,
+              "present_items": [],
+              "claim": "A self-supervised GAN augmentation framework improved an SVM classifier on SEED by about three points and claimed a large margin over prior GAN augmentation fra",
+              "matched_fm_term": "self-supervis"
+            },
+            {
+              "idx": 74,
+              "doi": "10.48550/arxiv.2610.16264",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Latent size limits how well time-domain self-supervised EEG encoders disentangle higher-frequency content, with the smaller model losing accuracy on a controlle",
+              "matched_fm_term": "self-supervis"
+            },
+            {
+              "idx": 132,
+              "doi": "10.1109/cict64037.2024.10899480",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Spectrogram-space augmentation (random node masking and mixup) improved cross-validation generalisation for image-pretrained backbones.",
+              "matched_fm_term": "pretrain"
+            },
+            {
+              "idx": 241,
+              "doi": "10.48550/arxiv.2511.18294",
+              "has_record": false,
+              "present_items": [],
+              "claim": "Cross-subject transfer costs 20-40 accuracy points relative to within-subject decoding, which is the baseline fact any augmentation or pretraining gain has to b",
+              "matched_fm_term": "pretrain"
+            }
+          ],
+          "fm_records_in_cluster": 41,
+          "detection_rule": "claim, claim_source_sentence or effect-size sentence contains a pretraining/SSL/foundation-model term AND a benefit term (regex; may include some false positives, e.g. fine-tuning or contrastive-loss papers)"
+        },
+        "replication_status_histogram": {
+          "contested": 27,
+          "replication_unknown": 213,
+          "independently_replicated": 67,
+          "unreplicated": 1
+        }
+      }
+    },
+    "dev": [
+      "DOI_TITLE_CROSSCHECK: 29 of 86 sampled DOIs are DataCite-registered (arXiv 10.48550) and have no CrossRef record; for these, the DataCite registry title was substituted for CrossRef and flagged 'datacite_substitute'. One c03 sample (10.1145/3535508.3545533, 'TopographyNET') has a one-word title identical to its CrossRef title; the >=2-content-word rule cannot apply, so it is recorded as pass_exact_title_match rather than fail.",
+      "FULLTEXT_HONEST / SOURCE_PROVENANCE: 26 fulltext findings (20 distinct documents) on proxy-blocked hosts (iopscience, ieeexplore, medrxiv, researchsquare, apertureneuro, essex, strathprints, lirias, frontiersin; one bioRxiv route on HTTP 429) were evaluated against their stored fulltext_artifact_vid documents, as the task permits, not live re-fetches; no new domain access requested; fetch_article_fulltext not used.",
+      "HAS_CITE_KEY: no finding carries cite_key (Phase 5 field); recorded as not applicable (930/930), not as pass, and excluded from the compliance-rate denominator logic.",
+      "CROSS_CLUSTER_UNIQUE_DOIS, BIBLIOGRAPHY_FLOOR_HARD, FULLTEXT_RATE_OVERALL, PAPER_COUNT: computed over all 11 manifest clusters, but DOIs of clusters 04-11 were counted from their files and not re-verified here; these aggregate verdicts are provisional.",
+      "CONTRADICTION_QUERIES_EXECUTED for cluster_01 and cluster_02 used the latest search_state versions (35f3c31e, 85ce7f40) rather than the older versions pinned in manifest v3 (4da04f4c, e25b965b); under the pinned c01 version only 5/7 topics would be covered.",
+      "SATURATION_LOGGED evaluated as two consecutive >=100-record windows below 2% at termination (criterion '<2% new unique in last 100'); mid-run sub-2% stretches (notably in cluster_03's per_100_window_curve) are reported but not counted as firing.",
+      "Supplementary FM_CHECKLIST_COVERAGE uses a regex to detect pretraining/foundation-model benefit claims; its counts (46/54/35 claim findings) are approximate and may include false positives."
+    ],
+    "notes": "Gate = fail (not FAIL_REQUIRES_USER_SIGNOFF: the bibliography floor passes on 2039 unique DOIs across all 11 clusters, provisional). Failing checks: SOURCE_PROVENANCE per-finding fails (c01 5, c02 13, c03 5 = 23/930; 22 are fulltext findings whose sentence is in the paper's abstract, 1 abstract_only sentence not verbatim); SATURATION_LOGGED fails in all three (sanity-cap exits; mid-run sub-2% stretches reported, criterion not met at termination); REPLICATION_UNKNOWN_CEILING fails in c02 (0.822); DOI_TITLE_CROSSCHECK passes in all three (86 sampled; c03's one-word title 'TopographyNET' matches CrossRef exactly and is recorded as pass_exact_title_match). All other skill checks pass: DOI_RESOLVES 755/755 at doi.org; FULLTEXT_HONEST/v2 491/491 (465 findings re-fetched from their routes; 26 findings on proxy-blocked hosts evaluated against 20 distinct stored fulltext_artifact_vid documents); compliance rates 0.984/0.957/0.984. Non-gate issues: manifest v3 search_state pointers for cluster_01 (4da04f4c) and cluster_02 (e25b965b) are older than the latest versions (35f3c31e, 85ce7f40) that carry the round-3 contradiction queries; cluster_01 papers_reviewed_count 312 vs 310 unique finding DOIs; 10.48550/arxiv.2501.09700 (c01 finding 107) has an OpenAlex record titled 'Notice of Removal' and its 99.44% figure comes from the OpenAlex abstract while the arXiv abstract reads 97.93%; c02 finding 215 effect sentences come from a later arXiv version than its v1 route. 61 fulltext claim sentences are not verbatim-located after normalisation (59 have >=64% shingle coverage; 2 are encoding artefacts). Independence: this validator did not produce or modify any cluster_01-03 evidence. The artifact store records only the pipeline's root session for all artifacts (no per-agent producer field); per earlier records this root session also hosted other agents' work on clusters 10/11, not on clusters 01-03."
+  },
+  "Final check B": {
+    "status": "completed",
+    "gate": "fail",
+    "report": "88aa29b6-69ce-4e97-87b5-1e01b9937773",
+    "failures": [
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_04",
+        "detail": "5 of 241 findings fail",
+        "items": [
+          {
+            "finding_index": 88,
+            "doi": "10.48550/arxiv.2606.08594",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw"
+            ]
+          },
+          {
+            "finding_index": 134,
+            "doi": "10.48550/arxiv.2503.04156",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence not found in re-retrieved document under any of 5 renderings",
+            "route": "https://arxiv.org/pdf/2503.04156",
+            "doc_kind": "pdf",
+            "coverage": 0.772,
+            "sentence_unmatched_tail": "922witha1seconddecisionwindow",
+            "doc_at_divergence": "7922witha1seconddecisionwindowrelativetothebaselinemodelssincalignnets"
+          },
+          {
+            "finding_index": 149,
+            "doi": "10.48550/arxiv.2501.04359",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 150,
+            "doi": "10.48550/arxiv.2504.00336",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence not found in re-retrieved document under any of 5 renderings",
+            "route": "https://arxiv.org/html/2504.00336v1",
+            "doc_kind": "html",
+            "coverage": 0.732,
+            "sentence_unmatched_tail": "223andtheselfreportedperformanceofcomputingalgorithms",
+            "doc_at_divergence": "122andtheselfreportedperformanceofcomputingalgorithmstocomprehensively"
+          },
+          {
+            "finding_index": 184,
+            "doi": "10.48550/arxiv.2605.18897",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          }
+        ]
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_04",
+        "detail": "0.8548 > 0.70 (labels counted as unknown: ['single-study']; histogram {'single-study': 206, 'disputed': 10, 'replicated': 4, 'independently_replicated': 5, 'contested': 16})"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_04",
+        "detail": "criterion '<2% new unique in last 100' not met at exit; actor fired=false; manifest terminated_on=sanity_cap; mechanical: {'passes_logged': 108, 'passes_ge100_records': 77, 'min_rate_ge100': 0.04, 'max_consecutive_lt2pct_all_passes': 2, 'max_consecutive_lt2pct_ge100': 0, 'actor_fired': False}"
+      },
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_05",
+        "detail": "11 of 249 findings fail",
+        "items": [
+          {
+            "finding_index": 0,
+            "doi": "10.48550/arXiv.2606.06647",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw"
+            ]
+          },
+          {
+            "finding_index": 16,
+            "doi": "10.48550/arXiv.2506.09110",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 49,
+            "doi": "10.48550/arXiv.2410.19779",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 72,
+            "doi": "10.48550/arXiv.2608.24727",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: alttext,annotation"
+            ]
+          },
+          {
+            "finding_index": 141,
+            "doi": "10.48550/arXiv.2609.12218",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 151,
+            "doi": "10.48550/arXiv.2604.16926",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence not found in re-retrieved document under any of 5 renderings",
+            "route": "https://arxiv.org/html/2604.16926",
+            "doc_kind": "html",
+            "coverage": 0.829,
+            "sentence_unmatched_tail": "",
+            "doc_at_divergence": "tributionandextrememodalityshiftsegeareegourresultsshowthattheevaluate"
+          },
+          {
+            "finding_index": 155,
+            "doi": "10.48550/arXiv.2507.11783",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence not found in re-retrieved document under any of 5 renderings",
+            "route": "https://arxiv.org/html/2507.11783",
+            "doc_kind": "html",
+            "coverage": 0.718,
+            "sentence_unmatched_tail": "asignificantperformancevariationacrossmodels",
+            "doc_at_divergence": "significantperformancevariationacrossmodelsthesecomparisonsalsosuggest"
+          },
+          {
+            "finding_index": 174,
+            "doi": "10.48550/arXiv.2503.10362",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 201,
+            "doi": "10.48550/arXiv.2507.21037",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 204,
+            "doi": "10.48550/arXiv.2610.20349",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          },
+          {
+            "finding_index": 207,
+            "doi": "10.48550/arXiv.2609.18891",
+            "text_access": "fulltext",
+            "reason": "claim_source_sentence is in the abstract (fulltext finding must come from body)",
+            "abstract_location": [
+              "paper abstract section: raw,alttext,annotation,glyph,nomath"
+            ]
+          }
+        ]
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_05",
+        "detail": "0.7671 > 0.70 (labels counted as unknown: ['replication_unknown']; histogram {'contested': 22, 'replication_unknown': 191, 'independently_replicated': 34, 'replicated': 2})"
+      },
+      {
+        "check": "FALSE_CONSENSUS_RISKS_IDENTIFIED",
+        "cluster": "cluster_05",
+        "detail": "no evidence_gaps entry framed as a widely stated claim with thin/absent primary evidence (22 entries scanned); random-init-control gaps (entries 0,5,9,12,18) describe missing controls but are not framed as false-consensus risks"
+      },
+      {
+        "check": "CONTRADICTION_QUERIES_EXECUTED",
+        "cluster": "cluster_05",
+        "detail": "{\"scope_topics\": 9, \"topics_with_contradiction_query_in_dedicated_log\": 4, \"queries\": 20, \"queries_failed_openalex_429\": 4, \"uncovered_topics\": [\"REVE, LUNA, EEGDINO, ZUNA, CodeBrain, Uni-NTFM, NOMAD-EEG (arXiv 2610.35246)\", \"Guetschel et al. on masking geometry and JEPA collapse (arXiv 2609.33487)\", \"NeurIPS 2026 EEG papers: DEFT (arXiv 2610.14497), MAGE (arXiv 2611.09928), multi-teacher distillation pretraining (arXiv 2603.04478), CORTEG (arXiv 2605.10337), MindAlign (arXiv 2605.24523)\", \"fine-tuning and parameter-efficient fine-tuning (LoRA, adapters, linear probing) of EEG foundation models\", \"released weights, code and licences for EEG foundation models\"], \"note\": \"passes_completed contains contradiction-style queries only for the 4 logged topics plus an 'EEG AND model collapse' arXiv query (borderline for the Guetschel/JEPA-collapse topic) and 'EEG foundation model reproducibility open weights' (not a challenge query). No challenge query found for REVE/LUNA/EEGDINO/ZUNA/CodeBrain/Uni-NTFM/NOMAD-EEG, NeurIPS 2026 papers, PEFT/fine-tuning, or released weights/licences.\"}"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_05",
+        "detail": "criterion '<2% new unique in last 100' not met at exit; actor fired=false; manifest terminated_on=sanity_cap; mechanical: {'windows_logged': 8, 'keyword_rates': [0.03, 0.07, 0.06, 0.04, 0.01, 0.01, 0.06, 0.0526], 'manual_rates': [0.0, 0.0, 0.01, 0.0, 0.01, 0.01, 0.03, 0.0], 'max_consec_lt2pct_keyword': 2, 'max_consec_lt2pct_manual': 6, 'actor_fired': False}"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_06",
+        "detail": "criterion '<2% new unique in last 100' not met at exit; actor fired=false; manifest terminated_on=sanity_cap; mechanical: {'passes_logged': 34, 'passes_ge100_records': 29, 'min_rate_ge100': 0.03, 'max_consecutive_lt2pct_all_passes': 0, 'max_consecutive_lt2pct_ge100': 0, 'actor_fired': False}"
+      }
+    ],
+    "aggregate": {
+      "group_level": {
+        "total_findings": 729,
+        "unique_dois": 642,
+        "fulltext_rate_verified": 0.6159,
+        "COMPLIANCE_RATE": {
+          "rate": 0.9781,
+          "verdict": "pass",
+          "per_cluster": {
+            "cluster_04": 0.9793,
+            "cluster_05": 0.9558,
+            "cluster_06": 1
+          }
+        },
+        "CONFLICT_COUNT": {
+          "value": 68,
+          "verdict": "pass"
+        },
+        "FIGURE_DATA": {
+          "per_cluster": {
+            "cluster_04": 18,
+            "cluster_05": 15,
+            "cluster_06": 18
+          },
+          "verdict": "pass"
+        }
+      },
+      "package_level_file_derived_provisional": {
+        "unique_dois_all_11_clusters": 2039,
+        "sum_per_cluster": 2720,
+        "per_cluster_unique_dois": {
+          "cluster_01": 310,
+          "cluster_02": 304,
+          "cluster_03": 236,
+          "cluster_04": 241,
+          "cluster_05": 241,
+          "cluster_06": 239,
+          "cluster_07": 240,
+          "cluster_08": 237,
+          "cluster_09": 240,
+          "cluster_10": 200,
+          "cluster_11": 232
+        },
+        "PAPER_COUNT": {
+          "value": 2039,
+          "target": 1000,
+          "verdict": "pass"
+        },
+        "CROSS_CLUSTER_UNIQUE_DOIS": {
+          "value": 2039,
+          "threshold": 800,
+          "verdict": "pass"
+        },
+        "BIBLIOGRAPHY_FLOOR_HARD": {
+          "value": 2039,
+          "floor": 1000,
+          "verdict": "pass"
+        },
+        "FULLTEXT_RATE_OVERALL_declared": {
+          "value": 0.7166,
+          "verdict": "pass",
+          "note": "declared text_access across all 11 files; verified only for this group (0.6159)"
+        },
+        "SHAPE_NOT_UNIFORM": {
+          "counts": {
+            "cluster_01": 310,
+            "cluster_02": 304,
+            "cluster_03": 236,
+            "cluster_04": 241,
+            "cluster_05": 237,
+            "cluster_06": 239,
+            "cluster_07": 240,
+            "cluster_08": 237,
+            "cluster_09": 240,
+            "cluster_10": 200,
+            "cluster_11": 232
+          },
+          "range": [
+            200,
+            310
+          ],
+          "verdict": "pass",
+          "note": "8 of 11 clusters lie within 232-241 (sanity-cap at ~2x floor); this group 239-241 is uniform within +/-5 on its own"
+        },
+        "note": "Computed from DOI sets in the manifest-listed evidence files; DOIs outside clusters 04-06 were not re-resolved here; DOI-level dedup only (preprint/published pairs counted twice, e.g. cluster_05 same_work_as=10)."
+      }
+    },
+    "supp": {
+      "cluster_04": {
+        "effect_size_traceability": {
+          "findings_with_effect_size": 198,
+          "own": 190,
+          "supporting": 0,
+          "derivation": 0,
+          "no_numeric_tokens": 6,
+          "untraced": 2,
+          "untraced_cases": [
+            {
+              "finding_index": 73,
+              "doi": "10.1038/s41746-024-01416-x",
+              "missing_numbers": [
+                "15"
+              ],
+              "effect_size": "up to 50% MCC improvement from data scaling and up to 15% from model scaling; largest model (21m parameters) MCC 0.764, r 0.824, AUC 0.982"
+            },
+            {
+              "finding_index": 88,
+              "doi": "10.48550/arxiv.2606.08594",
+              "missing_numbers": [
+                "9"
+              ],
+              "effect_size": "0.547 denoised vs 0.612 noisy baseline accuracy (CSP+LDA, 9 subjects)"
+            }
+          ],
+          "raw_all_digit_tokens_counts": {
+            "own": 193,
+            "no_numbers": 3,
+            "untraced": 2
+          }
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 40,
+          "with_all_five_verdicts": 37,
+          "missing": [
+            {
+              "idx": 99,
+              "doi": "10.48550/arxiv.2609.35456",
+              "has_record": false,
+              "items_with_valid_verdict": [],
+              "claim": "An automated architecture search produced a model reaching 64.16% average test balanced accuracy against 63.87% for the strongest pretrained baseline, a margin "
+            },
+            {
+              "idx": 201,
+              "doi": "10.1038/s41598-025-29587-x",
+              "has_record": false,
+              "items_with_valid_verdict": [],
+              "claim": "A noise-substitution analysis of EEG-to-text decoders finds that scores are preserved when EEG input is replaced by noise under teacher forcing, so the reported"
+            },
+            {
+              "idx": 236,
+              "doi": "10.1109/access.2024.3493140",
+              "has_record": false,
+              "items_with_valid_verdict": [],
+              "claim": "A hybrid transformer framework for major depressive disorder reports 99.92% accuracy, 99.90% sensitivity, 99.95% specificity and 99.97% precision on a clinical "
+            }
+          ]
+        },
+        "replication_status_histogram": {
+          "single-study": 206,
+          "disputed": 10,
+          "replicated": 4,
+          "independently_replicated": 5,
+          "contested": 16
+        }
+      },
+      "cluster_05": {
+        "effect_size_traceability": {
+          "findings_with_effect_size": 226,
+          "own": 126,
+          "supporting": 84,
+          "derivation": 0,
+          "no_numeric_tokens": 13,
+          "untraced": 3,
+          "untraced_cases": [
+            {
+              "finding_index": 30,
+              "doi": "10.1109/jbhi.2026.3757727",
+              "missing_numbers": [
+                "10",
+                "6"
+              ],
+              "effect_size": "memory usage reduced by up to 10x and inference latency by 6x compared to full self-attention"
+            },
+            {
+              "finding_index": 48,
+              "doi": "10.48550/arXiv.2302.14367",
+              "missing_numbers": [
+                "0.58",
+                "0.6",
+                "0.74"
+              ],
+              "effect_size": "BrainBERT (STFT) fine-tuned Task Avg AUC 0.83 vs random-init 0.60 (gain 0.23); BrainBERT (superlet) fine-tuned Task Avg AUC 0.74 vs random-init 0.58"
+            },
+            {
+              "finding_index": 208,
+              "doi": "10.48550/arXiv.2309.07147",
+              "missing_numbers": [
+                "100"
+              ],
+              "effect_size": "KUL 90.3% \u00b1 7.29 (1 s), 93.3% (2 s), 94.8% (5 s); DTU 79.6% \u00b1 6.76 (1 s); ~100x fewer trainable parameters"
+            }
+          ],
+          "raw_all_digit_tokens_counts": {
+            "own": 127,
+            "supporting": 79,
+            "no_numbers": 11,
+            "untraced": 9
+          }
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 159,
+          "with_all_five_verdicts": 159,
+          "missing": []
+        },
+        "replication_status_histogram": {
+          "contested": 22,
+          "replication_unknown": 191,
+          "independently_replicated": 34,
+          "replicated": 2
+        }
+      },
+      "cluster_06": {
+        "effect_size_traceability": {
+          "findings_with_effect_size": 215,
+          "own": 203,
+          "supporting": 0,
+          "derivation": 1,
+          "no_numeric_tokens": 4,
+          "untraced": 7,
+          "untraced_cases": [
+            {
+              "finding_index": 25,
+              "doi": "10.48550/arxiv.2602.23605",
+              "missing_numbers": [
+                "50"
+              ],
+              "effect_size": "Mixed apnea F1 78.2 / balanced accuracy 81.8 and obstructive apnea F1 79.7 / 77.1 versus 33.4/48.3 and 15.6/51.4 for a general multimodal LLM; ~0.90 AUC with 50 labels per class"
+            },
+            {
+              "finding_index": 54,
+              "doi": "10.1111/epi.16967",
+              "missing_numbers": [
+                "0.642",
+                "0.752",
+                "0.995"
+              ],
+              "effect_size": "AUC-ROC 0.642-0.995 by seizure type; 0.752 for the pooled ACC+BVP fusion"
+            },
+            {
+              "finding_index": 107,
+              "doi": "10.1111/epi.18547",
+              "missing_numbers": [
+                "0.68",
+                "0.69",
+                "0.7"
+              ],
+              "effect_size": "crowd weighted accuracy 0.70 (0.69-0.70) vs expert 0.68 (0.68-0.70); mean expert agreement with consensus 68.2% (95% CI 65.5-70.8%)"
+            },
+            {
+              "finding_index": 127,
+              "doi": "10.1002/epi.70082",
+              "missing_numbers": [
+                "0",
+                "0.077"
+              ],
+              "effect_size": "16/16 FBTCS/GTCS detected while the device was worn and functioning; 0 of 510 focal seizures detected; 29 false alarms = 0.077/24 h"
+            },
+            {
+              "finding_index": 145,
+              "doi": "10.48550/arxiv.2609.33487",
+              "missing_numbers": [
+                "2"
+              ],
+              "effect_size": "29 configurations x 2 frameworks = 58 checkpoints; 11 MAE and 9 JEPA configurations statistically indistinguishable from the best"
+            },
+            {
+              "finding_index": 208,
+              "doi": "10.3389/fnins.2023.1184990",
+              "missing_numbers": [
+                "4",
+                "9"
+              ],
+              "effect_size": "Weighted average 93.5% reduction in false alarm rate; 4 of 9 seizures missed"
+            },
+            {
+              "finding_index": 212,
+              "doi": "10.1038/s41598-024-64802-1",
+              "missing_numbers": [
+                "0",
+                "17"
+              ],
+              "effect_size": "FPR/h decreased in 17/24 patients (70.8%); 12/24 (50.0%) vs 13/24 (54.2%) patients with SS > 0"
+            }
+          ],
+          "raw_all_digit_tokens_counts": {
+            "own": 203,
+            "untraced": 8,
+            "no_numbers": 3,
+            "derivation": 1
+          }
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "fm_benefit_claim_findings": 48,
+          "with_all_five_verdicts": 48,
+          "missing": []
+        },
+        "replication_status_histogram": {
+          "replication_unknown": 161,
+          "independently_replicated": 40,
+          "contested": 38
+        }
+      },
+      "method": {
+        "effect_size": "numbers extracted from effect_size (digits glued to a preceding letter or followed by a capital, e.g. F1, BCIC2020, 2A, are treated as identifiers and excluded; raw all-digit counts also given); thousands separators removed; numeric equality by value. own = effect_size_source_sentence or claim_source_sentence; supporting = effect_size_source_sentences / effect_size_supporting_sentences (no effect_size_table_source fields exist); derivation = effect_size_derivation whose stated transformation (middle-dot decimal) makes the verbatim inputs match.",
+        "FM_CHECKLIST_COVERAGE": "lexical detection: (pre-train|self-supervis|foundation model|SSL|masked modelling|contrastive pre/learning) AND a benefit word in claim/claim_source_sentence/effect_size_source_sentence; covered = a checklist record for the DOI (c04 foundation_model_scrutiny[], c05 paper_records[].fm_scrutiny_checklist keyed by its doi field, c06 paper_coding[].fm_scrutiny_checklist) with all five items carrying reported|not_reported|contradicted. Counts are provisional (lexical)."
+      }
+    },
+    "dev": [
+      "Independence: the three evidence artifacts share root_frame_id with this validator session (pipeline root tree; 2160 artifacts share it); the producing sub-frame is not determinable from metadata. No memory/scratchpad used for verdicts.",
+      "DOI_TITLE_CROSSCHECK: 32 of 74 sampled DOIs (c04 7, c05 20, c06 5) have no CrossRef record (DataCite-registered); DataCite titles substituted for CrossRef.",
+      "Fulltext sources: 15 of 449 fulltext documents read from stored fulltext_artifact_vid artifacts (route hosts unreachable); 4 bioRxiv PDFs obtained via fetch_article_fulltext/Unpaywall after the direct route returned HTTP 429; remaining 430 re-retrieved from the recorded routes.",
+      "Matching method: alphanumeric-only case-folded substring after NFKC and repeated HTML-entity decoding; arXiv HTML tested under 5 math renderings (26 fulltext sentences matched only under a math variant).",
+      "SOURCE_PROVENANCE for fulltext findings additionally requires the sentence to be located in the re-retrieved document and treats the paper's own abstract section as 'abstract'; skill-literal 'not in abstract' counts reported alongside.",
+      "HAS_CITE_KEY reported as not_applicable for all 729 findings (no cite_key field present; skill assigns cite_key in Phase 5); strict reading would fail 729/729.",
+      "Package-level checks (PAPER_COUNT, CROSS_CLUSTER_UNIQUE_DOIS, BIBLIOGRAPHY_FLOOR_HARD, SHAPE_NOT_UNIFORM, FULLTEXT_RATE_OVERALL) use DOI sets/text_access read from the 8 out-of-group manifest evidence files without re-verification: provisional.",
+      "FALSE_CONSENSUS_RISKS_IDENTIFIED and FM_CHECKLIST_COVERAGE claim detection are lexical (regex); FM coverage counts are provisional. c04 contradiction-query topic keys were mapped to scope topics by this validator.",
+      "DOI_RESOLVES used the amended doi.org Handle route; Europe PMC hit counts (literal skill route) reported but not used for the verdict."
+    ],
+    "notes": "Independence: the three evidence artifacts carry root_frame_id equal to this validator's session frame (2160 artifacts share that root, i.e. the pipeline's root session tree); the producing sub-frame cannot be distinguished from metadata. Per instructions no memory or scratchpad was used; every verdict rests on retrievals made in this run. Retrieval: 642/642 DOIs Handle responseCode 1; abstracts from Europe PMC core (297 hits), arXiv API (263/263 arXiv DOIs), OpenAlex (592 abstracts), Semantic Scholar (declared-source cases); 449 fulltext docs = 430 re-retrieved routes (arXiv HTML/PDF, Europe PMC JATS, NCBI efetch), 15 stored artifacts for unreachable hosts (medRxiv, IEEE, IOP, Lirias, BEEI, FreiDok, nature.com, jogbeditorial), 4 bioRxiv PDFs via fetch_article_fulltext (direct route HTTP 429). Matching: case-folded alphanumeric-only comparison after NFKC and repeated HTML-entity decoding; arXiv HTML tested under 5 renderings (raw get_text, alttext, TeX annotation, MathML glyphs, math removed) because formulas appear twice in raw text; 26 fulltext sentences were found only under a math variant. SOURCE_PROVENANCE (fulltext) = sentence located in the re-retrieved document AND absent from every abstract (external abstracts plus the paper's own abstract section); skill-literal 'not in abstract' counts reported alongside. 12 fulltext findings fail because their sentence is in the paper's abstract section (it differs from the arXiv API abstract); 4 fail because the sentence is not in the document (c04#150 22.3 vs 12.2 in v1 HTML; c04#134 digit mismatch vs PDF text; c05#151 and c05#155 wording differs). All 280 abstract_only findings verified against a live abstract (7 only in a non-declared source; 97 c06 findings declare no abstract source; c06#51 sentence carries a double-escaped '&amp;amp;lt;'). Gate: fail (not FAIL_REQUIRES_USER_SIGNOFF: package-level unique DOIs 2039 >= 1000, file-derived). Failing checks: SOURCE_PROVENANCE (c04 5, c05 11), REPLICATION_UNKNOWN_CEILING (c04 0.855 with 'single-study'=unknown; c05 0.767), SATURATION_LOGGED (all three; documented sanity-cap exits, not converted), CONTRADICTION_QUERIES_EXECUTED (c05 4/9 topics), FALSE_CONSENSUS_RISKS_IDENTIFIED (c05). Per-finding compliance 0.978 (c04 0.979, c05 0.956, c06 1.000). Other observations: manifest lists cluster_05 papers_with_findings_after_2V_round3=237 but the file has papers_reviewed_count=241 and 241 unique DOIs (10 findings flagged same_work_as); EEGPT 10.52202/079017-1239 is present in cluster_05 as an abstract_only finding (Semantic Scholar abstract verified) although the manifest records it as dropped from cluster_04; 44 fulltext findings use an arXiv preprint route for a published DOI (c04 18, c05 18, c06 8); DOI_TITLE_CROSSCHECK used DataCite titles for 32/74 sampled DOIs that have no CrossRef record. Per-finding verdict table: phase2V_round3_findings_B.csv version ada95ced-2929-4fbe-8e8a-08e423131229. Clarification (c06#51, 10.1001/jamaneurol.2023.1645): an earlier diagnostic using single-pass entity decoding showed no containment (LCS 0.74); after repeated HTML-entity decoding ('&amp;amp;lt;' -> '<') the claim_source_sentence is fully contained in both the Europe PMC and OpenAlex abstracts, so its SOURCE_PROVENANCE pass stands."
+  },
+  "Final check C": {
+    "status": "completed",
+    "gate": "fail",
+    "report": "ca92ded3-5634-4a79-8cbf-a5246eb6dab2",
+    "failures": [
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_07",
+        "detail": "not fired; terminated on sanity_cap (frame_budget_reached); 0 mid-stream consecutive sub-2% pass pairs (>=100 records each) were followed by productive passes; documented sanity-cap exit"
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_07",
+        "detail": "224/240 = 0.933 > 0.70 (labels counted as unknown: ['single-study']); histogram {'single-study': 224, 'contested': 12, 'disputed': 2, 'replicated': 2}"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_08",
+        "detail": "not fired; terminated on sanity_cap (frame_budget_reached); 5 mid-stream consecutive sub-2% pass pairs (>=100 records each) were followed by productive passes; documented sanity-cap exit"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_09",
+        "detail": "not fired; terminated on sanity_cap (frame_budget_reached); 1 mid-stream consecutive sub-2% pass pairs (>=100 records each) were followed by productive passes; documented sanity-cap exit"
+      }
+    ],
+    "aggregate": {
+      "scope_note": "PAPER_COUNT, CROSS_CLUSTER_UNIQUE_DOIS, BIBLIOGRAPHY_FLOOR_HARD, SHAPE_NOT_UNIFORM and FULLTEXT_RATE_OVERALL computed over all 11 manifest-v3 evidence artifacts; DOIs and text_access of clusters outside group C were read from their artifacts but NOT re-verified here (provisional for those clusters).",
+      "unique_finding_dois_all_clusters": 2039,
+      "unique_finding_dois_group_C": 671,
+      "group_C_dois_resolved_doi_org": 671,
+      "PAPER_COUNT": {
+        "verdict": "pass",
+        "unique": 2039,
+        "target": 1000
+      },
+      "CROSS_CLUSTER_UNIQUE_DOIS": {
+        "verdict": "pass",
+        "unique": 2039,
+        "threshold_80pct_of_target": 800
+      },
+      "BIBLIOGRAPHY_FLOOR_HARD": {
+        "verdict": "pass",
+        "unique": 2039,
+        "total_bibliography_target": 1000,
+        "hard_floor": true
+      },
+      "SHAPE_NOT_UNIFORM": {
+        "verdict": "pass",
+        "per_cluster_unique_dois": {
+          "cluster_01": 310,
+          "cluster_02": 304,
+          "cluster_03": 236,
+          "cluster_04": 241,
+          "cluster_05": 241,
+          "cluster_06": 239,
+          "cluster_07": 240,
+          "cluster_08": 237,
+          "cluster_09": 240,
+          "cluster_10": 200,
+          "cluster_11": 232
+        },
+        "range": [
+          200,
+          310
+        ],
+        "observation": "group C clusters alone (240/237/240) and 6 of 11 clusters lie within 236-241, reflecting the shared 240-paper sanity cap"
+      },
+      "FULLTEXT_RATE_OVERALL": {
+        "verdict": "pass",
+        "claimed_all_clusters_findings": 0.7166,
+        "claimed_all_clusters_papers": 0.6805,
+        "verified_group_C": 0.8508
+      },
+      "CONFLICT_COUNT": {
+        "verdict": "pass",
+        "per_cluster": {
+          "cluster_07": 23,
+          "cluster_08": 22,
+          "cluster_09": 24
+        }
+      },
+      "FIGURE_DATA": {
+        "verdict": "pass",
+        "per_cluster": {
+          "cluster_07": 20,
+          "cluster_08": 8,
+          "cluster_09": 17
+        },
+        "rule": ">=2 per cluster"
+      },
+      "COMPLIANCE_RATE": {
+        "verdict": "pass",
+        "rate": 1,
+        "passing": 717,
+        "of": 717
+      }
+    },
+    "supp": {
+      "cluster_07": {
+        "effect_size_traceability": {
+          "counts": {
+            "own": 143,
+            "no_numbers": 25,
+            "no_effect_size": 12,
+            "supporting": 58,
+            "untraced": 2
+          },
+          "definition": "numbers \\d+(,\\d{3})*(\\.\\d+)? compared by value; own = effect_size_source_sentence(s) + claim_source_sentence; supporting = effect_size_supporting_sentences / effect_size_table_source; derivation = effect_size_derivation whose formula inputs occur verbatim in own/supporting text",
+          "untraced": [
+            {
+              "index": 27,
+              "doi": "10.1109/cvpr52734.2025.02223",
+              "effect_size": "12 subjects, 72 categories of 3D objects; 2-way top-1 and 10-way top-3 metrics",
+              "numbers_not_found_in_sources": [
+                "1"
+              ],
+              "note": "metric labels (top-1/top-3, 2-way/10-way) not in source sentence"
+            },
+            {
+              "index": 222,
+              "doi": "10.3389/fnins.2018.00423",
+              "effect_size": "VT2 38.3%, VT3 26.3% (chance 12.5%); 2 of 12 patients >= 80%",
+              "numbers_not_found_in_sources": [
+                "2",
+                "12"
+              ],
+              "note": "'2 of 12 patients >= 80%' not in source sentence"
+            }
+          ]
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "strict_terms": {
+            "findings_with_fm_benefit_terms": 37,
+            "carrying_all_five_verdicts": 35,
+            "n_missing": 2,
+            "missing": [
+              {
+                "index": 155,
+                "doi": "10.1109/icassp49660.2025.10890059",
+                "fields": [
+                  "claim"
+                ],
+                "checklist_record_found": false,
+                "claim": "A latent-diffusion EEG-to-image pipeline claims to beat prior state-of-the-art generators on the popular benchmarks while removing their pretraining, captioning and heavy preprocessing stages, and rel"
+              },
+              {
+                "index": 169,
+                "doi": "10.1136/bmjopen-2025-110321",
+                "fields": [
+                  "claim"
+                ],
+                "checklist_record_found": false,
+                "claim": "A registered multicentre randomised trial of a vibrotactile-enhanced brain-controlled soft robotic glove will decode motor imagery online with a lightweight convolutional network pretrained on a publi"
+              }
+            ]
+          },
+          "broad_terms_incl_finetuning_contrastive": {
+            "findings_with_fm_benefit_terms": 40,
+            "carrying_all_five_verdicts": 37,
+            "missing": [
+              {
+                "index": 77,
+                "doi": "10.48550/arxiv.2502.10994"
+              },
+              {
+                "index": 155,
+                "doi": "10.1109/icassp49660.2025.10890059"
+              },
+              {
+                "index": 169,
+                "doi": "10.1136/bmjopen-2025-110321"
+              }
+            ]
+          },
+          "checklist_items": [
+            "random_init_control",
+            "subject_identity_confound",
+            "split_protocol_match",
+            "baseline_artifact_availability",
+            "release_status"
+          ],
+          "rule": "finding counted when claim / claim_source_sentence / effect_size sentence(s) contain an FM/pretraining/SSL term together with a benefit term; covered when the cluster checklist store has a record for the DOI with all five items in {reported,not_reported,contradicted}"
+        },
+        "replication_status_histogram": {
+          "single-study": 224,
+          "contested": 12,
+          "disputed": 2,
+          "replicated": 2
+        },
+        "diagnostics": {
+          "claim_sentence_located_in_retrieved_fulltext": {
+            "exact_canonical": 121,
+            "fuzzy": 13
+          },
+          "stored_abstract_text_vs_declared_source": {
+            "exact_canonical": 104,
+            "fuzzy": 1,
+            "none": 1,
+            "source_unreachable": 1
+          },
+          "search_failure_dois_also_in_findings_all_resolved": []
+        }
+      },
+      "cluster_08": {
+        "effect_size_traceability": {
+          "counts": {
+            "own_run_together_table_text": 2,
+            "own": 207,
+            "supporting": 11,
+            "untraced": 2,
+            "no_numbers": 9,
+            "no_effect_size": 6
+          },
+          "definition": "numbers \\d+(,\\d{3})*(\\.\\d+)? compared by value; own = effect_size_source_sentence(s) + claim_source_sentence; supporting = effect_size_supporting_sentences / effect_size_table_source; derivation = effect_size_derivation whose formula inputs occur verbatim in own/supporting text",
+          "untraced": [
+            {
+              "index": 32,
+              "doi": "10.3389/fninf.2021.777977",
+              "effect_size": "accuracy 99.25% \u00b1 0.25 (CNN-LSTM 2, ReLU, z-score+L2 normalization)",
+              "numbers_not_found_in_sources": [
+                "2"
+              ],
+              "note": "model label 'CNN-LSTM 2'"
+            },
+            {
+              "index": 79,
+              "doi": "10.48550/arxiv.2408.07822",
+              "effect_size": "GPT-4 achieved 85.7% overall accuracy.",
+              "numbers_not_found_in_sources": [
+                "4"
+              ],
+              "note": "model name 'GPT-4' (source writes 'GPT4')"
+            }
+          ]
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "strict_terms": {
+            "findings_with_fm_benefit_terms": 37,
+            "carrying_all_five_verdicts": 36,
+            "n_missing": 1,
+            "missing": [
+              {
+                "index": 22,
+                "doi": "10.3390/brainsci12101416",
+                "fields": [
+                  "claim"
+                ],
+                "checklist_record_found": false,
+                "claim": "Within-subject and across-subject self-supervised CNN(+LSTM) models can predict the brain rate (an index of cognitive activation) from EEG spatio-temporal spectral maps with low error, and adding the "
+              }
+            ]
+          },
+          "broad_terms_incl_finetuning_contrastive": {
+            "findings_with_fm_benefit_terms": 44,
+            "carrying_all_five_verdicts": 40,
+            "missing": [
+              {
+                "index": 22,
+                "doi": "10.3390/brainsci12101416"
+              },
+              {
+                "index": 123,
+                "doi": "10.3390/s22093248"
+              },
+              {
+                "index": 171,
+                "doi": "10.48550/arxiv.2402.14213"
+              },
+              {
+                "index": 205,
+                "doi": "10.48550/arxiv.2601.07858"
+              }
+            ]
+          },
+          "checklist_items": [
+            "random_init_control",
+            "subject_identity_confound",
+            "split_protocol_match",
+            "baseline_artifact_availability",
+            "release_status"
+          ],
+          "rule": "finding counted when claim / claim_source_sentence / effect_size sentence(s) contain an FM/pretraining/SSL term together with a benefit term; covered when the cluster checklist store has a record for the DOI with all five items in {reported,not_reported,contradicted}"
+        },
+        "replication_status_histogram": {
+          "independently_replicated": 27,
+          "contested": 45,
+          "replication_unknown": 165
+        },
+        "diagnostics": {
+          "claim_sentence_located_in_retrieved_fulltext": {
+            "exact_canonical": 236,
+            "fuzzy": 1
+          },
+          "stored_abstract_text_vs_declared_source": {
+            "exact_canonical": 1
+          },
+          "search_failure_dois_also_in_findings_all_resolved": [
+            "10.1007/s11571-021-09751-5",
+            "10.1038/s43856-026-01867-1",
+            "10.48550/arxiv.1902.01799",
+            "10.48550/arxiv.2104.08337",
+            "10.48550/arxiv.2512.13736",
+            "10.48550/arxiv.2607.04139"
+          ],
+          "figure_csv_a939aef7_dois_not_in_findings": [
+            "10.1016/j.ins.2022.12.088",
+            "10.1145/3857993"
+          ]
+        }
+      },
+      "cluster_09": {
+        "effect_size_traceability": {
+          "counts": {
+            "own": 143,
+            "supporting": 75,
+            "no_effect_size": 11,
+            "no_numbers": 6,
+            "derivation": 5
+          },
+          "definition": "numbers \\d+(,\\d{3})*(\\.\\d+)? compared by value; own = effect_size_source_sentence(s) + claim_source_sentence; supporting = effect_size_supporting_sentences / effect_size_table_source; derivation = effect_size_derivation whose formula inputs occur verbatim in own/supporting text",
+          "untraced": []
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "strict_terms": {
+            "findings_with_fm_benefit_terms": 39,
+            "carrying_all_five_verdicts": 36,
+            "n_missing": 3,
+            "missing": [
+              {
+                "index": 139,
+                "doi": "10.48550/arxiv.2509.19403",
+                "fields": [
+                  "claim"
+                ],
+                "checklist_record_found": false,
+                "claim": "The proposed dual-stage alignment + self-supervised test-time adaptation algorithm, operating with single-trial updates, outperforms existing TTA methods (AdaBN, Tent, T3A, T-TIME) across five EEG dat"
+              },
+              {
+                "index": 167,
+                "doi": "10.48550/arxiv.2405.19346",
+                "fields": [
+                  "claim"
+                ],
+                "checklist_record_found": false,
+                "claim": "ResTL, a subject-adaptive transfer learning method that calibrates resting-state EEG signals using disentangled task/subject features to adapt a pretrained model to a new target subject, achieves stat"
+              },
+              {
+                "index": 212,
+                "doi": "10.3390/s26113310",
+                "fields": [
+                  "claim",
+                  "claim_source_sentence"
+                ],
+                "checklist_record_found": false,
+                "claim": "A model pre-trained on a large public cohort transferred to recordings from different hardware and gained further from brief session-specific calibration, avoiding lengthy data collection."
+              }
+            ]
+          },
+          "broad_terms_incl_finetuning_contrastive": {
+            "findings_with_fm_benefit_terms": 52,
+            "carrying_all_five_verdicts": 39,
+            "missing": [
+              {
+                "index": 20,
+                "doi": "10.48550/arxiv.2601.07858"
+              },
+              {
+                "index": 131,
+                "doi": "10.1016/j.mex.2026.104125"
+              },
+              {
+                "index": 137,
+                "doi": "10.48550/arxiv.2511.20696"
+              },
+              {
+                "index": 139,
+                "doi": "10.48550/arxiv.2509.19403"
+              },
+              {
+                "index": 143,
+                "doi": "10.48550/arxiv.2506.14120"
+              },
+              {
+                "index": 152,
+                "doi": "10.48550/arxiv.2412.09933"
+              },
+              {
+                "index": 160,
+                "doi": "10.3390/brainsci16020145"
+              },
+              {
+                "index": 167,
+                "doi": "10.48550/arxiv.2405.19346"
+              },
+              {
+                "index": 212,
+                "doi": "10.3390/s26113310"
+              },
+              {
+                "index": 217,
+                "doi": "10.48550/arxiv.2608.08440"
+              },
+              {
+                "index": 219,
+                "doi": "10.48550/arxiv.2511.14110"
+              },
+              {
+                "index": 223,
+                "doi": "10.48550/arxiv.2508.11357"
+              },
+              {
+                "index": 234,
+                "doi": "10.1109/tnsre.2021.3098968"
+              }
+            ]
+          },
+          "checklist_items": [
+            "random_init_control",
+            "subject_identity_confound",
+            "split_protocol_match",
+            "baseline_artifact_availability",
+            "release_status"
+          ],
+          "rule": "finding counted when claim / claim_source_sentence / effect_size sentence(s) contain an FM/pretraining/SSL term together with a benefit term; covered when the cluster checklist store has a record for the DOI with all five items in {reported,not_reported,contradicted}"
+        },
+        "replication_status_histogram": {
+          "replication_unknown": 168,
+          "contested": 25,
+          "independently_replicated": 47
+        },
+        "diagnostics": {
+          "claim_sentence_located_in_retrieved_fulltext": {
+            "fuzzy": 95,
+            "exact_canonical": 143,
+            "none": 1
+          },
+          "stored_abstract_text_vs_declared_source": {},
+          "search_failure_dois_also_in_findings_all_resolved": [
+            "10.1088/1741-2552/addd49",
+            "10.1109/embc58623.2025.11253543",
+            "10.1145/3767308.3835689"
+          ],
+          "near_match_only": {
+            "index": 58,
+            "doi": "10.48550/arxiv.2608.24727",
+            "coverage": 0.878,
+            "note": "heading-prefixed sentence with LaTeX-rendered numbers; not a gate check"
+          }
+        }
+      }
+    },
+    "dev": [
+      "DOI_TITLE_CROSSCHECK: DataCite used as substitute registry for 28 of 72 sampled DOIs that CrossRef does not hold (arXiv/DataCite DOIs).",
+      "CrossRef not called per paper (skill rate rule): abstracts for SOURCE_PROVENANCE came from Europe PMC, OpenAlex, arXiv API, DataCite, declared abstract sources and in-document abstracts; 6 of 671 DOIs had no API abstract and relied on declared/in-document abstracts.",
+      "Aggregate checks (PAPER_COUNT, CROSS_CLUSTER_UNIQUE_DOIS, BIBLIOGRAPHY_FLOOR_HARD, SHAPE_NOT_UNIFORM, FULLTEXT_RATE_OVERALL) use DOIs and text_access read from the 8 non-group clusters' artifacts without re-verification; these are provisional for those clusters.",
+      "6 fulltext documents on hosts the sandbox cannot reach (lirias, ijcai, iopscience, isca-archive, frontiersin, nature) were validated from their stored fulltext_artifact_vid copies rather than re-fetched; 1 declared abstract source (isca-archive) unreachable, so its finding (fulltext) was checked against its stored PDF artifact abstract region.",
+      "HAS_CITE_KEY recorded as not applicable (field absent; skill assigns it in Phase 5); a literal reading would fail 717/717.",
+      "SOURCE_PROVENANCE uses canonical (case/whitespace/punctuation-insensitive) substring matching rather than raw byte substring.",
+      "Independence caveat: evidence artifacts share this session's root frame id; producing agent not identifiable from metadata."
+    ],
+    "notes": "Gate FAIL (not FAIL_REQUIRES_USER_SIGNOFF: BIBLIOGRAPHY_FLOOR_HARD passes with 2039 unique finding DOIs across 11 clusters, provisional for the 8 clusters outside group C). Failing checks: SATURATION_LOGGED in c07/c08/c09 (criterion never fired at end of stream; frame-budget/sanity-cap exits; mid-stream sub-2% pass pairs exist in c08 (5) and c09 (1) but were followed by productive passes) and REPLICATION_UNKNOWN_CEILING in c07 (224/240 'single-study' = 0.933). c08 (0.696) and c09 (0.700) sit at the 0.70 ceiling. All 8 per-finding checks pass on 717/717 findings: 673 DOIs Handle rc=1; 610 fulltext docs (604 re-fetched + 6 stored artifacts) pass the amended FULLTEXT_HONEST, with byte counts identical to the recorded values and titles matching; SOURCE_PROVENANCE checked against Europe PMC/OpenAlex/arXiv/DataCite abstracts, declared abstract sources and in-document abstracts. HAS_CITE_KEY not applicable (absent; Phase 5); a literal reading would fail all 717. Literal skill Europe PMC DOI rule would give 308/717 hits. Independence: artifacts share this session's root frame id; producing agent not identifiable; no memory used. Supplementary: 4 effect sizes untraced (3 are model/metric labels); FM checklist missing on 2/37 (c07), 1/37 (c08), 3/39 (c09) strict-term findings. Known issue confirmed: c08 CSV a939aef7 still lists 2 dropped DOIs."
+  },
+  "Final check D": {
+    "status": "completed",
+    "gate": "fail",
+    "report": "b8845a96-5af3-43b4-ae6d-c6c543fc9dc7",
+    "failures": [
+      {
+        "check": "SOURCE_PROVENANCE",
+        "cluster": "cluster_10",
+        "detail": "2 findings not passing: [{'idx': 61, 'doi': '10.1111/ejn.15673', 'verdict': 'unverified_document_not_retrieved'}, {'idx': 81, 'doi': '10.1101/2021.07.14.452360', 'verdict': 'unverified_document_not_retrieved'}]"
+      },
+      {
+        "check": "FULLTEXT_HONEST",
+        "cluster": "cluster_10",
+        "detail": "2 findings not passing: [{'idx': 61, 'doi': '10.1111/ejn.15673', 'verdict': 'unverified_retrieval_failed'}, {'idx': 81, 'doi': '10.1101/2021.07.14.452360', 'verdict': 'unverified_retrieval_failed'}]"
+      },
+      {
+        "check": "FULLTEXT_HONEST_v2",
+        "cluster": "cluster_10",
+        "detail": "2 findings not passing: [{'idx': 61, 'doi': '10.1111/ejn.15673', 'verdict': 'unverified_retrieval_failed'}, {'idx': 81, 'doi': '10.1101/2021.07.14.452360', 'verdict': 'unverified_retrieval_failed'}]"
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_10",
+        "detail": "unknown rate 0.815 > 0.70; labels counted ['single-study']; histogram {'replicated': 19, 'single-study': 163, 'disputed': 18}"
+      },
+      {
+        "check": "CONTRADICTION_QUERIES_EXECUTED",
+        "cluster": "cluster_10",
+        "detail": "topics without a contradiction query: ['learned filter and spectral analysis; correspondence with known rhythms and ERP components']"
+      },
+      {
+        "check": "REPLICATION_UNKNOWN_CEILING",
+        "cluster": "cluster_11",
+        "detail": "unknown rate 0.7818 > 0.70; labels counted ['replication_unknown']; histogram {'replication_unknown': 670, 'contested': 48, 'independently_replicated': 139}"
+      },
+      {
+        "check": "SATURATION_LOGGED",
+        "cluster": "cluster_11",
+        "detail": "saturation not fired; exit frame_budget_reached / manifest sanity_cap"
+      }
+    ],
+    "aggregate": {
+      "scope": "all 11 clusters; clusters outside group D contribute declared values only (their DOIs and fulltext were not re-verified here)",
+      "BIBLIOGRAPHY_FLOOR_HARD": {
+        "verdict": "pass",
+        "unique_dois_findings": 2039,
+        "unique_dois_incl_figure_data_and_conflicts": 2044,
+        "target": 1000,
+        "hard_floor": true,
+        "normalisation": "lower-case; doi.org/ and doi: prefixes stripped; arXiv ids (arXiv:ID, 10.48550/arXiv.ID, version suffix) mapped to 10.48550/arxiv.<id>",
+        "sum_of_per_cluster_unique": 2720,
+        "provisional_note": "DOI registration verified here only for cluster_10/11 (428/428 Handle responseCode 1); counts for the other 9 clusters are as declared"
+      },
+      "CROSS_CLUSTER_UNIQUE_DOIS": {
+        "verdict": "pass",
+        "unique_dois": 2039,
+        "threshold": 800
+      },
+      "SHAPE_NOT_UNIFORM": {
+        "verdict": "pass",
+        "papers_reviewed_count": {
+          "cluster_01": 312,
+          "cluster_02": 304,
+          "cluster_03": 236,
+          "cluster_04": 241,
+          "cluster_05": 241,
+          "cluster_06": 239,
+          "cluster_07": 240,
+          "cluster_08": 237,
+          "cluster_09": 240,
+          "cluster_10": 200,
+          "cluster_11": 232
+        },
+        "range": [
+          200,
+          312
+        ],
+        "note": "not uniform within +/-5 across all clusters; 7 of 11 clusters lie within 236-241"
+      },
+      "FULLTEXT_RATE_OVERALL": {
+        "verdict": "pass",
+        "rate_findings": 0.716,
+        "fulltext_findings": 2458,
+        "findings": 3433,
+        "declared_rate_findings_all_clusters": 0.7166,
+        "unique_papers_with_fulltext_finding": 1409,
+        "unique_papers": 2039,
+        "rate_unique_papers": 0.691,
+        "per_cluster": {
+          "cluster_01": {
+            "findings": 318,
+            "unique_finding_dois": 310,
+            "papers_reviewed_count": 312,
+            "fulltext_findings": 168,
+            "fulltext_rate_findings": 0.5283,
+            "papers_with_fulltext_finding": 160,
+            "fulltext_rate_papers": 0.5161
+          },
+          "cluster_02": {
+            "findings": 304,
+            "unique_finding_dois": 304,
+            "papers_reviewed_count": 304,
+            "fulltext_findings": 109,
+            "fulltext_rate_findings": 0.3586,
+            "papers_with_fulltext_finding": 109,
+            "fulltext_rate_papers": 0.3586
+          },
+          "cluster_03": {
+            "findings": 308,
+            "unique_finding_dois": 236,
+            "papers_reviewed_count": 236,
+            "fulltext_findings": 214,
+            "fulltext_rate_findings": 0.6948,
+            "papers_with_fulltext_finding": 152,
+            "fulltext_rate_papers": 0.6441
+          },
+          "cluster_04": {
+            "findings": 241,
+            "unique_finding_dois": 241,
+            "papers_reviewed_count": 241,
+            "fulltext_findings": 130,
+            "fulltext_rate_findings": 0.5394,
+            "papers_with_fulltext_finding": 130,
+            "fulltext_rate_papers": 0.5394
+          },
+          "cluster_05": {
+            "findings": 249,
+            "unique_finding_dois": 241,
+            "papers_reviewed_count": 241,
+            "fulltext_findings": 181,
+            "fulltext_rate_findings": 0.7269,
+            "papers_with_fulltext_finding": 178,
+            "fulltext_rate_papers": 0.7386
+          },
+          "cluster_06": {
+            "findings": 239,
+            "unique_finding_dois": 239,
+            "papers_reviewed_count": 239,
+            "fulltext_findings": 138,
+            "fulltext_rate_findings": 0.5774,
+            "papers_with_fulltext_finding": 138,
+            "fulltext_rate_papers": 0.5774
+          },
+          "cluster_07": {
+            "findings": 240,
+            "unique_finding_dois": 240,
+            "papers_reviewed_count": 240,
+            "fulltext_findings": 134,
+            "fulltext_rate_findings": 0.5583,
+            "papers_with_fulltext_finding": 134,
+            "fulltext_rate_papers": 0.5583
+          },
+          "cluster_08": {
+            "findings": 237,
+            "unique_finding_dois": 237,
+            "papers_reviewed_count": 237,
+            "fulltext_findings": 237,
+            "fulltext_rate_findings": 1,
+            "papers_with_fulltext_finding": 237,
+            "fulltext_rate_papers": 1
+          },
+          "cluster_09": {
+            "findings": 240,
+            "unique_finding_dois": 240,
+            "papers_reviewed_count": 240,
+            "fulltext_findings": 239,
+            "fulltext_rate_findings": 0.9958,
+            "papers_with_fulltext_finding": 239,
+            "fulltext_rate_papers": 0.9958
+          },
+          "cluster_10": {
+            "findings": 200,
+            "unique_finding_dois": 200,
+            "papers_reviewed_count": 200,
+            "fulltext_findings": 164,
+            "fulltext_rate_findings": 0.82,
+            "papers_with_fulltext_finding": 164,
+            "fulltext_rate_papers": 0.82
+          },
+          "cluster_11": {
+            "findings": 857,
+            "unique_finding_dois": 232,
+            "papers_reviewed_count": 232,
+            "fulltext_findings": 746,
+            "fulltext_rate_findings": 0.8705,
+            "papers_with_fulltext_finding": 210,
+            "fulltext_rate_papers": 0.9052
+          }
+        },
+        "note": "cluster_10/11 use FULLTEXT_HONEST-verified counts; other clusters declared text_access (provisional)"
+      },
+      "REQUIRED_COVERAGE": {
+        "items": [
+          {
+            "scope_cluster": "cluster_01",
+            "item": "Roy et al. 2019 anchor and dl-eeg-review supplementary tables",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01"
+            ],
+            "covering_dois": [
+              "10.1088/1741-2552/ab260c"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "NeuroAtlas (Kontras et al., NeurIPS 2026 Datasets & Benchmarks)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_04",
+              "cluster_05",
+              "cluster_06",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2605.14698"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_05",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.5281/zenodo.19698863"
+            ],
+            "n_mentioned_only": 4
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "NeurIPS 2026 Neural Interfaces competition (EEG/EMG Foundation Challenge 2026)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_02"
+            ],
+            "covering_dois": [
+              "10.82901/nemar.nm000290"
+            ],
+            "n_mentioned_only": 0,
+            "note": "matched by title \"EEG/EMG Foundation Challenge 2026\" (PROTEUS track record); no record of the competition itself"
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "MOABB (Jayaram & Barachant 2018; Aristimunha et al. Zenodo 10.5281/zenodo.10034223)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_03",
+              "cluster_04",
+              "cluster_07",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.1016/j.compbiomed.2024.109097",
+              "10.1088/1741-2552/aadea0",
+              "10.1088/1741-2552/ad171a",
+              "10.48550/arxiv.1805.06427",
+              "10.48550/arxiv.2308.11656",
+              "10.48550/arxiv.2404.15319"
+            ],
+            "n_mentioned_only": 49,
+            "note": "Jayaram & Barachant 2018 (10.1088/1741-2552/aadea0) present; Aristimunha et al. Zenodo 10.5281/zenodo.10034223 not present in any cluster findings"
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "braindecode and its pretrained foundation-model wrappers",
+            "status": "mentioned_only",
+            "covering_clusters": [],
+            "covering_dois": [],
+            "n_mentioned_only": 9,
+            "note": "no finding record whose title names braindecode; braindecode is named only inside claims/sentences of other papers (mentioned_only)"
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "EEG Foundation Challenge 2025",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_03",
+              "cluster_04",
+              "cluster_05",
+              "cluster_08",
+              "cluster_09",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2506.19141"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "BEETL 2021",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_06",
+              "cluster_09"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2202.12950"
+            ],
+            "n_mentioned_only": 6
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "PROTEUS dataset",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_02"
+            ],
+            "covering_dois": [
+              "10.82901/nemar.nm000290"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "NEMAR nm000290 dataset",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_02"
+            ],
+            "covering_dois": [
+              "10.82901/nemar.nm000290"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_02",
+            "item": "TUH EEG corpora",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.1038/s41598-026-41358-w",
+              "10.1109/spmb.2014.7002953",
+              "10.3389/fnins.2016.00196"
+            ],
+            "n_mentioned_only": 219
+          },
+          {
+            "scope_cluster": "cluster_04",
+            "item": "CORTEG (arXiv 2605.10337)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_04",
+              "cluster_05",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2605.10337"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "FMScope \"identity trap\" (arXiv 2606.06647)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_05",
+              "cluster_06",
+              "cluster_09",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2606.06647"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "NOMAD-EEG (arXiv 2610.35246)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_03",
+              "cluster_05",
+              "cluster_07"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2610.35246"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "Guetschel et al., masking geometry and JEPA collapse (arXiv 2609.33487)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_06",
+              "cluster_10"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2609.33487"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "REVE",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_04",
+              "cluster_05",
+              "cluster_06",
+              "cluster_07",
+              "cluster_08"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2510.21585",
+              "10.52202/085713-0760"
+            ],
+            "n_mentioned_only": 65
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "LUNA",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_05"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2510.22257"
+            ],
+            "n_mentioned_only": 14
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "CBraMod",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_04",
+              "cluster_05",
+              "cluster_07"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2412.07236"
+            ],
+            "n_mentioned_only": 113
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "LaBraM",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_03",
+              "cluster_04",
+              "cluster_05",
+              "cluster_06",
+              "cluster_07",
+              "cluster_08"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2405.18765",
+              "10.48550/arxiv.2611.03165"
+            ],
+            "n_mentioned_only": 134
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "BIOT",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_02",
+              "cluster_03",
+              "cluster_05",
+              "cluster_06"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2305.10351"
+            ],
+            "n_mentioned_only": 55
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "BENDR",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_03",
+              "cluster_04",
+              "cluster_05",
+              "cluster_06",
+              "cluster_07"
+            ],
+            "covering_dois": [
+              "10.3389/fnhum.2021.653659"
+            ],
+            "n_mentioned_only": 25
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "EEGPT",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05"
+            ],
+            "covering_dois": [
+              "10.52202/079017-1239"
+            ],
+            "n_mentioned_only": 29
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "EEGDINO",
+            "status": "missing",
+            "covering_clusters": [],
+            "covering_dois": [],
+            "n_mentioned_only": 0,
+            "note": "absent from all findings; manifest run_conditions records EEGDINO 10.1007/978-3-032-04927-8_19 as found but closed-access with no retrievable text"
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "ZUNA",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2607.27308"
+            ],
+            "n_mentioned_only": 1
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "CodeBrain",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_10"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2506.09110"
+            ],
+            "n_mentioned_only": 7
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "Uni-NTFM",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_07"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2509.24222"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "DEFT (arXiv 2610.14497)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_09"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2610.14497"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "MAGE (arXiv 2611.09928)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2611.09928"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "multi-teacher distillation pretraining (arXiv 2603.04478)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2603.04478"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "CORTEG (arXiv 2605.10337)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_04",
+              "cluster_05",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2605.10337"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_05",
+            "item": "MindAlign (arXiv 2605.24523)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_09"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2605.24523"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_06",
+            "item": "TUH EEG corpora",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.1038/s41598-026-41358-w",
+              "10.1109/spmb.2014.7002953",
+              "10.3389/fnins.2016.00196"
+            ],
+            "n_mentioned_only": 219
+          },
+          {
+            "scope_cluster": "cluster_09",
+            "item": "FMScope \"identity trap\" (arXiv 2606.06647)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_05",
+              "cluster_06",
+              "cluster_09",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2606.06647"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_09",
+            "item": "DEFT (arXiv 2610.14497)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_09"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2610.14497"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_09",
+            "item": "MindAlign (arXiv 2605.24523)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_05",
+              "cluster_09"
+            ],
+            "covering_dois": [
+              "10.48550/arxiv.2605.24523"
+            ],
+            "n_mentioned_only": 0
+          },
+          {
+            "scope_cluster": "cluster_11",
+            "item": "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863)",
+            "status": "covered",
+            "covering_clusters": [
+              "cluster_01",
+              "cluster_02",
+              "cluster_05",
+              "cluster_11"
+            ],
+            "covering_dois": [
+              "10.5281/zenodo.19698863"
+            ],
+            "n_mentioned_only": 4
+          }
+        ],
+        "summary": {
+          "covered": 34,
+          "mentioned_only": 1,
+          "missing": 1
+        },
+        "method": "arXiv ids / DOIs in the item text matched against finding DOIs; named items matched by word-boundary regex against finding titles across all 11 clusters; mentioned_only = name occurs only inside claim/sentence/study_system of other papers"
+      }
+    },
+    "supp": {
+      "cluster_10": {
+        "effect_size_traceability": {
+          "own": 97,
+          "supporting": 48,
+          "derivation": 0,
+          "untraced": 0,
+          "with_numeric_effect_size": 145,
+          "non_numeric_effect_size": 22,
+          "null_effect_size": 33,
+          "untraced_cases": [],
+          "derivation_cases": []
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "findings_with_fm_benefit_claim": 11,
+          "findings_carrying_all_five_verdicts": 10,
+          "n_missing": 1,
+          "missing": [
+            {
+              "idx": 56,
+              "doi": "10.48550/arxiv.2308.02408",
+              "has_fm_record": false,
+              "missing_items": [
+                "random_init_control",
+                "subject_identity_confound",
+                "split_protocol_match",
+                "baseline_artifact_availability",
+                "release_status"
+              ],
+              "claim": "Using linear probing transfer across cognitive/ERP tasks, the authors find asymmetric, task-specific transferability maps showing some tasks (e.g., MMN) benefit"
+            }
+          ],
+          "unique_dois_with_fm_claim": 11,
+          "unique_dois_missing": 1,
+          "broad_fm_mention": {
+            "findings_mentioning_fm_or_pretraining": 21,
+            "without_all_five_verdicts": 7,
+            "list": [
+              {
+                "idx": 20,
+                "doi": "10.48550/arxiv.2609.36288",
+                "claim": "Across four EEG foundation models, embedding similarity and linear-probe robustness to electrode-montage reduction dissociated; REVE with a learned global reado"
+              },
+              {
+                "idx": 40,
+                "doi": "10.48550/arxiv.2609.15687",
+                "claim": "The framework shows that attribution patterns from EEG foundation models (e.g., occipital alpha focus for healthy controls, frontal focus for MDD) are consisten"
+              },
+              {
+                "idx": 41,
+                "doi": "10.48550/arxiv.2610.29367",
+                "claim": "Electrode identity can be strongly encoded in an EEG foundation model's representation without that encoding influencing downstream classification decisions, re"
+              },
+              {
+                "idx": 42,
+                "doi": "10.48550/arxiv.2605.17562",
+                "claim": "Attribution maps of EEG foundation models often emphasised task-appropriate regions: central and centroparietal electrodes for motor tasks, occipital sites for "
+              },
+              {
+                "idx": 56,
+                "doi": "10.48550/arxiv.2308.02408",
+                "claim": "Using linear probing transfer across cognitive/ERP tasks, the authors find asymmetric, task-specific transferability maps showing some tasks (e.g., MMN) benefit"
+              },
+              {
+                "idx": 130,
+                "doi": "10.48550/arxiv.2609.34091",
+                "claim": "Directly matching alpha and sham (control-band) notch interventions for input distortion substantially reduces, but does not eliminate, the apparent preference "
+              },
+              {
+                "idx": 184,
+                "doi": "10.48550/arxiv.2605.26434",
+                "claim": "Reconstruction-based EEG foundation models show a spectral bias toward encoding aperiodic and low-frequency information; this bias causes embeddings to cluster "
+              }
+            ]
+          },
+          "detector": "finding text (claim, claim_source_sentence, effect_size source sentences) matches a pretraining/self-supervised/foundation-model term AND a benefit term in the same field; verdicts taken from foundation_model_scrutiny (c10) / paper_extractions[].fm_scrutiny (c11) by DOI; all five items must carry reported|not_reported|contradicted"
+        },
+        "replication_status_histogram": {
+          "replicated": 19,
+          "single-study": 163,
+          "disputed": 18
+        }
+      },
+      "cluster_11": {
+        "effect_size_traceability": {
+          "own": 332,
+          "supporting": 0,
+          "derivation": 4,
+          "untraced": 1,
+          "with_numeric_effect_size": 337,
+          "non_numeric_effect_size": 6,
+          "null_effect_size": 514,
+          "untraced_cases": [
+            {
+              "idx": 213,
+              "doi": "10.1016/j.cortex.2021.03.013",
+              "effect_size": "90% power to detect 50% of original effect size at alpha=.02 one-sided",
+              "untraced_numbers": [
+                0.02
+              ],
+              "has_derivation": false,
+              "note": "alpha=.02 is a unit conversion of the source's '2% significance level'; no effect_size_derivation recorded"
+            }
+          ],
+          "derivation_cases": [
+            {
+              "idx": 17,
+              "doi": "10.3389/fnins.2024.1509358",
+              "derivation": "7.8 = 100 x 12 / 154 = 7.79 (rounded); 12 and 154 appear verbatim in the source sentence"
+            },
+            {
+              "idx": 108,
+              "doi": "10.1109/imsa70415.2026.11700278",
+              "derivation": "99.62 is printed in the abstract as LaTeX-garbled '$\\mathbf{9 9. 6 2 \\%})$' (digits 9 9 . 6 2) in the source sentence; 71.07 and 78.57 appear verbatim"
+            },
+            {
+              "idx": 595,
+              "doi": "10.48550/arxiv.2603.12296",
+              "derivation": "3.18 = 71.76 - 68.58 (Nakanishi); 3.62 = 74.69 - 71.07 (Benchmark); all four accuracies appear verbatim in the source sentence"
+            },
+            {
+              "idx": 596,
+              "doi": "10.48550/arxiv.2603.12296",
+              "derivation": "5.35 = 76.42 - 71.07; both accuracies appear verbatim in the source sentence"
+            }
+          ]
+        },
+        "FM_CHECKLIST_COVERAGE": {
+          "findings_with_fm_benefit_claim": 62,
+          "findings_carrying_all_five_verdicts": 62,
+          "n_missing": 0,
+          "missing": [],
+          "unique_dois_with_fm_claim": 39,
+          "unique_dois_missing": 0,
+          "broad_fm_mention": {
+            "findings_mentioning_fm_or_pretraining": 125,
+            "without_all_five_verdicts": 2,
+            "list": [
+              {
+                "idx": 0,
+                "doi": "10.5281/zenodo.19698863",
+                "claim": "Open EEG Bench provides a single-call benchmarking tool for EEG foundation models across multiple datasets and fine-tuning strategies, aimed at producing reprod"
+              },
+              {
+                "idx": 231,
+                "doi": "10.1101/2020.12.17.423197",
+                "claim": "A neural network (T-Vectors) was pre-trained to classify over 1000 subjects and generalized without further training to completely unseen data recorded in diffe"
+              }
+            ]
+          },
+          "detector": "finding text (claim, claim_source_sentence, effect_size source sentences) matches a pretraining/self-supervised/foundation-model term AND a benefit term in the same field; verdicts taken from foundation_model_scrutiny (c10) / paper_extractions[].fm_scrutiny (c11) by DOI; all five items must carry reported|not_reported|contradicted"
+        },
+        "replication_status_histogram": {
+          "replication_unknown": 670,
+          "contested": 48,
+          "independently_replicated": 139
+        }
+      },
+      "effect_size_rule": "effect_size numbers = digit tokens not preceded by a letter, digit or '.' (excludes identifiers such as F1); source numbers = all digit tokens plus number words zero-twenty; thousands commas removed; compared as floats. own = all numbers in effect_size_source_sentence; supporting = all in the union of effect_size_source_sentence(s), effect_size_additional_source_sentences, claim_source_sentence, effect_size_table_source; derivation = remaining numbers appear in effect_size_derivation and its other numbers (excluding 100 and values within 0.05 of an effect_size number) appear verbatim in those sources.",
+      "manifest_cross_reference": "manifest known_open_issues lists 13 cluster_10 prior-frame records mentioning pretraining/FM without checklist; this validator finds 7 findings (broad mention detector) and 1 finding (benefit-claim detector) without all five verdicts"
+    },
+    "dev": [
+      "cluster_10 findings 61 (10.1111/ejn.15673) and 81 (10.1101/2021.07.14.452360): fulltext not re-retrievable (bioRxiv HTTP 429 on 3 attempts; fetch_article_fulltext found no OA copy); FULLTEXT_HONEST/v2 and SOURCE_PROVENANCE recorded 'unverified', not pass (2/164 c10 fulltext findings).",
+      "cluster_11: 6 abstract_only findings verified only against stored abstract_text ('pass_stored_abstract'): sources unreachable (bioRxiv 429/non-PDF response, medRxiv not on allowlist and not requested).",
+      "Stored Europe PMC abstract_source URLs return lite XML without abstracts; stored abstracts (c10 110, c11 8 findings) verified instead against my own Europe PMC resultType=core retrieval for the same DOI; 43 stored abstracts matched only modulo formatting (>=0.95 ordered-character coverage).",
+      "DOI_TITLE_CROSSCHECK: 20 of 44 sampled DOIs (arXiv/Zenodo, DataCite-registered) have no CrossRef record; DataCite titles used instead. Sample seeded (20261139/20261140), 20 c10 + 24 c11.",
+      "Substring tests use NFKC/whitespace/dash/quote normalisation with an alphanumeric-only fallback; 36 fulltext source sentences (9 c10, 27 c11) located only near-verbatim (MathML/markup differences, >=0.72 coverage, lowest case manually confirmed).",
+      "OpenAlex abstract_inverted_index longer than 4000 chars treated as body text, not abstract (3 c11 findings, 10.3389/fnins.2024.1509358).",
+      "CONTRADICTION_QUERIES_EXECUTED topic matching and FM_CHECKLIST_COVERAGE claim detection use validator-defined regex rules (documented in report); results are rule-dependent.",
+      "HAS_CITE_KEY reported not_applicable (field absent in all 1057 findings; skill assigns cite_key in Phase 5).",
+      "Cross-cluster aggregates for clusters 01-09 use declared values (DOIs and text_access not re-verified); those contributions are provisional.",
+      "Independence caveat: evidence artifacts share this session's root frame; this frame's scratchpad records earlier c10/c11 handling in this frame lineage. Those notes were not used; all verdicts come from retrievals made in this run."
+    ],
+    "notes": "Independent re-validation of Phase 2 round-3 evidence for cluster_10/11. Gate FAIL. Per-finding checks pass for 198/200 (c10) and 857/857 (c11); the 2 c10 exceptions are unverified (bioRxiv HTTP 429 on 3 retries, fetch_article_fulltext found no OA copy), not failed. Failing gate checks: REPLICATION_UNKNOWN_CEILING (c10 0.815 counting 'single-study' as unknown; c11 0.782), CONTRADICTION_QUERIES_EXECUTED (c10: no challenge query for 'learned filter and spectral analysis'), SATURATION_LOGGED (c11: not fired, sanity-cap exit). Cross-cluster: 2039 unique DOIs (>=1000 hard floor, pass), overall fulltext rate 0.716 (pass), required coverage 34 covered / 1 mentioned_only (braindecode) / 1 missing (EEGDINO). Independence caveat: both evidence artifacts share this session's root frame (pipeline-wide); this frame's private scratchpad records that an earlier validator in this frame lineage handled c10/c11; those notes were not used for any verdict."
+  }
+}

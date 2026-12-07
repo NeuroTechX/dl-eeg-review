@@ -1,0 +1,1271 @@
+{
+ "anchor": {
+  "doi": "10.1088/1741-2552/ab260c",
+  "openalex_id": "W2909338255",
+  "pmid": "31151119"
+ },
+ "candidate_pool_artifact_id": "7ea74ca1-a60e-4cb0-a93b-6018b0182008",
+ "cluster_id": "cluster_01",
+ "contradiction_queries_phase2v": [
+  {
+   "database": "openalex",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "deep learning EEG systematic review conclusions challenged revised",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "anchor_review"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 0,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:(EEG AND \"deep learning\" AND review AND (critique OR criticism OR overstated OR misleading))",
+   "records_examined": 0,
+   "status": 200,
+   "topic": "anchor_review"
+  },
+  {
+   "database": "openalex",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "EEG machine learning pre-2019 results fail to replicate reanalysis",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "baseline_corpus_2010_2018"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 0,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:(EEG AND (\"machine learning\" OR \"deep learning\") AND (reanalysis OR \"re-analysis\" OR \"failed to reproduce\") AND (2010 OR 2015 OR 2018))",
+   "records_examined": 0,
+   "status": 200,
+   "topic": "baseline_corpus_2010_2018"
+  },
+  {
+   "database": "openalex",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "errors data extraction systematic review machine learning reporting corrections",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "dl_eeg_review_tables_as_data_source"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 1698,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((\"systematic review\" OR meta-analysis) AND (\"data extraction\" AND (error* OR inaccurac* OR discrepan*)))",
+   "records_examined": 50,
+   "status": 200,
+   "topic": "dl_eeg_review_tables_as_data_source"
+  },
+  {
+   "database": "openalex",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "citation database coverage discrepancies OpenAlex Scopus Web of Science incomplete",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "forward_citation_screening"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 526,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((OpenAlex OR Scopus OR \"Web of Science\") AND (coverage AND (incomplete OR discrepan* OR bias)))",
+   "records_examined": 50,
+   "status": 200,
+   "topic": "forward_citation_screening"
+  },
+  {
+   "database": "openalex",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "overlapping systematic reviews discordant conclusions same evidence",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "competing_reviews_since_2019"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 350,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((\"overlapping reviews\" OR \"discordant conclusions\" OR \"conflicting conclusions\") AND (review OR meta-analysis))",
+   "records_examined": 50,
+   "status": 200,
+   "topic": "competing_reviews_since_2019"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 2,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:(\"deep learning-based electroencephalography analysis\" OR (EEG AND \"systematic review\" AND (\"deep learning\") AND (critique OR challenged OR revised OR overestimated)))",
+   "records_examined": 2,
+   "status": 200,
+   "topic": "Roy et al. 2019 systematic review (anchor)"
+  },
+  {
+   "database": "arxiv",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "all:\"deep learning-based electroencephalography analysis\" AND all:review",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "Roy et al. 2019 systematic review (anchor)"
+  },
+  {
+   "database": "crossref",
+   "hit_count": 2030523,
+   "pass_type": "contradiction",
+   "query": "deep learning-based electroencephalography analysis systematic review critique challenged revised",
+   "records_examined": 40,
+   "status": 200,
+   "topic": "Roy et al. 2019 systematic review (anchor)"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 1,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:(EEG AND (\"deep learning\" OR \"machine learning\") AND (\"2010\" OR \"2018\") AND (replication OR \"failed to replicate\" OR reanalysis OR overestimated))",
+   "records_examined": 1,
+   "status": 200,
+   "topic": "backward citations = 2010-2018 baseline corpus"
+  },
+  {
+   "database": "arxiv",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "abs:EEG AND abs:\"deep learning\" AND abs:baseline AND abs:\"does not outperform\"",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "backward citations = 2010-2018 baseline corpus"
+  },
+  {
+   "database": "crossref",
+   "hit_count": 526404,
+   "pass_type": "contradiction",
+   "query": "EEG deep learning 2010-2018 baseline corpus results fail to replicate reanalysis",
+   "records_examined": 40,
+   "status": 200,
+   "topic": "backward citations = 2010-2018 baseline corpus"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 6,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((\"systematic review\" OR \"scoping review\") AND supplementary AND (\"data extraction\" AND (error* OR discrepan* OR critique)))",
+   "records_examined": 6,
+   "status": 200,
+   "topic": "dl-eeg-review supplementary tables as a data source"
+  },
+  {
+   "database": "crossref",
+   "hit_count": 132603,
+   "pass_type": "contradiction",
+   "query": "dl-eeg-review supplementary tables data extraction errors critique reproducibility",
+   "records_examined": 40,
+   "status": 200,
+   "topic": "dl-eeg-review supplementary tables as a data source"
+  },
+  {
+   "database": "arxiv",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "all:\"data extraction\" AND all:\"systematic review\" AND all:errors",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "dl-eeg-review supplementary tables as a data source"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 558,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((citing OR \"forward citation\" OR \"citation screening\") AND (incomplete OR bias OR flawed OR \"fails to\"))",
+   "records_examined": 50,
+   "status": 200,
+   "topic": "forward citations of the anchor screened exhaustively"
+  },
+  {
+   "database": "crossref",
+   "hit_count": 1830,
+   "pass_type": "contradiction",
+   "query": "forward citation screening citing works coverage bias flawed OpenAlex Scopus",
+   "records_examined": 40,
+   "status": 200,
+   "topic": "forward citations of the anchor screened exhaustively"
+  },
+  {
+   "database": "arxiv",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "all:\"citation\" AND all:\"coverage\" AND all:\"bias\" AND all:\"OpenAlex\"",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "forward citations of the anchor screened exhaustively"
+  },
+  {
+   "database": "europe_pmc",
+   "hit_count": 3,
+   "pass_type": "contradiction",
+   "query": "TITLE_ABS:((review OR survey OR meta-analysis) AND EEG AND (\"deep learning\") AND (contradict* OR discordant OR \"conflicting conclusions\" OR critique))",
+   "records_examined": 3,
+   "status": 200,
+   "topic": "prior and competing review articles since 2019"
+  },
+  {
+   "database": "arxiv",
+   "hit_count": null,
+   "pass_type": "contradiction",
+   "query": "abs:EEG AND abs:survey AND abs:\"contradictory\"",
+   "records_examined": 0,
+   "status": 429,
+   "topic": "prior and competing review articles since 2019"
+  },
+  {
+   "database": "crossref",
+   "hit_count": 6203701,
+   "pass_type": "contradiction",
+   "query": "EEG deep learning review survey contradictory conclusions critique discordant",
+   "records_examined": 40,
+   "status": 200,
+   "topic": "prior and competing review articles since 2019"
+  }
+ ],
+ "dblp_status": {
+  "evidence": {
+   "content_type": "text/html; charset=utf-8",
+   "first120": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.with",
+   "status": 202
+  },
+  "note": "re-verified in frame 7: HTTP 202 with an HTML bot-check interstitial instead of JSON. Not circumvented. DBLP venues covered indirectly through OpenAlex and Semantic Scholar; no claim of absence from DBLP is made for any paper.",
+  "status": "UNAVAILABLE_BOT_CHALLENGE"
+ },
+ "evidence_artifact_id": "6f6f717b-76cc-41b5-b21d-278f66a3d4d5",
+ "exit_reason": "frame_budget_reached",
+ "figure_data_artifact_ids": [
+  "290d1153-c3da-4f9d-849d-cb5faeffab7f",
+  "12d374bf-43ae-4e23-9867-69c534ad6d00",
+  "b11f3b20-7ad8-4f34-9820-92749ff73de8",
+  "79e6d4d8-8355-48d2-8c58-b48b61b28407",
+  "9a1b1038-713d-4a4a-9e75-55d8adacc2be",
+  "071cb6e3-8a23-4a08-a6b5-75ed2288aed9"
+ ],
+ "findings_total": 320,
+ "frame": 8,
+ "frame7_snowball_round": {
+  "after_screen_broad": 192,
+  "after_screen_cluster_specific": 124,
+  "backward_added": 788,
+  "forward_added": 475,
+  "new_unique_rate_broad": 0.1524,
+  "records_examined": 1260,
+  "round": 3,
+  "seed_papers": 15
+ },
+ "openalex_status": {
+  "body": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request costs $0.001 but you only have $0 remaining. Resets at midnight UTC. Need more? Add funds at https://openalex.org/pricing\",\"reason\":\"daily_budge",
+  "status": 429
+ },
+ "papers_so_far": 310,
+ "passes_completed": [
+  "pubmed:\"Deep learning-based electroencephalography analysis: a systematic review\"[ti]",
+  "pubmed:Deep learning-based electroencephalography analysis: a systematic review",
+  "europe_pmc:TITLE:\"Deep learning-based electroencephalography analysis\"",
+  "openalex:search: Deep learning-based electroencephalography analysis a systematic review",
+  "openalex:deep learning EEG systematic review",
+  "openalex:electroencephalography deep learning trends",
+  "openalex:EEG deep learning survey",
+  "openalex:EEG transformer classification",
+  "openalex:self-supervised learning EEG",
+  "openalex:EEG foundation model",
+  "openalex:reproducibility deep learning EEG code",
+  "pubmed:(electroencephalography[MeSH] OR EEG[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND review[pt]",
+  "pubmed:Roy Y[au] AND electroencephalography AND deep learning",
+  "pubmed:EEG[tiab] AND (systematic review[pt] OR meta-analysis[pt]) AND deep learning[tiab]",
+  "pubmed:EEG[tiab] AND (systematic review[pt] OR meta-analysis[pt]) AND deep learning[tiab]",
+  "pubmed:EEG[tiab] AND \"deep learning\"[tiab] AND (benchmark*[tiab] OR reproducib*[tiab])",
+  "pubmed:EEG[tiab] AND (\"self-supervised\"[tiab] OR \"foundation model\"[tiab] OR transformer[tiab])",
+  "pubmed:\"deep learning\"[tiab] AND EEG[tiab] AND (seizure[tiab] OR sleep staging[tiab] OR \"brain-computer interface\"[tiab])",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND review)",
+  "europe_pmc:CITES:31151119_MED",
+  "europe_pmc:REF:31151119_MED",
+  "europe_pmc:TITLE_ABS:(electroencephalography AND \"representation learning\")",
+  "europe_pmc:TITLE_ABS:(\"EEG\" AND \"deep learning\" AND reproducibility)",
+  "europe_pmc:TITLE_ABS:(EEG AND \"foundation model\")",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND benchmark)",
+  "arxiv:cat:eess.SP AND abs:\"deep learning\" AND abs:EEG",
+  "arxiv:abs:electroencephalography AND abs:\"systematic review\"",
+  "arxiv:abs:EEG AND abs:\"deep learning\" AND abs:survey",
+  "arxiv:cat:cs.LG AND abs:EEG AND abs:\"review\"",
+  "arxiv:abs:EEG AND abs:\"foundation model\"",
+  "arxiv:abs:EEG AND abs:\"self-supervised\"",
+  "arxiv:abs:EEG AND abs:transformer AND abs:benchmark",
+  "dblp:deep learning EEG survey",
+  "dblp:EEG representation learning review",
+  "dblp:electroencephalogram deep neural network review",
+  "dblp:brain-computer interface deep learning survey",
+  "dblp:EEG transformer",
+  "dblp:EEG foundation model",
+  "dblp:EEG self-supervised learning",
+  "semantic_scholar:Deep learning-based electroencephalography analysis: a systematic review",
+  "semantic_scholar:citations of Roy 2019 EEG deep learning review",
+  "semantic_scholar:references of Roy 2019 EEG deep learning review",
+  "semantic_scholar:EEG deep learning survey 2019-2026",
+  "semantic_scholar:EEG deep learning reproducibility",
+  "semantic_scholar:EEG foundation model benchmark",
+  "dblp:deep learning EEG survey",
+  "dblp:EEG representation learning review",
+  "dblp:electroencephalogram deep neural network review",
+  "dblp:brain-computer interface deep learning survey",
+  "dblp:EEG transformer",
+  "dblp:EEG foundation model",
+  "dblp:EEG self-supervised learning",
+  "openalex:referenced_works of W2909338255 (backward snowball)",
+  "openalex:cites:W2909338255 sort=cited_by_count:desc (forward snowball)",
+  "openalex:cites:W2909338255 sort=publication_date:desc (forward snowball)",
+  "openalex:EEGNet compact convolutional network brain computer interface",
+  "openalex:LaBraM large brain model EEG",
+  "openalex:U-Sleep deep learning sleep staging generalizable",
+  "openalex:SeqSleepNet sequence to sequence sleep staging",
+  "openalex:deep learning versus riemannian geometry EEG benchmark",
+  "openalex:code availability open data EEG machine learning survey",
+  "openalex:EEG deep learning clinical translation challenges",
+  "europe_pmc:TITLE_ABS:(\"sleep staging\" AND \"deep learning\" AND accuracy)",
+  "europe_pmc:TITLE_ABS:(EEG AND abnormal AND \"deep learning\" AND TUH)",
+  "arxiv:abs:\"EEG\" AND abs:\"large brain model\"",
+  "arxiv:abs:EEG AND abs:\"sleep staging\" AND abs:\"deep learning\"",
+  "europe_pmc:TITLE:\"Generalization or mirage\"",
+  "snowball_round_1_backward",
+  "snowball_round_1_forward",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (interpretab* OR explainab*))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND \"emotion recognition\")",
+  "europe_pmc:TITLE_ABS:(EEG AND (decoding OR classification) AND (\"imagined speech\" OR \"inner speech\" OR \"speech decoding\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (P300 OR \"event-related potential\" OR ERP))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (neonatal OR paediatric OR pediatric) AND seizure)",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"transfer learning\" OR \"domain adaptation\") AND (cross-subject OR \"cross-session\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND \"data augmentation\")",
+  "europe_pmc:TITLE_ABS:(EEG AND \"graph neural network\")",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (prospective OR \"clinical validation\" OR \"clinical deployment\" OR \"real-world\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"sleep staging\" OR polysomnograph*) AND (benchmark OR generalis* OR generaliz*))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"machine learning\" AND (\"data leakage\" OR \"subject-wise\" OR \"record-wise\" OR \"cross-validation\" AND bias))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (federated OR privacy))",
+  "europe_pmc:TITLE_ABS:(EEG AND (meta-analysis) AND (depression OR schizophrenia OR Alzheimer) AND \"deep learning\")",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (dataset OR corpus) AND (open OR public) AND (release OR resource))",
+  "arxiv:abs:EEG AND abs:\"scaling law\"",
+  "arxiv:abs:EEG AND abs:\"pre-training\" AND abs:large-scale",
+  "arxiv:abs:EEG AND abs:benchmark AND abs:\"deep learning\"",
+  "arxiv:abs:EEG AND abs:\"data leakage\" OR abs:EEG AND abs:\"evaluation protocol\"",
+  "arxiv:abs:EEG AND abs:\"language model\"",
+  "arxiv:abs:EEG AND abs:\"graph neural network\"",
+  "arxiv:abs:EEG AND abs:\"domain adaptation\"",
+  "arxiv:abs:EEG AND abs:\"open source\" AND abs:toolbox",
+  "openalex:EEG graph neural network decoding",
+  "openalex:EEG domain adaptation cross-subject transfer",
+  "openalex:EEG deep learning interpretability saliency",
+  "openalex:EEG emotion recognition deep learning",
+  "openalex:EEG motor imagery convolutional network",
+  "openalex:EEG deep learning clinical deployment validation",
+  "openalex:EEG large-scale pretraining scaling",
+  "openalex:EEG deep learning data augmentation",
+  "semantic_scholar:/graph/v1/paper/DOI: per-paper abstract fallback",
+  "frame3: screened 67 of 513 carry-forward candidate-pool papers; 40 extracted into findings",
+  "frame3: europe_pmc DOI lookup + fullTextXML retrieval (55 DOIs)",
+  "frame3: arxiv API + arxiv.org/html fulltext retrieval (12 DOIs)",
+  "frame3: semantic_scholar keyword retry x3 -> HTTP 429 each (throttled)",
+  "openalex:4 clinical/regulatory/prospective-validation queries",
+  "europe_pmc:EEG DL wearable/embedded/real-time/edge/low-power",
+  "arxiv:4 arXiv queries: foundation model, benchmark, pretraining, challenge",
+  "openalex:ML/IEEE conference venue-mix probe (2019+, 9 pages x 3 queries, conference-source filtered)",
+  "openalex:referenced_works of 12 recent foundation-model/benchmark seeds",
+  "openalex:cited_by (top-cited page) of 8 recent foundation-model/benchmark seeds",
+  "semantic_scholar:per-paper citations endpoint on anchor DOI (keyword search avoided; 429-prone)",
+  "openalex:6 named-evaluation-protocol queries (MOABB, Open EEG Bench, EEG Foundation Challenge, BEETL, NeuroAtlas, reproducible pipelines)",
+  "all:topical screen of this frame's new candidate DOIs against cluster_01 criteria, then retrieval and extraction",
+  "openalex:EEG deep learning bibliometric analysis",
+  "openalex:EEG machine learning reporting standards checklist",
+  "openalex:EEG deep learning scoping review",
+  "openalex:EEG deep learning pitfalls overestimated performance",
+  "openalex:EEG deep learning versus traditional machine learning comparison",
+  "openalex:EEG classification replication study reproduce results",
+  "openalex:EEG deep learning dataset size scaling accuracy",
+  "openalex:EEG machine learning data leakage cross-validation subject",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND bibliometric)",
+  "europe_pmc:TITLE_ABS:(EEG AND (\"deep learning\" OR \"machine learning\") AND (checklist OR \"reporting guideline\" OR \"reporting standards\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"scoping review\" OR \"umbrella review\" OR \"narrative review\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (pitfall* OR overestimat* OR \"optimistic bias\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"sample size\" OR \"dataset size\" OR \"training set size\"))",
+  "arxiv:abs:EEG AND abs:\"data leakage\"",
+  "arxiv:abs:EEG AND abs:\"evaluation protocol\"",
+  "arxiv:abs:EEG AND abs:\"position paper\"",
+  "arxiv:abs:EEG AND abs:\"reproducibility\"",
+  "arxiv:abs:EEG AND abs:\"scaling law\"",
+  "pubmed:EEG[tiab] AND \"deep learning\"[tiab] AND (bibliometric[tiab] OR trends[ti])",
+  "pubmed:EEG[tiab] AND (\"machine learning\"[tiab] OR \"deep learning\"[tiab]) AND (checklist[tiab] OR \"reporting\"[ti])",
+  "pubmed:EEG[tiab] AND \"deep learning\"[tiab] AND (pitfalls[tiab] OR overfitting[tiab] OR \"data leakage\"[tiab])",
+  "all:frame5: topical screen of 222 new cluster_01 candidates plus 274 unextracted cluster_01-assigned forward-citation records; 42 selected for retrieval, 38 extracted",
+  "openalex:EEG deep learning negative result fails to outperform baseline",
+  "openalex:EEG deep learning preprocessing pipeline impact on performance",
+  "openalex:EEG deep learning hyperparameter model selection search",
+  "openalex:EEG deep learning uncertainty calibration confidence",
+  "openalex:EEG model external validation independent cohort generalization",
+  "openalex:EEG deep learning class imbalance evaluation metric choice",
+  "openalex:EEG deep learning cross-dataset evaluation transfer",
+  "openalex:EEG brain computer interface research output country collaboration analysis",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (preprocessing AND (impact OR effect OR influence)))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (calibration OR uncertainty))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"external validation\" OR \"independent cohort\" OR \"independent dataset\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"class imbalance\" OR \"evaluation metric\" OR \"performance metric\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"cross-dataset\" OR \"multi-dataset\"))",
+  "arxiv:abs:EEG AND abs:\"linear probe\"",
+  "arxiv:abs:EEG AND abs:\"model selection\"",
+  "arxiv:abs:EEG AND abs:\"cross-dataset\"",
+  "arxiv:abs:EEG AND abs:\"negative results\"",
+  "arxiv:abs:EEG AND abs:\"subject-independent\" AND abs:benchmark",
+  "openalex:MOABB mother of all BCI benchmarks reproducible pipelines",
+  "openalex:Open EEG Bench standardized evaluation EEG models",
+  "arxiv:all:MOABB",
+  "arxiv:abs:\"Open EEG Bench\" OR abs:\"EEG benchmark suite\"",
+  "europe_pmc:TITLE_ABS:(MOABB OR \"mother of all BCI benchmarks\")",
+  "all:frame6: screened 1941 abstract-bearing records in blocks of 100 under two inclusion rules; curve logged",
+  "openalex:braindecode toolbox",
+  "openalex:re-evaluation failure",
+  "openalex:random-init control",
+  "openalex:subject identity confound",
+  "openalex:shallow beats deep",
+  "openalex:EEG foundation challenge",
+  "openalex:external validation",
+  "openalex:venue landscape",
+  "arxiv:all:\"EEG Foundation Challenge\"",
+  "arxiv:abs:EEG AND abs:\"from scratch\" AND abs:pretraining",
+  "arxiv:abs:EEG AND abs:\"subject identity\"",
+  "arxiv:abs:EEG AND abs:braindecode",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"external validation\" OR \"independent cohort\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND (\"deep learning\" OR \"machine learning\") AND (\"failed to replicate\" OR \"could not be replicated\" OR \"reproducibility crisis\"))",
+  "snowball_round_3: forward+backward on 15 new seeds (OpenAlex cites/referenced_works)",
+  "all:frame7: screened 1136 abstract-bearing records in blocks of 100 under both rules; curve logged",
+  "openalex:EEG deep learning model card weights licence release",
+  "openalex:EEG BIDS data standard harmonization machine learning",
+  "openalex:EEG machine learning publication bias positive results reporting",
+  "openalex:EEG benchmark leaderboard test set reuse overfitting",
+  "openalex:EEG subject fingerprint biometric identification neural network",
+  "openalex:Healthy Brain Network EEG dataset release child",
+  "openalex:EEG foundation model survey review taxonomy",
+  "openalex:EEG deep learning statistical significance testing comparison baseline",
+  "arxiv:all:\"EEGDash\"",
+  "arxiv:abs:EEG AND abs:\"leakage\" AND abs:benchmark",
+  "arxiv:abs:EEG AND abs:\"identifiability\"",
+  "arxiv:abs:EEG AND abs:\"model card\"",
+  "arxiv:abs:EEG AND abs:\"BIDS\"",
+  "arxiv:abs:EEG AND abs:\"benchmark suite\"",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"publication bias\" OR \"positive results\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND (\"BIDS\" OR harmoniz*) AND (\"machine learning\" OR \"deep learning\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND (\"deep learning\" OR \"machine learning\") AND (biometric* OR \"subject identification\"))",
+  "europe_pmc:TITLE_ABS:(EEG AND \"deep learning\" AND (\"model weights\" OR \"pretrained weights\" OR \"open weights\"))",
+  "all:frame8: screened 1,274 abstract-bearing records in blocks of 100 under both rules; curve logged (blocks 40-52)",
+  "fetch_article_fulltext fallback on 4 paywalled/IEEE DOIs (unpaywall PDFs)",
+  "openalex:[contradiction/anchor_review] deep learning EEG systematic review conclusions challenged revised",
+  "europe_pmc:[contradiction/anchor_review] TITLE_ABS:(EEG AND \"deep learning\" AND review AND (critique OR criticism OR overstated OR misleading))",
+  "openalex:[contradiction/baseline_corpus_2010_2018] EEG machine learning pre-2019 results fail to replicate reanalysis",
+  "europe_pmc:[contradiction/baseline_corpus_2010_2018] TITLE_ABS:(EEG AND (\"machine learning\" OR \"deep learning\") AND (reanalysis OR \"re-analysis\" OR \"failed to reproduce\") AND (2010 OR 2015 OR 2018))",
+  "openalex:[contradiction/dl_eeg_review_tables_as_data_source] errors data extraction systematic review machine learning reporting corrections",
+  "europe_pmc:[contradiction/dl_eeg_review_tables_as_data_source] TITLE_ABS:((\"systematic review\" OR meta-analysis) AND (\"data extraction\" AND (error* OR inaccurac* OR discrepan*)))",
+  "openalex:[contradiction/forward_citation_screening] citation database coverage discrepancies OpenAlex Scopus Web of Science incomplete",
+  "europe_pmc:[contradiction/forward_citation_screening] TITLE_ABS:((OpenAlex OR Scopus OR \"Web of Science\") AND (coverage AND (incomplete OR discrepan* OR bias)))",
+  "openalex:[contradiction/competing_reviews_since_2019] overlapping systematic reviews discordant conclusions same evidence",
+  "europe_pmc:[contradiction/competing_reviews_since_2019] TITLE_ABS:((\"overlapping reviews\" OR \"discordant conclusions\" OR \"conflicting conclusions\") AND (review OR meta-analysis))",
+  "europe_pmc:[contradiction/Roy et al. 2019 systematic review (ancho] TITLE_ABS:(\"deep learning-based electroencephalography analysis\" OR (EEG AND \"systematic review\" AND (\"deep learning\") AND (critique OR challenged OR revised OR overestimated)))",
+  "arxiv:[contradiction/Roy et al. 2019 systematic review (ancho] all:\"deep learning-based electroencephalography analysis\" AND all:review",
+  "crossref:[contradiction/Roy et al. 2019 systematic review (ancho] deep learning-based electroencephalography analysis systematic review critique challenged revised",
+  "europe_pmc:[contradiction/backward citations = 2010-2018 baseline ] TITLE_ABS:(EEG AND (\"deep learning\" OR \"machine learning\") AND (\"2010\" OR \"2018\") AND (replication OR \"failed to replicate\" OR reanalysis OR overestimated))",
+  "arxiv:[contradiction/backward citations = 2010-2018 baseline ] abs:EEG AND abs:\"deep learning\" AND abs:baseline AND abs:\"does not outperform\"",
+  "crossref:[contradiction/backward citations = 2010-2018 baseline ] EEG deep learning 2010-2018 baseline corpus results fail to replicate reanalysis",
+  "europe_pmc:[contradiction/dl-eeg-review supplementary tables as a ] TITLE_ABS:((\"systematic review\" OR \"scoping review\") AND supplementary AND (\"data extraction\" AND (error* OR discrepan* OR critique)))",
+  "crossref:[contradiction/dl-eeg-review supplementary tables as a ] dl-eeg-review supplementary tables data extraction errors critique reproducibility",
+  "arxiv:[contradiction/dl-eeg-review supplementary tables as a ] all:\"data extraction\" AND all:\"systematic review\" AND all:errors",
+  "europe_pmc:[contradiction/forward citations of the anchor screened] TITLE_ABS:((citing OR \"forward citation\" OR \"citation screening\") AND (incomplete OR bias OR flawed OR \"fails to\"))",
+  "crossref:[contradiction/forward citations of the anchor screened] forward citation screening citing works coverage bias flawed OpenAlex Scopus",
+  "arxiv:[contradiction/forward citations of the anchor screened] all:\"citation\" AND all:\"coverage\" AND all:\"bias\" AND all:\"OpenAlex\"",
+  "europe_pmc:[contradiction/prior and competing review articles sinc] TITLE_ABS:((review OR survey OR meta-analysis) AND EEG AND (\"deep learning\") AND (contradict* OR discordant OR \"conflicting conclusions\" OR critique))",
+  "arxiv:[contradiction/prior and competing review articles sinc] abs:EEG AND abs:survey AND abs:\"contradictory\"",
+  "crossref:[contradiction/prior and competing review articles sinc] EEG deep learning review survey contradictory conclusions critique discordant"
+ ],
+ "passes_remaining": [
+  "extraction of the remaining registered cluster_01 candidates (pool now 852 after frame 8)",
+  "snowball round 4 on the 2026 identity-audit, leakage-audit and governance papers added this frame",
+  "semantic_scholar keyword passes (per-paper endpoint works; keyword search still HTTP 429)",
+  "named-protocol gap narrowed but not closed: Open EEG Bench, EEG Foundation Challenge 2025, PNPL and NeuroMM 2026 numbers are now extracted; BEETL 2021 and NeuroAtlas protocol results are still absent, and no 2026 MOABB-protocol number has been found",
+  "a narrowed, explicitly cluster-scoped inclusion rule agreed with the coordinator, without which the saturation criterion cannot fire against a literature of this size"
+ ],
+ "phase2v_remediation": {
+  "conflicts_added": 2,
+  "contradiction_queries_added": 25,
+  "dropped": [
+   {
+    "doi": "10.48550/arxiv.2406.07151",
+    "finding_index": 136,
+    "reason": "reported values could not be located in any retrieved version of the fulltext (arXiv HTML v1-v4) and no abstract was retrievable from Europe PMC, arXiv, Semantic Scholar or CrossRef; provenance unverifiable, finding removed"
+   },
+   {
+    "doi": "10.48550/arxiv.2207.12369",
+    "finding_index": 222,
+    "reason": "reported values could not be located in any retrieved version of the fulltext (arXiv HTML v1-v4) and no abstract was retrievable from Europe PMC, arXiv, Semantic Scholar or CrossRef; provenance unverifiable, finding removed"
+   }
+  ],
+  "evidence_before": "9171c56b-7467-4935-8d84-3e534681f5d7",
+  "findings_after": 318,
+  "findings_before": 320,
+  "note": "Contradiction/failure-to-replicate queries executed for the five gate_scope topics that had none. OpenAlex returned HTTP 429 ('Insufficient budget ... Resets at midnight UTC'), so Europe PMC and CrossRef were used as the two databases per topic, with arXiv additionally attempted but HTTP 429-throttled. Four of the five topics returned no genuine new contradiction; the two new conflicts recorded come from papers already in the evidence set.",
+  "papers_after": 310,
+  "papers_before": 312,
+  "remediated_utc": "2026-11-28T19:37:06+00:00"
+ },
+ "saturation_curve_frame5_blocks_of_100": [
+  {
+   "block": 1,
+   "new_unique_relevant": 84,
+   "rate": 0.84,
+   "screened": 100
+  },
+  {
+   "block": 2,
+   "new_unique_relevant": 42,
+   "rate": 0.42,
+   "screened": 100
+  },
+  {
+   "block": 3,
+   "new_unique_relevant": 35,
+   "rate": 0.35,
+   "screened": 100
+  },
+  {
+   "block": 4,
+   "new_unique_relevant": 15,
+   "rate": 0.15,
+   "screened": 100
+  },
+  {
+   "block": 5,
+   "new_unique_relevant": 44,
+   "rate": 0.44,
+   "screened": 100
+  },
+  {
+   "block": 6,
+   "new_unique_relevant": 2,
+   "rate": 0.02,
+   "screened": 100
+  },
+  {
+   "block": 7,
+   "new_unique_relevant": 0,
+   "rate": 0.0,
+   "screened": 50
+  }
+ ],
+ "saturation_curve_frame6_blocks_of_100": {
+  "broad_rule": [
+   {
+    "block": 8,
+    "new_unique_relevant": 35,
+    "rate": 0.35,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 9,
+    "new_unique_relevant": 48,
+    "rate": 0.48,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 10,
+    "new_unique_relevant": 27,
+    "rate": 0.27,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 11,
+    "new_unique_relevant": 29,
+    "rate": 0.29,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 12,
+    "new_unique_relevant": 30,
+    "rate": 0.3,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 13,
+    "new_unique_relevant": 33,
+    "rate": 0.33,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 14,
+    "new_unique_relevant": 23,
+    "rate": 0.23,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 15,
+    "new_unique_relevant": 33,
+    "rate": 0.33,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 16,
+    "new_unique_relevant": 30,
+    "rate": 0.3,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 17,
+    "new_unique_relevant": 37,
+    "rate": 0.37,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 18,
+    "new_unique_relevant": 20,
+    "rate": 0.2,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 19,
+    "new_unique_relevant": 23,
+    "rate": 0.23,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 20,
+    "new_unique_relevant": 22,
+    "rate": 0.22,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 21,
+    "new_unique_relevant": 23,
+    "rate": 0.23,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 22,
+    "new_unique_relevant": 9,
+    "rate": 0.09,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 23,
+    "new_unique_relevant": 18,
+    "rate": 0.18,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 24,
+    "new_unique_relevant": 39,
+    "rate": 0.39,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 25,
+    "new_unique_relevant": 35,
+    "rate": 0.35,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 26,
+    "new_unique_relevant": 15,
+    "rate": 0.15,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 27,
+    "new_unique_relevant": 11,
+    "rate": 0.2683,
+    "rule": "broad",
+    "screened": 41
+   }
+  ],
+  "cluster_specific_rule": [
+   {
+    "block": 8,
+    "new_unique_relevant": 7,
+    "rate": 0.07,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 9,
+    "new_unique_relevant": 11,
+    "rate": 0.11,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 10,
+    "new_unique_relevant": 6,
+    "rate": 0.06,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 11,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 12,
+    "new_unique_relevant": 7,
+    "rate": 0.07,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 13,
+    "new_unique_relevant": 11,
+    "rate": 0.11,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 14,
+    "new_unique_relevant": 6,
+    "rate": 0.06,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 15,
+    "new_unique_relevant": 17,
+    "rate": 0.17,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 16,
+    "new_unique_relevant": 14,
+    "rate": 0.14,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 17,
+    "new_unique_relevant": 16,
+    "rate": 0.16,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 18,
+    "new_unique_relevant": 7,
+    "rate": 0.07,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 19,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 20,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 21,
+    "new_unique_relevant": 7,
+    "rate": 0.07,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 22,
+    "new_unique_relevant": 4,
+    "rate": 0.04,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 23,
+    "new_unique_relevant": 8,
+    "rate": 0.08,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 24,
+    "new_unique_relevant": 2,
+    "rate": 0.02,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 25,
+    "new_unique_relevant": 15,
+    "rate": 0.15,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 26,
+    "new_unique_relevant": 12,
+    "rate": 0.12,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 27,
+    "new_unique_relevant": 11,
+    "rate": 0.2683,
+    "rule": "cluster_specific",
+    "screened": 41
+   }
+  ]
+ },
+ "saturation_curve_frame7_blocks_of_100": {
+  "broad_rule": [
+   {
+    "block": 28,
+    "new_unique_relevant": 23,
+    "rate": 0.23,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 29,
+    "new_unique_relevant": 27,
+    "rate": 0.27,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 30,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 31,
+    "new_unique_relevant": 26,
+    "rate": 0.26,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 32,
+    "new_unique_relevant": 32,
+    "rate": 0.32,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 33,
+    "new_unique_relevant": 27,
+    "rate": 0.27,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 34,
+    "new_unique_relevant": 49,
+    "rate": 0.49,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 35,
+    "new_unique_relevant": 22,
+    "rate": 0.22,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 36,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 37,
+    "new_unique_relevant": 3,
+    "rate": 0.03,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 38,
+    "new_unique_relevant": 21,
+    "rate": 0.21,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 39,
+    "new_unique_relevant": 0,
+    "rate": 0.0,
+    "rule": "broad",
+    "screened": 36
+   }
+  ],
+  "cluster_specific_rule": [
+   {
+    "block": 28,
+    "new_unique_relevant": 21,
+    "rate": 0.21,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 29,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 30,
+    "new_unique_relevant": 17,
+    "rate": 0.17,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 31,
+    "new_unique_relevant": 23,
+    "rate": 0.23,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 32,
+    "new_unique_relevant": 27,
+    "rate": 0.27,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 33,
+    "new_unique_relevant": 25,
+    "rate": 0.25,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 34,
+    "new_unique_relevant": 43,
+    "rate": 0.43,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 35,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 36,
+    "new_unique_relevant": 17,
+    "rate": 0.17,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 37,
+    "new_unique_relevant": 3,
+    "rate": 0.03,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 38,
+    "new_unique_relevant": 20,
+    "rate": 0.2,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 39,
+    "new_unique_relevant": 0,
+    "rate": 0.0,
+    "rule": "cluster_specific",
+    "screened": 36
+   }
+  ],
+  "rule_definitions": {
+   "broad": "title/abstract matches an EEG term AND a deep/machine-learning term AND the DOI is unseen",
+   "cluster_specific": "the broad rule AND at least one cluster_01 field-shape term (benchmark, review, bibliometric, reproducibility, leakage, baseline, foundation model, pretraining, scaling, generalization, challenge, evaluation protocol, cross-dataset, open source)"
+  }
+ },
+ "saturation_curve_frame8_blocks_of_100": {
+  "broad_rule": [
+   {
+    "block": 40,
+    "new_unique_relevant": 11,
+    "rate": 0.11,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 41,
+    "new_unique_relevant": 12,
+    "rate": 0.12,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 42,
+    "new_unique_relevant": 32,
+    "rate": 0.32,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 43,
+    "new_unique_relevant": 41,
+    "rate": 0.41,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 44,
+    "new_unique_relevant": 35,
+    "rate": 0.35,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 45,
+    "new_unique_relevant": 31,
+    "rate": 0.31,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 46,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 47,
+    "new_unique_relevant": 19,
+    "rate": 0.19,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 48,
+    "new_unique_relevant": 20,
+    "rate": 0.2,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 49,
+    "new_unique_relevant": 18,
+    "rate": 0.18,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 50,
+    "new_unique_relevant": 20,
+    "rate": 0.2,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 51,
+    "new_unique_relevant": 21,
+    "rate": 0.21,
+    "rule": "broad",
+    "screened": 100
+   },
+   {
+    "block": 52,
+    "new_unique_relevant": 41,
+    "rate": 0.5541,
+    "rule": "broad",
+    "screened": 74
+   }
+  ],
+  "cluster_specific_rule": [
+   {
+    "block": 40,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 41,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 42,
+    "new_unique_relevant": 16,
+    "rate": 0.16,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 43,
+    "new_unique_relevant": 22,
+    "rate": 0.22,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 44,
+    "new_unique_relevant": 25,
+    "rate": 0.25,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 45,
+    "new_unique_relevant": 15,
+    "rate": 0.15,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 46,
+    "new_unique_relevant": 8,
+    "rate": 0.08,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 47,
+    "new_unique_relevant": 10,
+    "rate": 0.1,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 48,
+    "new_unique_relevant": 13,
+    "rate": 0.13,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 49,
+    "new_unique_relevant": 9,
+    "rate": 0.09,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 50,
+    "new_unique_relevant": 13,
+    "rate": 0.13,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 51,
+    "new_unique_relevant": 18,
+    "rate": 0.18,
+    "rule": "cluster_specific",
+    "screened": 100
+   },
+   {
+    "block": 52,
+    "new_unique_relevant": 23,
+    "rate": 0.3108,
+    "rule": "cluster_specific",
+    "screened": 74
+   }
+  ],
+  "note": "blocks 40-52; 1,274 abstract-bearing records from 18 new query passes screened against the 6,733-DOI seen set",
+  "rule_definitions": {
+   "broad": "title/abstract matches an EEG term AND a deep/machine-learning term AND the DOI is unseen",
+   "cluster_specific": "the broad rule AND at least one cluster_01 field-shape term (benchmark, review, bibliometric, reproducibility, leakage, baseline, foundation model, pretraining, scaling, generalization, challenge, evaluation protocol, cross-dataset, open source)"
+  }
+ },
+ "saturation_fired": false,
+ "saturation_log_artifact_id": "03d34c62-469d-4a99-9ad0-a95ce7c0c110",
+ "saturation_passes_logged_cumulative": 86,
+ "section_targets": [
+  "section_01",
+  "section_12"
+ ],
+ "seen_dois_artifact_id": "8f3d7785-0d3e-4831-a915-cf5e2f0d17e6",
+ "seen_dois_count": 7604,
+ "seen_dois_file": "cluster_01_seen_dois.txt",
+ "semantic_scholar_status": "frame 8: not re-probed; frame 7 result stands (per-paper /graph/v1/paper/DOI works, keyword search HTTP 429)",
+ "snowball_seeds_used": [
+  "W2909338255",
+  "W7172428723",
+  "W7235763671",
+  "W7143299240",
+  "W4394592354",
+  "W4402722012",
+  "W7160921870",
+  "W4406880334",
+  "W4402702309",
+  "W4402953075",
+  "W7155083450",
+  "W4405408683",
+  "W4226433421",
+  "W4389610258",
+  "W4367626405",
+  "W4408185196",
+  "W4399466595",
+  "W4410852557",
+  "W4414270463",
+  "W4414079435",
+  "W4410798394",
+  "W4385350393",
+  "W4392667270",
+  "W4386420780",
+  "W4388529189",
+  "W4412501617",
+  "W4403774599",
+  "W7161552527"
+ ],
+ "unextracted_remaining": {
+  "extracted_this_frame": 40,
+  "note": "pooled candidate file cluster_01_candidate_pool.json is the authoritative list",
+  "pool_after_frame8": 852
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "phase": "2V",
+  "decided_by": "user (explicit choice via decision panel, 2026-11-28)",
+  "amendments": [
+    {
+      "check": "DOI_RESOLVES",
+      "skill_text": "DOI resolves via Europe PMC search (comprev-evidence-validator).",
+      "amended_criterion": "PASS when the DOI is registered at doi.org (Handle API responseCode 1), or resolves in CrossRef, DataCite, the arXiv API, or Europe PMC. FAIL only when it resolves in none of these.",
+      "rationale": "The user's request requires arXiv, NeurIPS/ICLR/ICML/AAAI and IEEE venues 'that PubMed does not index'. Europe PMC returns hitCount=0 for these, although the DOIs are registered: Phase 2V round 1 found all 526 failing DOIs in clusters 01-03 resolving at doi.org or arXiv."
+    },
+    {
+      "check": "FULLTEXT_HONEST and FULLTEXT_HONEST_v2",
+      "skill_text": "Retrieved document >15 KB AND contains a <body> tag.",
+      "amended_criterion": "For jats_xml/html routes: unchanged (>15 KB AND <body> present). For pdf routes: >15 KB AND >=5,000 characters of extracted body text excluding references. Metadata-only payloads fail under both.",
+      "rationale": "PDFs have no <body> tag, so the literal rule fails every genuinely retrieved PDF. The 5,000-character body-text floor preserves the check's purpose: a small metadata payload cannot be passed off as fulltext."
+    }
+  ],
+  "unchanged": "Every other check in comprev-evidence-validator applies as written. SATURATION_LOGGED keeps the skill's rule; non-firing is reported as a documented sanity-cap exit, not converted to a pass."
+}

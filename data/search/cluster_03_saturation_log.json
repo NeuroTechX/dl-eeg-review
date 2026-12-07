@@ -1,0 +1,3740 @@
+{
+ "cluster_id": "cluster_03",
+ "criterion": "<2% new unique in last 100",
+ "criterion_evaluation": "Frame 6 screened 1,324 further records in 13 full 100-record windows; new unique per 100 was 13, 24, 28, 20, 15, 7, 3, 8, 7, 8, 10, 11, 9. The minimum was 3 and the criterion (<2% in two consecutive windows) never fired. The lowest-yield channel was keyword search (one OpenAlex montage query returned 18 records with 1 new unique); snowball round 6 (OpenAlex forward cites of the frame-5 leakage/benchmark seeds, Semantic Scholar per-paper citations of extracted seeds 23-40, and OpenAlex referenced_works of extracted papers 161-200) still returned 15, 22 and 9 percent new unique respectively. Note: frames 1-5 used a relevance filter whose EEG regex matched 'erp' inside unrelated words; frame 6 corrected it to word-boundary matching, so frame-6 window values are slightly lower than they would have been under the earlier filter and are not exactly comparable to the earlier curve.",
+ "criterion_fired": false,
+ "cumulative_records_screened": 32184,
+ "cumulative_unique_relevant_candidates": 900,
+ "frame6_window_curve_new_unique_per_100": [
+  13,
+  24,
+  28,
+  20,
+  15,
+  7,
+  3,
+  8,
+  7,
+  8,
+  10,
+  11,
+  9
+ ],
+ "frames_completed": 6,
+ "papers_extracted_cumulative": 240,
+ "passes": [
+  {
+   "cumulative_screened": 1691,
+   "cumulative_unique": 631,
+   "new_unique_rate": 0.3732,
+   "new_unique_relevant": 631,
+   "pass_type": "forward_corpus",
+   "query_or_method": "anchor_forward_corpus.json records with verdict!=exclude",
+   "records_examined": 1691
+  },
+  {
+   "cumulative_screened": 1933,
+   "cumulative_unique": 659,
+   "new_unique_rate": 0.1157,
+   "new_unique_relevant": 28,
+   "pass_type": "backward_corpus",
+   "query_or_method": "anchor_backward_corpus.json (2010-2018 baseline)",
+   "records_examined": 242
+  },
+  {
+   "cumulative_screened": 2121,
+   "cumulative_unique": 701,
+   "new_unique_rate": 0.2234,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG deep learning input representation raw signal spectrogram",
+   "records_examined": 188
+  },
+  {
+   "cumulative_screened": 2316,
+   "cumulative_unique": 740,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 39,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG time-frequency representation convolutional neural network classification",
+   "records_examined": 195
+  },
+  {
+   "cumulative_screened": 2509,
+   "cumulative_unique": 798,
+   "new_unique_rate": 0.3005,
+   "new_unique_relevant": 58,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG preprocessing pipeline deep learning artifact removal",
+   "records_examined": 193
+  },
+  {
+   "cumulative_screened": 2702,
+   "cumulative_unique": 868,
+   "new_unique_rate": 0.3627,
+   "new_unique_relevant": 70,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:independent component analysis artifact removal EEG deep learning",
+   "records_examined": 193
+  },
+  {
+   "cumulative_screened": 2896,
+   "cumulative_unique": 902,
+   "new_unique_rate": 0.1753,
+   "new_unique_relevant": 34,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:artifact subspace reconstruction EEG automated cleaning",
+   "records_examined": 194
+  },
+  {
+   "cumulative_screened": 3087,
+   "cumulative_unique": 934,
+   "new_unique_rate": 0.1675,
+   "new_unique_relevant": 32,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG channel agnostic montage deep learning model",
+   "records_examined": 191
+  },
+  {
+   "cumulative_screened": 3282,
+   "cumulative_unique": 967,
+   "new_unique_rate": 0.1692,
+   "new_unique_relevant": 33,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG electrode channel embedding transformer spatial",
+   "records_examined": 195
+  },
+  {
+   "cumulative_screened": 3472,
+   "cumulative_unique": 978,
+   "new_unique_rate": 0.0579,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG source space reconstruction deep learning decoding",
+   "records_examined": 190
+  },
+  {
+   "cumulative_screened": 3668,
+   "cumulative_unique": 998,
+   "new_unique_rate": 0.102,
+   "new_unique_relevant": 20,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG topographic map image convolutional neural network emotion",
+   "records_examined": 196
+  },
+  {
+   "cumulative_screened": 3856,
+   "cumulative_unique": 1019,
+   "new_unique_rate": 0.1117,
+   "new_unique_relevant": 21,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG patch tokenization transformer input embedding",
+   "records_examined": 188
+  },
+  {
+   "cumulative_screened": 4051,
+   "cumulative_unique": 1124,
+   "new_unique_rate": 0.5385,
+   "new_unique_relevant": 105,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:data augmentation EEG deep learning classification",
+   "records_examined": 195
+  },
+  {
+   "cumulative_screened": 4241,
+   "cumulative_unique": 1134,
+   "new_unique_rate": 0.0526,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG normalization standardization deep learning preprocessing effect",
+   "records_examined": 190
+  },
+  {
+   "cumulative_screened": 4429,
+   "cumulative_unique": 1142,
+   "new_unique_rate": 0.0426,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG window length segmentation deep learning performance",
+   "records_examined": 188
+  },
+  {
+   "cumulative_screened": 4618,
+   "cumulative_unique": 1185,
+   "new_unique_rate": 0.2275,
+   "new_unique_relevant": 43,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:Riemannian geometry covariance tangent space EEG classification",
+   "records_examined": 189
+  },
+  {
+   "cumulative_screened": 4807,
+   "cumulative_unique": 1197,
+   "new_unique_rate": 0.0635,
+   "new_unique_relevant": 12,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:end-to-end learning raw EEG minimal preprocessing",
+   "records_examined": 189
+  },
+  {
+   "cumulative_screened": 4995,
+   "cumulative_unique": 1208,
+   "new_unique_rate": 0.0585,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:EEG missing channels interpolation deep learning robustness",
+   "records_examined": 188
+  },
+  {
+   "cumulative_screened": 5185,
+   "cumulative_unique": 1231,
+   "new_unique_rate": 0.1211,
+   "new_unique_relevant": 23,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:bandpass filter downsampling effect EEG decoding accuracy",
+   "records_examined": 190
+  },
+  {
+   "cumulative_screened": 5376,
+   "cumulative_unique": 1234,
+   "new_unique_rate": 0.0157,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "openalex:preprocessing reporting deep learning EEG review reproducibility",
+   "records_examined": 191
+  },
+  {
+   "cumulative_screened": 5383,
+   "cumulative_unique": 1239,
+   "new_unique_rate": 0.7143,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"input representation\"",
+   "records_examined": 7
+  },
+  {
+   "cumulative_screened": 5402,
+   "cumulative_unique": 1243,
+   "new_unique_rate": 0.2105,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:spectrogram AND abs:\"deep learning\"",
+   "records_examined": 19
+  },
+  {
+   "cumulative_screened": 5436,
+   "cumulative_unique": 1252,
+   "new_unique_rate": 0.2647,
+   "new_unique_relevant": 9,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:preprocessing AND abs:artifact",
+   "records_examined": 34
+  },
+  {
+   "cumulative_screened": 5508,
+   "cumulative_unique": 1308,
+   "new_unique_rate": 0.7778,
+   "new_unique_relevant": 56,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"data augmentation\"",
+   "records_examined": 72
+  },
+  {
+   "cumulative_screened": 5608,
+   "cumulative_unique": 1343,
+   "new_unique_rate": 0.35,
+   "new_unique_relevant": 35,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:tokenization OR abs:\"patch embedding\" AND abs:EEG",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened": 5653,
+   "cumulative_unique": 1354,
+   "new_unique_rate": 0.2444,
+   "new_unique_relevant": 11,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"channel\" AND abs:\"montage\"",
+   "records_examined": 45
+  },
+  {
+   "cumulative_screened": 5653,
+   "cumulative_unique": 1354,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:Riemannian",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 5653,
+   "cumulative_unique": 1354,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"raw signal\" AND abs:\"end-to-end\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 5653,
+   "cumulative_unique": 1354,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:wavelet AND abs:\"convolutional neural network\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 5653,
+   "cumulative_unique": 1354,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"source localization\" AND abs:\"deep learning\"",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 5839,
+   "cumulative_unique": 1396,
+   "new_unique_rate": 0.2258,
+   "new_unique_relevant": 42,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"deep learning\" AND \"preprocessing\")",
+   "records_examined": 186
+  },
+  {
+   "cumulative_screened": 5940,
+   "cumulative_unique": 1436,
+   "new_unique_rate": 0.396,
+   "new_unique_relevant": 40,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"data augmentation\" AND \"deep learning\")",
+   "records_examined": 101
+  },
+  {
+   "cumulative_screened": 5997,
+   "cumulative_unique": 1463,
+   "new_unique_rate": 0.4737,
+   "new_unique_relevant": 27,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"artifact removal\" AND (\"neural network\" OR \"deep learning\"))",
+   "records_examined": 57
+  },
+  {
+   "cumulative_screened": 6195,
+   "cumulative_unique": 1508,
+   "new_unique_rate": 0.2273,
+   "new_unique_relevant": 45,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND (\"spectrogram\" OR \"time-frequency\") AND \"convolutional\")",
+   "records_examined": 198
+  },
+  {
+   "cumulative_screened": 6309,
+   "cumulative_unique": 1545,
+   "new_unique_rate": 0.3246,
+   "new_unique_relevant": 37,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"independent component analysis\" AND \"automatic\")",
+   "records_examined": 114
+  },
+  {
+   "cumulative_screened": 6349,
+   "cumulative_unique": 1551,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"channel selection\" AND \"deep learning\")",
+   "records_examined": 40
+  },
+  {
+   "cumulative_screened": 6362,
+   "cumulative_unique": 1552,
+   "new_unique_rate": 0.0769,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"topographic\" AND \"convolutional neural network\")",
+   "records_examined": 13
+  },
+  {
+   "cumulative_screened": 6561,
+   "cumulative_unique": 1595,
+   "new_unique_rate": 0.2161,
+   "new_unique_relevant": 43,
+   "pass_type": "keyword_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(\"EEG\" AND \"Riemannian\")",
+   "records_examined": 199
+  },
+  {
+   "cumulative_screened": 6661,
+   "cumulative_unique": 1595,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (deep learning[tiab]) AND (preprocessing[tiab] OR pre-processing[tiab])",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened": 6759,
+   "cumulative_unique": 1603,
+   "new_unique_rate": 0.0816,
+   "new_unique_relevant": 8,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (data augmentation[tiab])",
+   "records_examined": 98
+  },
+  {
+   "cumulative_screened": 6827,
+   "cumulative_unique": 1604,
+   "new_unique_rate": 0.0147,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (artifact[tiab]) AND (removal[tiab]) AND (neural network[tiab] OR deep learning[tiab])",
+   "records_examined": 68
+  },
+  {
+   "cumulative_screened": 6927,
+   "cumulative_unique": 1604,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(electroencephalography[MeSH Terms]) AND (time-frequency[tiab]) AND (convolutional[tiab])",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened": 7026,
+   "cumulative_unique": 1608,
+   "new_unique_rate": 0.0404,
+   "new_unique_relevant": 4,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (channel selection[tiab] OR montage[tiab]) AND (deep learning[tiab] OR neural network[tiab])",
+   "records_examined": 99
+  },
+  {
+   "cumulative_screened": 7118,
+   "cumulative_unique": 1609,
+   "new_unique_rate": 0.0109,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (input representation[tiab] OR feature representation[tiab]) AND (deep[tiab])",
+   "records_examined": 92
+  },
+  {
+   "cumulative_screened": 7118,
+   "cumulative_unique": 1609,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=NeurIPS/ICLR/ICML/AAAI proceedings]:EEG electroencephalography representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7318,
+   "cumulative_unique": 1661,
+   "new_unique_rate": 0.26,
+   "new_unique_relevant": 52,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=IEEE TNSRE]:EEG preprocessing representation deep learning",
+   "records_examined": 200
+  },
+  {
+   "cumulative_screened": 7375,
+   "cumulative_unique": 1671,
+   "new_unique_rate": 0.1754,
+   "new_unique_relevant": 10,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=IEEE TBME]:EEG deep learning input representation",
+   "records_examined": 57
+  },
+  {
+   "cumulative_screened": 7447,
+   "cumulative_unique": 1689,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 18,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=J Neural Eng]:EEG deep learning preprocessing augmentation representation",
+   "records_examined": 72
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": 0.2394,
+   "new_unique_relevant": 34,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=IEEE TAFFC/JBHI]:EEG deep learning representation preprocessing",
+   "records_examined": 142
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=NeurIPS]:EEG representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=ICLR]:EEG representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=ICML]:EEG representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=AAAI]:EEG representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7589,
+   "cumulative_unique": 1723,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:Riemannian",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7593,
+   "cumulative_unique": 1724,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"raw signal\" AND abs:\"end-to-end\"",
+   "records_examined": 4
+  },
+  {
+   "cumulative_screened": 7608,
+   "cumulative_unique": 1727,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 3,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:wavelet AND abs:\"convolutional neural network\"",
+   "records_examined": 15
+  },
+  {
+   "cumulative_screened": 7615,
+   "cumulative_unique": 1729,
+   "new_unique_rate": 0.2857,
+   "new_unique_relevant": 2,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"source localization\" AND abs:\"deep learning\"",
+   "records_examined": 7
+  },
+  {
+   "cumulative_screened": 7648,
+   "cumulative_unique": 1734,
+   "new_unique_rate": 0.1515,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:normalization AND abs:\"deep learning\"",
+   "records_examined": 33
+  },
+  {
+   "cumulative_screened": 7697,
+   "cumulative_unique": 1749,
+   "new_unique_rate": 0.3061,
+   "new_unique_relevant": 15,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=NeurIPS]:EEG electroencephalography brain signal",
+   "records_examined": 49
+  },
+  {
+   "cumulative_screened": 7731,
+   "cumulative_unique": 1754,
+   "new_unique_rate": 0.1471,
+   "new_unique_relevant": 5,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=ICLR]:EEG electroencephalography brain signal",
+   "records_examined": 34
+  },
+  {
+   "cumulative_screened": 7762,
+   "cumulative_unique": 1756,
+   "new_unique_rate": 0.0645,
+   "new_unique_relevant": 2,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=ICML]:EEG electroencephalography brain signal",
+   "records_examined": 31
+  },
+  {
+   "cumulative_screened": 7809,
+   "cumulative_unique": 1764,
+   "new_unique_rate": 0.1702,
+   "new_unique_relevant": 8,
+   "pass_type": "venue_openalex",
+   "query_or_method": "openalex[venue=AAAI]:EEG electroencephalography brain signal",
+   "records_examined": 47
+  },
+  {
+   "cumulative_screened": 7809,
+   "cumulative_unique": 1764,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG input representation deep learning spectrogram raw",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7908,
+   "cumulative_unique": 1821,
+   "new_unique_rate": 0.5758,
+   "new_unique_relevant": 57,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG data augmentation deep learning survey",
+   "records_examined": 99
+  },
+  {
+   "cumulative_screened": 7908,
+   "cumulative_unique": 1821,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG preprocessing effect deep learning performance",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7908,
+   "cumulative_unique": 1821,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:channel agnostic EEG model montage mismatch",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7908,
+   "cumulative_unique": 1821,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG tokenization patch transformer representation",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 7908,
+   "cumulative_unique": 1821,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "keyword_semanticscholar",
+   "query_or_method": "semantic_scholar:Riemannian EEG classification covariance",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened": 9042,
+   "cumulative_unique": 1955,
+   "new_unique_rate": 0.1182,
+   "new_unique_relevant": 134,
+   "pass_type": "snowball_round_1_backward",
+   "query_or_method": "openalex referenced_works of top-49 cited cluster_03 seeds",
+   "records_examined": 1134
+  },
+  {
+   "cumulative_screened": 13934,
+   "cumulative_unique": 2360,
+   "new_unique_rate": 0.0828,
+   "new_unique_relevant": 405,
+   "pass_type": "snowball_round_1_forward",
+   "query_or_method": "openalex cites: of top-49 cited cluster_03 seeds",
+   "records_examined": 4892
+  },
+  {
+   "cumulative_screened": 15051,
+   "cumulative_unique": 2422,
+   "new_unique_rate": 0.0555,
+   "new_unique_relevant": 62,
+   "pass_type": "snowball_round_2_backward",
+   "query_or_method": "openalex referenced_works of top-50 cited cluster_03 seeds",
+   "records_examined": 1117
+  },
+  {
+   "cumulative_screened": 20024,
+   "cumulative_unique": 2732,
+   "new_unique_rate": 0.0623,
+   "new_unique_relevant": 310,
+   "pass_type": "snowball_round_2_forward",
+   "query_or_method": "openalex cites: of top-50 cited cluster_03 seeds",
+   "records_examined": 4973
+  },
+  {
+   "cumulative_unique": 2766,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 34,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG source reconstruction deep learning decoding cortical",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2805,
+   "new_unique_rate": 0.195,
+   "new_unique_relevant": 39,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG channel dropout robustness electrode interpolation deep learning",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2846,
+   "new_unique_rate": 0.205,
+   "new_unique_relevant": 41,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:sleep staging raw signal versus spectrogram input deep learning comparison",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2871,
+   "new_unique_rate": 0.125,
+   "new_unique_relevant": 25,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG preprocessing ablation study deep learning effect of filtering",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2905,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 34,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG re-referencing average reference deep learning classification effect",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2968,
+   "new_unique_rate": 0.315,
+   "new_unique_relevant": 63,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:autoreject automated epoch rejection EEG machine learning",
+   "records_examined": 200
+  },
+  {
+   "cumulative_unique": 2969,
+   "new_unique_rate": 0.0833,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"tokenizer\" AND abs:quantization",
+   "records_examined": 12
+  },
+  {
+   "cumulative_unique": 2974,
+   "new_unique_rate": 0.5556,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"preprocessing\" AND abs:\"ablation\"",
+   "records_examined": 9
+  },
+  {
+   "cumulative_unique": 2979,
+   "new_unique_rate": 0.3125,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"channel\" AND abs:\"interpolation\"",
+   "records_examined": 16
+  },
+  {
+   "cumulative_unique": 2988,
+   "new_unique_rate": 0.5,
+   "new_unique_relevant": 9,
+   "pass_type": "expansion_arxiv",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"topographic\" AND abs:\"representation\"",
+   "records_examined": 18
+  },
+  {
+   "cumulative_unique": 2989,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"autoreject\")",
+   "records_examined": 3
+  },
+  {
+   "cumulative_unique": 2989,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"re-referencing\" AND (\"deep learning\" OR \"neural network\"))",
+   "records_examined": 3
+  },
+  {
+   "cumulative_unique": 2991,
+   "new_unique_rate": 0.1818,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"source space\" AND (\"deep learning\" OR \"convolutional\"))",
+   "records_examined": 11
+  },
+  {
+   "cumulative_unique": 2995,
+   "new_unique_rate": 0.6667,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"window length\" AND (\"deep learning\" OR \"convolutional\"))",
+   "records_examined": 6
+  },
+  {
+   "cumulative_unique": 3001,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (\"source space\"[tiab] OR \"source localization\"[tiab]) AND (deep[tiab])",
+   "records_examined": 100
+  },
+  {
+   "cumulative_unique": 3003,
+   "new_unique_rate": 0.0238,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (normalization[tiab] OR standardization[tiab]) AND (deep learning[tiab] OR convolutional[tiab])",
+   "records_examined": 84
+  },
+  {
+   "cumulative_unique": 3003,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_pubmed",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (window[tiab]) AND (deep learning[tiab]) AND (length[tiab] OR size[tiab])",
+   "records_examined": 20
+  },
+  {
+   "cumulative_unique": 3003,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG preprocessing pipeline effect on deep learning accuracy",
+   "records_examined": 0
+  },
+  {
+   "cumulative_unique": 3003,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG montage mismatch channel embedding model",
+   "records_examined": 0
+  },
+  {
+   "cumulative_unique": 3003,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_semanticscholar",
+   "query_or_method": "semantic_scholar:spectrogram versus raw EEG input convolutional network comparison",
+   "records_examined": 0
+  },
+  {
+   "cumulative_unique": 3020,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG data augmentation benchmark comparison",
+   "records_examined": 100
+  },
+  {
+   "cumulative_unique": 3020,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_semanticscholar",
+   "query_or_method": "semantic_scholar:EEG source space deep learning decoding",
+   "records_examined": 0
+  },
+  {
+   "new_unique_rate": 0.0959,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG tokenizer codebook residual vector quantization",
+   "records_examined": 146
+  },
+  {
+   "new_unique_rate": 0.1525,
+   "new_unique_relevant": 61,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG patch embedding masked modelling input length",
+   "records_examined": 400
+  },
+  {
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 38,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG spherical spline interpolation deep learning",
+   "records_examined": 400
+  },
+  {
+   "new_unique_rate": 0.04,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_openalex",
+   "query_or_method": "openalex:EEG autoreject artifact subspace reconstruction pipeline",
+   "records_examined": 50
+  },
+  {
+   "new_unique_rate": 0.0714,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:EEG spherical spline interpolation",
+   "records_examined": 14
+  },
+  {
+   "new_unique_rate": 0.1519,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:EEG artifact subspace reconstruction autoreject deep learning",
+   "records_examined": 79
+  },
+  {
+   "new_unique_rate": 0.205,
+   "new_unique_relevant": 41,
+   "pass_type": "expansion_europepmc",
+   "query_or_method": "europe_pmc:EEG input representation raw vs spectrogram deep learning",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_pubmed",
+   "query_or_method": "pubmed:EEG artifact subspace reconstruction autoreject",
+   "records_examined": 49
+  },
+  {
+   "new_unique_rate": 0.0124,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_pubmed",
+   "query_or_method": "pubmed:EEG data augmentation deep learning",
+   "records_examined": 161
+  },
+  {
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_openalex_venue",
+   "query_or_method": "openalex:venue[IEEE Transactions on Neural Systems and ] 2024-2026 preprocessing/representation",
+   "records_examined": 18
+  },
+  {
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_openalex_venue",
+   "query_or_method": "openalex:venue[IEEE Transactions on Biomedical Engineer] 2024-2026 preprocessing/representation",
+   "records_examined": 4
+  },
+  {
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_openalex_venue",
+   "query_or_method": "openalex:venue[IEEE Journal of Biomedical and Health In] 2024-2026 preprocessing/representation",
+   "records_examined": 17
+  },
+  {
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_openalex_venue",
+   "query_or_method": "openalex:venue[Journal of Neural Engineering] 2024-2026 preprocessing/representation",
+   "records_examined": 33
+  },
+  {
+   "new_unique_rate": 0.1957,
+   "new_unique_relevant": 118,
+   "pass_type": "snowball_round_3",
+   "query_or_method": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "records_examined": 603
+  },
+  {
+   "cumulative_unique": 3342,
+   "new_unique_rate": 0.165,
+   "new_unique_relevant": 33,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG data augmentation generative adversarial diffusion model classification",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3451,
+   "new_unique_rate": 0.545,
+   "new_unique_relevant": 109,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG electrode position embedding coordinates channel order permutation",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3497,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 46,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG filter bank frequency band selection deep learning input",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3527,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 30,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG robustness to noise and artifacts deep learning degradation evaluation",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3583,
+   "new_unique_rate": 0.28,
+   "new_unique_relevant": 56,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:sleep EEG preprocessing effect automatic sleep staging deep learning",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3610,
+   "new_unique_rate": 0.3253,
+   "new_unique_relevant": 27,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG multitaper spectrogram input deep neural network seizure detection",
+   "records_examined": 83,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3661,
+   "new_unique_rate": 0.255,
+   "new_unique_relevant": 51,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG signal quality channel rejection pipeline machine learning benchmark",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3689,
+   "new_unique_rate": 0.14,
+   "new_unique_relevant": 28,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG transformer input segmentation patch length ablation",
+   "records_examined": 200,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3692,
+   "new_unique_rate": 0.4286,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"diffusion model\" AND abs:augmentation",
+   "records_examined": 7,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3693,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "arxiv:abs:EEG AND (abs:\"channel-agnostic\" OR abs:\"electrode-agnostic\" OR abs:\"montage-agnostic\")",
+   "records_examined": 3,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3694,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"positional encoding\" AND abs:electrode",
+   "records_examined": 5,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3702,
+   "new_unique_rate": 0.5333,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"artifact removal\" AND abs:\"deep learning\"",
+   "records_examined": 15,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3703,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "arxiv:abs:EEG AND abs:\"spatial filtering\" AND abs:\"neural network\" AND abs:preprocessing",
+   "records_examined": 4,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3711,
+   "new_unique_rate": 0.0816,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"generative adversarial\" AND augmentation)",
+   "records_examined": 98,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3728,
+   "new_unique_rate": 0.1809,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"filter bank\" AND (\"deep learning\" OR convolutional))",
+   "records_examined": 94,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3729,
+   "new_unique_rate": 0.1667,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"electrode montage\" AND (\"deep learning\" OR transformer))",
+   "records_examined": 6,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3743,
+   "new_unique_rate": 0.35,
+   "new_unique_relevant": 14,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"preprocessing\" AND \"reporting\" AND (checklist OR reproducib*))",
+   "records_examined": 40,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3743,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (independent component analysis[tiab]) AND (automatic[tiab]) AND (classif*[tiab])",
+   "records_examined": 50,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3743,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (augmentation[tiab]) AND (generative[tiab] OR GAN[tiab])",
+   "records_examined": 63,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3745,
+   "new_unique_rate": 0.0339,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (filter bank[tiab]) AND (convolutional[tiab] OR network[tiab])",
+   "records_examined": 59,
+   "status": "ok"
+  },
+  {
+   "cumulative_unique": 3897,
+   "new_unique_rate": 0.3602,
+   "new_unique_relevant": 152,
+   "pass_type": "snowball_round_4_forward_s2",
+   "query_or_method": "semantic_scholar per-paper citations on 6 extracted seeds",
+   "records_examined": 422,
+   "status": "ok"
+  },
+  {
+   "cumulative_screened_in": 164,
+   "cumulative_unique": 15041,
+   "new_unique_rate": 0.1429,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG tokenisation codebook ablation",
+   "records_examined": 14
+  },
+  {
+   "cumulative_screened_in": 233,
+   "cumulative_unique": 15046,
+   "new_unique_rate": 0.05,
+   "new_unique_relevant": 5,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG topographic map image representation deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 298,
+   "cumulative_unique": 15054,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG channel normalization standardization deep learning input scaling",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 349,
+   "cumulative_unique": 15055,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG source space input deep learning decoding cortical",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 393,
+   "cumulative_unique": 15055,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG preprocessing reporting reproducibility deep learning review",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 465,
+   "cumulative_unique": 15056,
+   "new_unique_rate": 0.01,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "openalex:EEG patch embedding temporal window transformer ablation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 465,
+   "cumulative_unique": 15056,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND \"source space\" AND (\"foundation model\" OR pretrain*))",
+   "records_examined": 0
+  },
+  {
+   "cumulative_screened_in": 473,
+   "cumulative_unique": 15060,
+   "new_unique_rate": 0.3333,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND (\"topographic map\" OR topomap) AND (\"deep learning\" OR convolutional))",
+   "records_examined": 12
+  },
+  {
+   "cumulative_screened_in": 485,
+   "cumulative_unique": 15061,
+   "new_unique_rate": 0.0588,
+   "new_unique_relevant": 1,
+   "pass_type": "expansion",
+   "query_or_method": "europe_pmc:TITLE_ABS:(EEG AND (normalization OR standardization) AND (\"deep learning\" OR transformer) AND (session OR subject))",
+   "records_examined": 17
+  },
+  {
+   "cumulative_screened_in": 489,
+   "cumulative_unique": 15065,
+   "new_unique_rate": 0.3077,
+   "new_unique_relevant": 4,
+   "pass_type": "expansion",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (montage[tiab]) AND (harmoni*[tiab] OR align*[tiab])",
+   "records_examined": 13
+  },
+  {
+   "cumulative_screened_in": 489,
+   "cumulative_unique": 15065,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion",
+   "query_or_method": "pubmed:(EEG[tiab]) AND (topographic[tiab]) AND (image[tiab] OR map[tiab]) AND (deep learning[tiab] OR convolutional[tiab])",
+   "records_examined": 17
+  },
+  {
+   "cumulative_screened_in": 526,
+   "cumulative_unique": 15088,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 1)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 564,
+   "cumulative_unique": 15105,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 2)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 601,
+   "cumulative_unique": 15118,
+   "new_unique_rate": 0.13,
+   "new_unique_relevant": 13,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 3)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 645,
+   "cumulative_unique": 15143,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 25,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 4)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 681,
+   "cumulative_unique": 15161,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 5)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 726,
+   "cumulative_unique": 15186,
+   "new_unique_rate": 0.25,
+   "new_unique_relevant": 25,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 6)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 759,
+   "cumulative_unique": 15203,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 7)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 800,
+   "cumulative_unique": 15221,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 8)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 834,
+   "cumulative_unique": 15240,
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 9)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 864,
+   "cumulative_unique": 15256,
+   "new_unique_rate": 0.16,
+   "new_unique_relevant": 16,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 10)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 895,
+   "cumulative_unique": 15277,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 21,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 11)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 934,
+   "cumulative_unique": 15295,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 12)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 974,
+   "cumulative_unique": 15321,
+   "new_unique_rate": 0.26,
+   "new_unique_relevant": 26,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 13)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1013,
+   "cumulative_unique": 15344,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 14)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1053,
+   "cumulative_unique": 15365,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 21,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 15)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1077,
+   "cumulative_unique": 15378,
+   "new_unique_rate": 0.13,
+   "new_unique_relevant": 13,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 16)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1113,
+   "cumulative_unique": 15397,
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 17)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1154,
+   "cumulative_unique": 15419,
+   "new_unique_rate": 0.22,
+   "new_unique_relevant": 22,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 18)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1188,
+   "cumulative_unique": 15434,
+   "new_unique_rate": 0.15,
+   "new_unique_relevant": 15,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 19)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1223,
+   "cumulative_unique": 15455,
+   "new_unique_rate": 0.21,
+   "new_unique_relevant": 21,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 20)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1250,
+   "cumulative_unique": 15474,
+   "new_unique_rate": 0.3167,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex backward refs of 89 recent extracted (chunk 21)",
+   "records_examined": 60
+  },
+  {
+   "cumulative_screened_in": 1289,
+   "cumulative_unique": 15485,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 1)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1343,
+   "cumulative_unique": 15523,
+   "new_unique_rate": 0.38,
+   "new_unique_relevant": 38,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 2)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1378,
+   "cumulative_unique": 15550,
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 27,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 3)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1428,
+   "cumulative_unique": 15581,
+   "new_unique_rate": 0.31,
+   "new_unique_relevant": 31,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 4)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1475,
+   "cumulative_unique": 15599,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 5)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1515,
+   "cumulative_unique": 15618,
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 6)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1550,
+   "cumulative_unique": 15646,
+   "new_unique_rate": 0.28,
+   "new_unique_relevant": 28,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 7)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1587,
+   "cumulative_unique": 15665,
+   "new_unique_rate": 0.19,
+   "new_unique_relevant": 19,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 8)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1610,
+   "cumulative_unique": 15677,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 9)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1637,
+   "cumulative_unique": 15677,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 10)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1655,
+   "cumulative_unique": 15683,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 11)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1686,
+   "cumulative_unique": 15691,
+   "new_unique_rate": 0.08,
+   "new_unique_relevant": 8,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "openalex forward cites of top-12 seeds (chunk 12)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1733,
+   "cumulative_unique": 15693,
+   "new_unique_rate": 0.02,
+   "new_unique_relevant": 2,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 1)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1807,
+   "cumulative_unique": 15741,
+   "new_unique_rate": 0.48,
+   "new_unique_relevant": 48,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 2)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1853,
+   "cumulative_unique": 15765,
+   "new_unique_rate": 0.24,
+   "new_unique_relevant": 24,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 3)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1913,
+   "cumulative_unique": 15806,
+   "new_unique_rate": 0.41,
+   "new_unique_relevant": 41,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 4)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 1981,
+   "cumulative_unique": 15846,
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 40,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 5)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2005,
+   "cumulative_unique": 15846,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 6)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2047,
+   "cumulative_unique": 15873,
+   "new_unique_rate": 0.27,
+   "new_unique_relevant": 27,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 7)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2082,
+   "cumulative_unique": 15893,
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 20,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 8)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2119,
+   "cumulative_unique": 15916,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 9)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 2167,
+   "cumulative_unique": 15916,
+   "new_unique_rate": 0.0,
+   "new_unique_relevant": 0,
+   "pass_type": "snowball_round_5",
+   "query_or_method": "semantic_scholar per-paper citations seeds 13-22 (chunk 10)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_screened_in": 734,
+   "cumulative_unique": 15918,
+   "new_unique_rate": 0.0556,
+   "new_unique_relevant": 1,
+   "pass_type": "keyword_openalex",
+   "query_or_method": "keyword_openalex:EEG channel-agnostic positional encoding permutation invariance montage",
+   "records_examined": 18
+  },
+  {
+   "cumulative_screened_in": 744,
+   "cumulative_unique": 15928,
+   "new_unique_rate": 0.3704,
+   "new_unique_relevant": 10,
+   "pass_type": "keyword_europe_pmc",
+   "query_or_method": "keyword_europe_pmc:TITLE_ABS:(EEG AND (\"data leakage\" OR \"segment leakage\" OR \"subject leakage\") AND (deep learning OR classification))",
+   "records_examined": 27
+  },
+  {
+   "cumulative_screened_in": 749,
+   "cumulative_unique": 15952,
+   "new_unique_rate": 0.0725,
+   "new_unique_relevant": 5,
+   "pass_type": "keyword_pubmed",
+   "query_or_method": "keyword_pubmed:(EEG) AND (source space OR source reconstruction OR source localization) AND (deep learning OR neural network)",
+   "records_examined": 69
+  },
+  {
+   "cumulative_screened_in": 755,
+   "cumulative_unique": 15958,
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 6,
+   "pass_type": "keyword_europe_pmc",
+   "query_or_method": "keyword_europe_pmc:TITLE_ABS:(EEG AND (\"input representation\" OR \"signal representation\") AND (deep learning OR neural network))",
+   "records_examined": 15
+  },
+  {
+   "cumulative_screened_in": 770,
+   "cumulative_unique": 15999,
+   "new_unique_rate": 0.2113,
+   "new_unique_relevant": 15,
+   "pass_type": "snowball_round_6",
+   "query_or_method": "snowball_round_6:openalex forward cites of frame-5 leakage/benchmark seeds",
+   "records_examined": 71
+  },
+  {
+   "cumulative_screened_in": 823,
+   "cumulative_unique": 16144,
+   "new_unique_rate": 0.2208,
+   "new_unique_relevant": 53,
+   "pass_type": "snowball_round_6",
+   "query_or_method": "snowball_round_6:semantic_scholar per-paper /citations on extracted seeds 23-40",
+   "records_examined": 240
+  },
+  {
+   "cumulative_screened_in": 900,
+   "cumulative_unique": 16597,
+   "new_unique_rate": 0.0871,
+   "new_unique_relevant": 77,
+   "pass_type": "snowball_round_6",
+   "query_or_method": "snowball_round_6:openalex referenced_works of extracted papers 161-200",
+   "records_examined": 884
+  }
+ ],
+ "per_100_window_curve": [
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 35,
+   "rate": 0.35,
+   "window_end": 100,
+   "window_start": 0
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 34,
+   "rate": 0.34,
+   "window_end": 200,
+   "window_start": 100
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 38,
+   "rate": 0.38,
+   "window_end": 300,
+   "window_start": 200
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 32,
+   "rate": 0.32,
+   "window_end": 400,
+   "window_start": 300
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 46,
+   "rate": 0.46,
+   "window_end": 500,
+   "window_start": 400
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 37,
+   "rate": 0.37,
+   "window_end": 600,
+   "window_start": 500
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 28,
+   "rate": 0.28,
+   "window_end": 700,
+   "window_start": 600
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 37,
+   "rate": 0.37,
+   "window_end": 800,
+   "window_start": 700
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 31,
+   "rate": 0.31,
+   "window_end": 900,
+   "window_start": 800
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 32,
+   "rate": 0.32,
+   "window_end": 1000,
+   "window_start": 900
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 35,
+   "rate": 0.35,
+   "window_end": 1100,
+   "window_start": 1000
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 38,
+   "rate": 0.38,
+   "window_end": 1200,
+   "window_start": 1100
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 28,
+   "rate": 0.28,
+   "window_end": 1300,
+   "window_start": 1200
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 45,
+   "rate": 0.45,
+   "window_end": 1400,
+   "window_start": 1300
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 42,
+   "rate": 0.42,
+   "window_end": 1500,
+   "window_start": 1400
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 48,
+   "rate": 0.48,
+   "window_end": 1600,
+   "window_start": 1500
+  },
+  {
+   "dominant_pass": "forward_corpus",
+   "new_unique": 45,
+   "rate": 0.45,
+   "window_end": 1700,
+   "window_start": 1600
+  },
+  {
+   "dominant_pass": "backward_corpus",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 1800,
+   "window_start": 1700
+  },
+  {
+   "dominant_pass": "backward_corpus",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 1900,
+   "window_start": 1800
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 2000,
+   "window_start": 1900
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 21,
+   "rate": 0.21,
+   "window_end": 2100,
+   "window_start": 2000
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 22,
+   "rate": 0.22,
+   "window_end": 2200,
+   "window_start": 2100
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 2300,
+   "window_start": 2200
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 31,
+   "rate": 0.31,
+   "window_end": 2400,
+   "window_start": 2300
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 30,
+   "rate": 0.3,
+   "window_end": 2500,
+   "window_start": 2400
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 37,
+   "rate": 0.37,
+   "window_end": 2600,
+   "window_start": 2500
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 32,
+   "rate": 0.32,
+   "window_end": 2700,
+   "window_start": 2600
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 27,
+   "rate": 0.27,
+   "window_end": 2800,
+   "window_start": 2700
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 2900,
+   "window_start": 2800
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 3000,
+   "window_start": 2900
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 3100,
+   "window_start": 3000
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 3200,
+   "window_start": 3100
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 3300,
+   "window_start": 3200
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 3400,
+   "window_start": 3300
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 3500,
+   "window_start": 3400
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 3600,
+   "window_start": 3500
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 3700,
+   "window_start": 3600
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 3800,
+   "window_start": 3700
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 29,
+   "rate": 0.29,
+   "window_end": 3900,
+   "window_start": 3800
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 61,
+   "rate": 0.61,
+   "window_end": 4000,
+   "window_start": 3900
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 4100,
+   "window_start": 4000
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 4200,
+   "window_start": 4100
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 4300,
+   "window_start": 4200
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 4400,
+   "window_start": 4300
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 19,
+   "rate": 0.19,
+   "window_end": 4500,
+   "window_start": 4400
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 4600,
+   "window_start": 4500
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 4700,
+   "window_start": 4600
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 4800,
+   "window_start": 4700
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 4900,
+   "window_start": 4800
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 5000,
+   "window_start": 4900
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 5100,
+   "window_start": 5000
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 5200,
+   "window_start": 5100
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 5300,
+   "window_start": 5200
+  },
+  {
+   "dominant_pass": "keyword_openalex",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 5400,
+   "window_start": 5300
+  },
+  {
+   "dominant_pass": "keyword_arxiv",
+   "new_unique": 58,
+   "rate": 0.58,
+   "window_end": 5500,
+   "window_start": 5400
+  },
+  {
+   "dominant_pass": "keyword_arxiv",
+   "new_unique": 40,
+   "rate": 0.4,
+   "window_end": 5600,
+   "window_start": 5500
+  },
+  {
+   "dominant_pass": "keyword_arxiv",
+   "new_unique": 25,
+   "rate": 0.25,
+   "window_end": 5700,
+   "window_start": 5600
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 21,
+   "rate": 0.21,
+   "window_end": 5800,
+   "window_start": 5700
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 34,
+   "rate": 0.34,
+   "window_end": 5900,
+   "window_start": 5800
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 44,
+   "rate": 0.44,
+   "window_end": 6000,
+   "window_start": 5900
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 6100,
+   "window_start": 6000
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 22,
+   "rate": 0.22,
+   "window_end": 6200,
+   "window_start": 6100
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 30,
+   "rate": 0.3,
+   "window_end": 6300,
+   "window_start": 6200
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 20,
+   "rate": 0.2,
+   "window_end": 6400,
+   "window_start": 6300
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 25,
+   "rate": 0.25,
+   "window_end": 6500,
+   "window_start": 6400
+  },
+  {
+   "dominant_pass": "keyword_europepmc",
+   "new_unique": 10,
+   "rate": 0.1,
+   "window_end": 6600,
+   "window_start": 6500
+  },
+  {
+   "dominant_pass": "keyword_pubmed",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 6700,
+   "window_start": 6600
+  },
+  {
+   "dominant_pass": "keyword_pubmed",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 6800,
+   "window_start": 6700
+  },
+  {
+   "dominant_pass": "keyword_pubmed",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 6900,
+   "window_start": 6800
+  },
+  {
+   "dominant_pass": "keyword_pubmed",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 7000,
+   "window_start": 6900
+  },
+  {
+   "dominant_pass": "keyword_pubmed",
+   "new_unique": 1,
+   "rate": 0.01,
+   "window_end": 7100,
+   "window_start": 7000
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 7200,
+   "window_start": 7100
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 30,
+   "rate": 0.3,
+   "window_end": 7300,
+   "window_start": 7200
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 19,
+   "rate": 0.19,
+   "window_end": 7400,
+   "window_start": 7300
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 24,
+   "rate": 0.24,
+   "window_end": 7500,
+   "window_start": 7400
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 27,
+   "rate": 0.27,
+   "window_end": 7600,
+   "window_start": 7500
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 7700,
+   "window_start": 7600
+  },
+  {
+   "dominant_pass": "venue_openalex",
+   "new_unique": 15,
+   "rate": 0.15,
+   "window_end": 7800,
+   "window_start": 7700
+  },
+  {
+   "dominant_pass": "keyword_semanticscholar",
+   "new_unique": 51,
+   "rate": 0.51,
+   "window_end": 7900,
+   "window_start": 7800
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 8000,
+   "window_start": 7900
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 8100,
+   "window_start": 8000
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 8200,
+   "window_start": 8100
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 8300,
+   "window_start": 8200
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 8400,
+   "window_start": 8300
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 8500,
+   "window_start": 8400
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 8600,
+   "window_start": 8500
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 8700,
+   "window_start": 8600
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 8800,
+   "window_start": 8700
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 15,
+   "rate": 0.15,
+   "window_end": 8900,
+   "window_start": 8800
+  },
+  {
+   "dominant_pass": "snowball_round_1_backward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 9000,
+   "window_start": 8900
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 9100,
+   "window_start": 9000
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 9200,
+   "window_start": 9100
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 7,
+   "rate": 0.07,
+   "window_end": 9300,
+   "window_start": 9200
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 9400,
+   "window_start": 9300
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 9500,
+   "window_start": 9400
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 9600,
+   "window_start": 9500
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 9700,
+   "window_start": 9600
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 9800,
+   "window_start": 9700
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 1,
+   "rate": 0.01,
+   "window_end": 9900,
+   "window_start": 9800
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 10000,
+   "window_start": 9900
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 10100,
+   "window_start": 10000
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 10200,
+   "window_start": 10100
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 10300,
+   "window_start": 10200
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 10400,
+   "window_start": 10300
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 10500,
+   "window_start": 10400
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 10600,
+   "window_start": 10500
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 10700,
+   "window_start": 10600
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 10800,
+   "window_start": 10700
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 10900,
+   "window_start": 10800
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 11000,
+   "window_start": 10900
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 11100,
+   "window_start": 11000
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 11200,
+   "window_start": 11100
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 11300,
+   "window_start": 11200
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 11400,
+   "window_start": 11300
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 11500,
+   "window_start": 11400
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 11600,
+   "window_start": 11500
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 11700,
+   "window_start": 11600
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 11800,
+   "window_start": 11700
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 11900,
+   "window_start": 11800
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 12000,
+   "window_start": 11900
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 12100,
+   "window_start": 12000
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 13,
+   "rate": 0.13,
+   "window_end": 12200,
+   "window_start": 12100
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 12300,
+   "window_start": 12200
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 12400,
+   "window_start": 12300
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 12500,
+   "window_start": 12400
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 15,
+   "rate": 0.15,
+   "window_end": 12600,
+   "window_start": 12500
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 21,
+   "rate": 0.21,
+   "window_end": 12700,
+   "window_start": 12600
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 15,
+   "rate": 0.15,
+   "window_end": 12800,
+   "window_start": 12700
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 12900,
+   "window_start": 12800
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 13000,
+   "window_start": 12900
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 22,
+   "rate": 0.22,
+   "window_end": 13100,
+   "window_start": 13000
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 13200,
+   "window_start": 13100
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 1,
+   "rate": 0.01,
+   "window_end": 13300,
+   "window_start": 13200
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 13400,
+   "window_start": 13300
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 13500,
+   "window_start": 13400
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 13600,
+   "window_start": 13500
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 13700,
+   "window_start": 13600
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 13800,
+   "window_start": 13700
+  },
+  {
+   "dominant_pass": "snowball_round_1_forward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 13900,
+   "window_start": 13800
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 14000,
+   "window_start": 13900
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 14100,
+   "window_start": 14000
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 14200,
+   "window_start": 14100
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 14300,
+   "window_start": 14200
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 14400,
+   "window_start": 14300
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 12,
+   "rate": 0.12,
+   "window_end": 14500,
+   "window_start": 14400
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 14600,
+   "window_start": 14500
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 14700,
+   "window_start": 14600
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 14800,
+   "window_start": 14700
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 14900,
+   "window_start": 14800
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 15000,
+   "window_start": 14900
+  },
+  {
+   "dominant_pass": "snowball_round_2_backward",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 15100,
+   "window_start": 15000
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 15200,
+   "window_start": 15100
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 15300,
+   "window_start": 15200
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 15400,
+   "window_start": 15300
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 15500,
+   "window_start": 15400
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 6,
+   "rate": 0.06,
+   "window_end": 15600,
+   "window_start": 15500
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 15700,
+   "window_start": 15600
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 15800,
+   "window_start": 15700
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 15900,
+   "window_start": 15800
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 16000,
+   "window_start": 15900
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 7,
+   "rate": 0.07,
+   "window_end": 16100,
+   "window_start": 16000
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 16200,
+   "window_start": 16100
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 16300,
+   "window_start": 16200
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 16400,
+   "window_start": 16300
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 16500,
+   "window_start": 16400
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 16600,
+   "window_start": 16500
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 16700,
+   "window_start": 16600
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 20,
+   "rate": 0.2,
+   "window_end": 16800,
+   "window_start": 16700
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 11,
+   "rate": 0.11,
+   "window_end": 16900,
+   "window_start": 16800
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 17000,
+   "window_start": 16900
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 17100,
+   "window_start": 17000
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 17200,
+   "window_start": 17100
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 17300,
+   "window_start": 17200
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 17400,
+   "window_start": 17300
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 17500,
+   "window_start": 17400
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 17600,
+   "window_start": 17500
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 17700,
+   "window_start": 17600
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 10,
+   "rate": 0.1,
+   "window_end": 17800,
+   "window_start": 17700
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 17900,
+   "window_start": 17800
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 9,
+   "rate": 0.09,
+   "window_end": 18000,
+   "window_start": 17900
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 31,
+   "rate": 0.31,
+   "window_end": 18100,
+   "window_start": 18000
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 8,
+   "rate": 0.08,
+   "window_end": 18200,
+   "window_start": 18100
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 18300,
+   "window_start": 18200
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 18400,
+   "window_start": 18300
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 18500,
+   "window_start": 18400
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 18600,
+   "window_start": 18500
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 18700,
+   "window_start": 18600
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 18800,
+   "window_start": 18700
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 5,
+   "rate": 0.05,
+   "window_end": 18900,
+   "window_start": 18800
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19000,
+   "window_start": 18900
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19100,
+   "window_start": 19000
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19200,
+   "window_start": 19100
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19300,
+   "window_start": 19200
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 19400,
+   "window_start": 19300
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 4,
+   "rate": 0.04,
+   "window_end": 19500,
+   "window_start": 19400
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 1,
+   "rate": 0.01,
+   "window_end": 19600,
+   "window_start": 19500
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19700,
+   "window_start": 19600
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19800,
+   "window_start": 19700
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 19900,
+   "window_start": 19800
+  },
+  {
+   "dominant_pass": "snowball_round_2_forward",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 20000,
+   "window_start": 19900
+  },
+  {
+   "dominant_pass": "openalex:EEG tokenizer codebook residual vector quantization",
+   "new_unique": 14,
+   "rate": 0.14,
+   "window_end": 21706,
+   "window_start": 21606
+  },
+  {
+   "dominant_pass": "openalex:EEG patch embedding masked modelling input length",
+   "new_unique": 54,
+   "rate": 0.54,
+   "window_end": 21806,
+   "window_start": 21706
+  },
+  {
+   "dominant_pass": "openalex:EEG patch embedding masked modelling input length",
+   "new_unique": 7,
+   "rate": 0.07,
+   "window_end": 21906,
+   "window_start": 21806
+  },
+  {
+   "dominant_pass": "openalex:EEG patch embedding masked modelling input length",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22006,
+   "window_start": 21906
+  },
+  {
+   "dominant_pass": "openalex:EEG patch embedding masked modelling input length",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22106,
+   "window_start": 22006
+  },
+  {
+   "dominant_pass": "openalex:EEG spherical spline interpolation deep learning",
+   "new_unique": 38,
+   "rate": 0.38,
+   "window_end": 22206,
+   "window_start": 22106
+  },
+  {
+   "dominant_pass": "openalex:EEG spherical spline interpolation deep learning",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22306,
+   "window_start": 22206
+  },
+  {
+   "dominant_pass": "openalex:EEG spherical spline interpolation deep learning",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22406,
+   "window_start": 22306
+  },
+  {
+   "dominant_pass": "openalex:EEG spherical spline interpolation deep learning",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22506,
+   "window_start": 22406
+  },
+  {
+   "dominant_pass": "openalex:EEG autoreject artifact subspace reconstruction pipeline",
+   "new_unique": 3,
+   "rate": 0.03,
+   "window_end": 22606,
+   "window_start": 22506
+  },
+  {
+   "dominant_pass": "europe_pmc:EEG artifact subspace reconstruction autoreject deep learning",
+   "new_unique": 23,
+   "rate": 0.23,
+   "window_end": 22706,
+   "window_start": 22606
+  },
+  {
+   "dominant_pass": "europe_pmc:EEG input representation raw vs spectrogram deep learning",
+   "new_unique": 30,
+   "rate": 0.3,
+   "window_end": 22806,
+   "window_start": 22706
+  },
+  {
+   "dominant_pass": "europe_pmc:EEG input representation raw vs spectrogram deep learning",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 22906,
+   "window_start": 22806
+  },
+  {
+   "dominant_pass": "pubmed:EEG data augmentation deep learning",
+   "new_unique": 2,
+   "rate": 0.02,
+   "window_end": 23006,
+   "window_start": 22906
+  },
+  {
+   "dominant_pass": "pubmed:EEG data augmentation deep learning",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 23106,
+   "window_start": 23006
+  },
+  {
+   "dominant_pass": "openalex:venue[Journal of Neural Engineering] 2024-2026 preprocessing/representation",
+   "new_unique": 29,
+   "rate": 0.29,
+   "window_end": 23206,
+   "window_start": 23106
+  },
+  {
+   "dominant_pass": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "new_unique": 89,
+   "rate": 0.89,
+   "window_end": 23306,
+   "window_start": 23206
+  },
+  {
+   "dominant_pass": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 23406,
+   "window_start": 23306
+  },
+  {
+   "dominant_pass": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 23506,
+   "window_start": 23406
+  },
+  {
+   "dominant_pass": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 23606,
+   "window_start": 23506
+  },
+  {
+   "dominant_pass": "snowball_round_3_forward (30 seeds, 2023+ extracted papers)",
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 23706,
+   "window_start": 23606
+  },
+  {
+   "frame": 4,
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 23880,
+   "window_start": 23780
+  },
+  {
+   "frame": 4,
+   "new_unique": 19,
+   "rate": 0.19,
+   "window_end": 23980,
+   "window_start": 23880
+  },
+  {
+   "frame": 4,
+   "new_unique": 52,
+   "rate": 0.52,
+   "window_end": 24080,
+   "window_start": 23980
+  },
+  {
+   "frame": 4,
+   "new_unique": 57,
+   "rate": 0.57,
+   "window_end": 24180,
+   "window_start": 24080
+  },
+  {
+   "frame": 4,
+   "new_unique": 21,
+   "rate": 0.21,
+   "window_end": 24280,
+   "window_start": 24180
+  },
+  {
+   "frame": 4,
+   "new_unique": 25,
+   "rate": 0.25,
+   "window_end": 24380,
+   "window_start": 24280
+  },
+  {
+   "frame": 4,
+   "new_unique": 19,
+   "rate": 0.19,
+   "window_end": 24480,
+   "window_start": 24380
+  },
+  {
+   "frame": 4,
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 24580,
+   "window_start": 24480
+  },
+  {
+   "frame": 4,
+   "new_unique": 24,
+   "rate": 0.24,
+   "window_end": 24680,
+   "window_start": 24580
+  },
+  {
+   "frame": 4,
+   "new_unique": 36,
+   "rate": 0.36,
+   "window_end": 24780,
+   "window_start": 24680
+  },
+  {
+   "frame": 4,
+   "new_unique": 28,
+   "rate": 0.28,
+   "window_end": 24880,
+   "window_start": 24780
+  },
+  {
+   "frame": 4,
+   "new_unique": 27,
+   "rate": 0.27,
+   "window_end": 24980,
+   "window_start": 24880
+  },
+  {
+   "frame": 4,
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 25080,
+   "window_start": 24980
+  },
+  {
+   "frame": 4,
+   "new_unique": 17,
+   "rate": 0.17,
+   "window_end": 25180,
+   "window_start": 25080
+  },
+  {
+   "frame": 4,
+   "new_unique": 26,
+   "rate": 0.26,
+   "window_end": 25280,
+   "window_start": 25180
+  },
+  {
+   "frame": 4,
+   "new_unique": 18,
+   "rate": 0.18,
+   "window_end": 25380,
+   "window_start": 25280
+  },
+  {
+   "frame": 4,
+   "new_unique": 16,
+   "rate": 0.16,
+   "window_end": 25480,
+   "window_start": 25380
+  },
+  {
+   "frame": 4,
+   "new_unique": 0,
+   "rate": 0.0,
+   "window_end": 25580,
+   "window_start": 25480
+  },
+  {
+   "frame": 4,
+   "new_unique": 24,
+   "rate": 0.24,
+   "window_end": 25680,
+   "window_start": 25580
+  },
+  {
+   "frame": 4,
+   "new_unique": 43,
+   "rate": 0.43,
+   "window_end": 25780,
+   "window_start": 25680
+  },
+  {
+   "frame": 4,
+   "new_unique": 48,
+   "rate": 0.48,
+   "window_end": 25880,
+   "window_start": 25780
+  },
+  {
+   "frame": 4,
+   "new_unique": 25,
+   "rate": 0.25,
+   "window_end": 25980,
+   "window_start": 25880
+  },
+  {
+   "frame": 4,
+   "new_unique": 14,
+   "rate": 0.2979,
+   "window_end": 26027,
+   "window_start": 25980
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 6,
+   "new_unique_rate": 0.06,
+   "records_screened_in_window": 100,
+   "window_index": 245
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 8,
+   "new_unique_rate": 0.08,
+   "records_screened_in_window": 100,
+   "window_index": 246
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 2,
+   "new_unique_rate": 0.02,
+   "records_screened_in_window": 100,
+   "window_index": 247
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 0,
+   "new_unique_rate": 0.0,
+   "records_screened_in_window": 100,
+   "window_index": 248
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 0,
+   "new_unique_rate": 0.0,
+   "records_screened_in_window": 100,
+   "window_index": 249
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 14,
+   "new_unique_rate": 0.14,
+   "records_screened_in_window": 100,
+   "window_index": 250
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 22,
+   "new_unique_rate": 0.22,
+   "records_screened_in_window": 100,
+   "window_index": 251
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 17,
+   "new_unique_rate": 0.17,
+   "records_screened_in_window": 100,
+   "window_index": 252
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 14,
+   "new_unique_rate": 0.14,
+   "records_screened_in_window": 100,
+   "window_index": 253
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 27,
+   "new_unique_rate": 0.27,
+   "records_screened_in_window": 100,
+   "window_index": 254
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 20,
+   "new_unique_rate": 0.2,
+   "records_screened_in_window": 100,
+   "window_index": 255
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 25,
+   "new_unique_rate": 0.25,
+   "records_screened_in_window": 100,
+   "window_index": 256
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 14,
+   "new_unique_rate": 0.14,
+   "records_screened_in_window": 100,
+   "window_index": 257
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 19,
+   "new_unique_rate": 0.19,
+   "records_screened_in_window": 100,
+   "window_index": 258
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 21,
+   "new_unique_rate": 0.21,
+   "records_screened_in_window": 100,
+   "window_index": 259
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 16,
+   "new_unique_rate": 0.16,
+   "records_screened_in_window": 100,
+   "window_index": 260
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 24,
+   "new_unique_rate": 0.24,
+   "records_screened_in_window": 100,
+   "window_index": 261
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 15,
+   "new_unique_rate": 0.15,
+   "records_screened_in_window": 100,
+   "window_index": 262
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 29,
+   "new_unique_rate": 0.29,
+   "records_screened_in_window": 100,
+   "window_index": 263
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 18,
+   "new_unique_rate": 0.18,
+   "records_screened_in_window": 100,
+   "window_index": 264
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 22,
+   "new_unique_rate": 0.22,
+   "records_screened_in_window": 100,
+   "window_index": 265
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 12,
+   "new_unique_rate": 0.12,
+   "records_screened_in_window": 100,
+   "window_index": 266
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 19,
+   "new_unique_rate": 0.19,
+   "records_screened_in_window": 100,
+   "window_index": 267
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 21,
+   "new_unique_rate": 0.21,
+   "records_screened_in_window": 100,
+   "window_index": 268
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 12,
+   "new_unique_rate": 0.12,
+   "records_screened_in_window": 100,
+   "window_index": 269
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 25,
+   "new_unique_rate": 0.25,
+   "records_screened_in_window": 100,
+   "window_index": 270
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 20,
+   "new_unique_rate": 0.2,
+   "records_screened_in_window": 100,
+   "window_index": 271
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 29,
+   "new_unique_rate": 0.29,
+   "records_screened_in_window": 100,
+   "window_index": 272
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 30,
+   "new_unique_rate": 0.3,
+   "records_screened_in_window": 100,
+   "window_index": 273
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 28,
+   "new_unique_rate": 0.28,
+   "records_screened_in_window": 100,
+   "window_index": 274
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 22,
+   "new_unique_rate": 0.22,
+   "records_screened_in_window": 100,
+   "window_index": 275
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 20,
+   "new_unique_rate": 0.2,
+   "records_screened_in_window": 100,
+   "window_index": 276
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 27,
+   "new_unique_rate": 0.27,
+   "records_screened_in_window": 100,
+   "window_index": 277
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 17,
+   "new_unique_rate": 0.17,
+   "records_screened_in_window": 100,
+   "window_index": 278
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 17,
+   "new_unique_rate": 0.17,
+   "records_screened_in_window": 100,
+   "window_index": 279
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 6,
+   "new_unique_rate": 0.06,
+   "records_screened_in_window": 100,
+   "window_index": 280
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 2,
+   "new_unique_rate": 0.02,
+   "records_screened_in_window": 100,
+   "window_index": 281
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 4,
+   "new_unique_rate": 0.04,
+   "records_screened_in_window": 100,
+   "window_index": 282
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 10,
+   "new_unique_rate": 0.1,
+   "records_screened_in_window": 100,
+   "window_index": 283
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 34,
+   "new_unique_rate": 0.34,
+   "records_screened_in_window": 100,
+   "window_index": 284
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 28,
+   "new_unique_rate": 0.28,
+   "records_screened_in_window": 100,
+   "window_index": 285
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 38,
+   "new_unique_rate": 0.38,
+   "records_screened_in_window": 100,
+   "window_index": 286
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 40,
+   "new_unique_rate": 0.4,
+   "records_screened_in_window": 100,
+   "window_index": 287
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 13,
+   "new_unique_rate": 0.13,
+   "records_screened_in_window": 100,
+   "window_index": 288
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 23,
+   "new_unique_rate": 0.23,
+   "records_screened_in_window": 100,
+   "window_index": 289
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 15,
+   "new_unique_rate": 0.15,
+   "records_screened_in_window": 100,
+   "window_index": 290
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 26,
+   "new_unique_rate": 0.26,
+   "records_screened_in_window": 100,
+   "window_index": 291
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 6,
+   "new_unique_rate": 0.06,
+   "records_screened_in_window": 100,
+   "window_index": 292
+  },
+  {
+   "frame": 5,
+   "new_unique_in_window": 0,
+   "new_unique_rate": 0.0,
+   "records_screened_in_window": 33,
+   "window_index": 293
+  }
+ ]
+}

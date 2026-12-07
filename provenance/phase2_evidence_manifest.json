@@ -1,0 +1,245 @@
+{
+  "phase": 2,
+  "description": "Canonical per-cluster Phase 2 evidence. One merged evidence artifact per cluster; earlier continuation-frame versions are superseded.",
+  "shared_substrate": {
+    "anchor_record": "fb6c8a3a-2c91-43ca-8f34-8dcafb83cee7",
+    "anchor_forward_corpus": "a3547c1b-c4d5-4fc3-980d-b55b2b7a95d1",
+    "anchor_backward_corpus": "10bc0913-840c-4840-a9c2-dfe02b0ad9f8",
+    "anchor_bibliometrics": "0ee36e1e-bc2e-4556-b931-c6cd37d2406a",
+    "anchor_retrieval_log": "89b1a989-7d03-42ca-ad4a-6c80706204a9",
+    "dleeg_data_items": "7a025516-648a-4f75-8c37-014ac39c11e7",
+    "dleeg_reporting_results": "edb77701-a502-4e9d-b96e-62def7d3d1f5"
+  },
+  "clusters": {
+    "cluster_01": {
+      "evidence_artifact_version_id": "40127443-f0b7-483a-899d-4ebeeb6d77f2",
+      "search_state_artifact_version_id": "4da04f4c-bbfd-43b3-92db-1cc4a019babf",
+      "coordinator_reported_papers_with_findings": 312,
+      "rounds": 5,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "9171c56b-7467-4935-8d84-3e534681f5d7",
+      "papers_with_findings_after_2V_fix": 310,
+      "evidence_version_history": [
+        "791b71f4-ac90-45d3-b7b5-93036a13e878",
+        "7dd956fd-5b57-48cb-a399-692be922cc04",
+        "b1a653c6-7643-4923-8653-9cbe9f4b1fa0",
+        "5ade4c33-dda0-46fe-9a24-12b02e4cea4c"
+      ],
+      "papers_with_findings_after_2V_round3": 310,
+      "papers_with_findings_after_2V_round4": 310,
+      "anchor_coding_pass": "159 previously uncoded papers coded on all seven anchor dimensions; 310/310 complete"
+    },
+    "cluster_02": {
+      "evidence_artifact_version_id": "3f8cc973-ea9b-4a80-b926-398891ade198",
+      "search_state_artifact_version_id": "e25b965b-0d5a-4fd0-b735-49caacb320b0",
+      "coordinator_reported_papers_with_findings": 314,
+      "rounds": 5,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "7dd1d857-58d2-485a-a075-da27ea9745f7",
+      "papers_with_findings_after_2V_fix": 305,
+      "evidence_version_history": [
+        "9d957e33-34e2-4bbb-a098-f0ecc8e18650",
+        "b87a53c6-2ca4-4685-9080-11344f4b18db"
+      ],
+      "papers_with_findings_after_2V_round3": 304,
+      "papers_with_findings_after_2V_round4": 305
+    },
+    "cluster_03": {
+      "evidence_artifact_version_id": "4fc89efb-a834-4332-ac38-394eb8009158",
+      "search_state_artifact_version_id": "284146c0-2b54-44d2-839d-5754a71f07ae",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "31e36c1e-3dbb-48f8-95fd-8667d7634506",
+      "papers_with_findings_after_2V_fix": 236,
+      "evidence_version_history": [
+        "204d7a37-eb8e-4b5f-a7eb-42cee8452b00",
+        "ee761692-a229-4ebd-ae14-1318eca090f4"
+      ],
+      "papers_with_findings_after_2V_round3": 236,
+      "papers_with_findings_after_2V_round4": 236
+    },
+    "cluster_04": {
+      "evidence_artifact_version_id": "17901d14-ac05-47a4-90e8-75c1a9f24727",
+      "search_state_artifact_version_id": "44ac2fda-e98d-48de-9dcd-c353505f11cd",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "4b4afbeb-3255-4940-af8e-48182baaa24c",
+      "papers_with_findings_after_2V_fix": 241,
+      "evidence_version_history": [
+        "261d3aed-8c20-45f1-9d3f-9742d8723703",
+        "53c3e2f6-437f-4da8-8ad8-6cb9a55e2ba4"
+      ],
+      "papers_with_findings_after_2V_round3": 241,
+      "papers_with_findings_after_2V_round4": 241
+    },
+    "cluster_05": {
+      "evidence_artifact_version_id": "6039d55b-2d7b-4ee1-adcf-ab3735c18611",
+      "search_state_artifact_version_id": "3d5dc472-0477-43a9-b04f-ce24b383c3fd",
+      "coordinator_reported_papers_with_findings": 241,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "80186c86-05b9-4f81-8183-dc40b8a7e8ad",
+      "papers_with_findings_after_2V_fix": 237,
+      "evidence_version_history": [
+        "b3e29035-7ba1-41da-872b-3fb5567076d8",
+        "af30fc0d-2e02-4950-8b1c-cc77f41a5218"
+      ],
+      "papers_with_findings_after_2V_round3": 237,
+      "papers_with_findings_after_2V_round4": 237
+    },
+    "cluster_06": {
+      "evidence_artifact_version_id": "1c91146b-8fa5-4fe0-a47c-300844552ba5",
+      "search_state_artifact_version_id": "66352e9a-0640-433c-b462-307f0acf5806",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "86391d72-8420-4b5a-9a95-f0bf05f9c3bc",
+      "papers_with_findings_after_2V_fix": 239,
+      "evidence_version_history": [
+        "d68a9f16-72c2-4901-83dc-898c78418116",
+        "4ba28b80-5659-4579-83b7-ee5e0d9f1efc"
+      ],
+      "papers_with_findings_after_2V_round3": 239,
+      "papers_with_findings_after_2V_round4": 239
+    },
+    "cluster_07": {
+      "evidence_artifact_version_id": "714115b7-12eb-4851-8591-04a42a299794",
+      "search_state_artifact_version_id": "4910c5df-e2d6-4e01-887f-1ef7a6517cb5",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "278519a4-5775-40c5-b758-1b50693cc377",
+      "papers_with_findings_after_2V_fix": 240,
+      "evidence_version_history": [
+        "144d4d91-fab5-45b4-bd49-ea6b70b9b14b",
+        "d2e41f72-4982-413b-9e4a-2b658fe513d4"
+      ],
+      "papers_with_findings_after_2V_round3": 240,
+      "papers_with_findings_after_2V_round4": 240
+    },
+    "cluster_08": {
+      "evidence_artifact_version_id": "e97e3589-e566-4649-b58f-69286b00ac9b",
+      "search_state_artifact_version_id": "c3f990ae-369e-4c71-a8f7-d5b69628cddc",
+      "coordinator_reported_papers_with_findings": 239,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "d22a86f0-49a5-4220-a02b-aa37627e4a64",
+      "papers_with_findings_after_2V_fix": 237,
+      "evidence_version_history": [
+        "08c525ee-01f2-48f6-a759-d74ea0c8561b",
+        "772cb9b8-0456-462e-8559-cc90d60c22a7"
+      ],
+      "papers_with_findings_after_2V_round3": 237,
+      "papers_with_findings_after_2V_round4": 237
+    },
+    "cluster_09": {
+      "evidence_artifact_version_id": "7ce5066c-98c3-436e-955a-9cc49f9c3e9f",
+      "search_state_artifact_version_id": "881cd8a4-6864-41fc-9f01-626946f6ac0d",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "0a6c9cac-43ef-4dc2-b7e7-4c9b35f638c6",
+      "papers_with_findings_after_2V_fix": 240,
+      "evidence_version_history": [
+        "3d53b866-b865-4963-aef6-c43d0977b4fb",
+        "2cdbd124-7337-4f4c-8bce-c0b1ba135f57"
+      ],
+      "papers_with_findings_after_2V_round3": 240,
+      "papers_with_findings_after_2V_round4": 240
+    },
+    "cluster_10": {
+      "evidence_artifact_version_id": "a5d18109-514a-44d1-a706-ff5c2b1931ae",
+      "search_state_artifact_version_id": "3224d1bd-e3c7-4646-9ae5-6b10ad1df2f1",
+      "coordinator_reported_papers_with_findings": 200,
+      "rounds": 5,
+      "terminated_on": "child_reported_exit",
+      "superseded_evidence_version_id": "22ae7ef3-091c-4d65-86bf-a717b986fadb",
+      "papers_with_findings_after_2V_fix": 200,
+      "evidence_version_history": [
+        "875a7c46-eb9f-49a4-8fe2-4e939c2c3f2e",
+        "9f9acebb-301a-48c9-9127-80fed5d247a9"
+      ],
+      "papers_with_findings_after_2V_round3": 200,
+      "papers_with_findings_after_2V_round4": 200
+    },
+    "cluster_11": {
+      "evidence_artifact_version_id": "ac9975ec-7fc5-48ee-8391-026a99ffc043",
+      "search_state_artifact_version_id": "4bfffb27-2143-40b6-bb65-ab05f5c13b8f",
+      "coordinator_reported_papers_with_findings": 240,
+      "rounds": 6,
+      "terminated_on": "sanity_cap",
+      "superseded_evidence_version_id": "202922cc-dc0e-4fe9-88ff-481a94295104",
+      "papers_with_findings_after_2V_fix": 240,
+      "evidence_version_history": [
+        "97b31f52-8c7c-4488-9e89-5e535ffe45bb",
+        "ce45b16c-28a1-4849-9f67-67aa156ace47"
+      ],
+      "papers_with_findings_after_2V_round3": 232,
+      "papers_with_findings_after_2V_round4": 232
+    }
+  },
+  "coordinator_reported_total_pre_dedup": 2746,
+  "run_conditions": [
+    "DBLP unavailable: HTTP 202 bot-challenge in every frame, not circumvented; venues covered via OpenAlex and Semantic Scholar venue filters.",
+    "Semantic Scholar keyword search mostly HTTP 429 after exponential backoff; per-paper endpoints used.",
+    "No Elsevier/Springer API keys: fulltext tiers 1-2 unavailable.",
+    "OpenAlex API key daily budget exhausted during cluster_11 frames 5-6 (HTTP 429 reason=daily_budget).",
+    "Saturation criterion '<2% new unique in last 100' fired only for cluster_10; all other clusters terminated on the orchestrator sanity cap (6 continuation frames or 2x floor).",
+    "Second-round forward snowball capped at the top-100 most-cited citers per seed in at least cluster_11; the anchor's own forward citations were paged exhaustively (1938/1938).",
+    "cluster_03 frames 1-5 used an over-inclusive 'erp' regex; its candidate counts and early saturation curve are upper bounds.",
+    "EEGDINO (10.1007/978-3-032-04927-8_19) found by search but closed-access with no retrievable abstract or fulltext; absent from findings.",
+    "Phase 2V round 1 failed in all clusters; defects were sent back to each cluster's last evidence agent and fixed. Findings dropped for unverifiable text; see each cluster's deviations.",
+    "EEGPT (10.52202/079017-1239) dropped from cluster_04 for lack of retrievable text; required-coverage presence must be confirmed elsewhere."
+  ],
+  "coordinator_reported_total_pre_dedup_after_2V_fix": 2725,
+  "phase2V_round1_reports": {
+    "A": "90667ce9-3c90-45b5-9e36-6cd5449cc7d4",
+    "B": "b70f0ba8-ecb2-4959-8a30-4db2ed54eeb2",
+    "C": "44b0e868-82c5-4d1e-a7aa-c38321a50a0e",
+    "D": "9a3fa493-dcd3-4bee-ba32-dfcf664361e1"
+  },
+  "gate_criterion_amendments": "8ace7682-005d-4f27-9d5b-46e1ea5b84f9",
+  "coordinator_reported_total_pre_dedup_after_2V_round3": 2716,
+  "phase2V_round2_reports": {
+    "A": "68804a05-b247-4767-b15f-827ce59a0ee5",
+    "B": "1e98a819-ec14-4749-ae0b-403c1c3707e6",
+    "C": "5eaa166b-345a-4377-a43d-3dc82601c11f",
+    "D": "1c76c7b5-672b-4146-a5a4-1d14923dc7f4"
+  },
+  "known_open_issues_after_round3": [
+    "Replication-status vocabulary differs across clusters ('replication_unknown' vs 'single-study'); REPLICATION_UNKNOWN_CEILING rates are not comparable until harmonised.",
+    "cluster_10: 13 prior-frame records mention pretraining/foundation models but carry no FM-checklist record.",
+    "cluster_02: 43 abstract_only findings flagged unverifiable (no abstract retrievable from permitted sources).",
+    "cluster_08: headline-numbers figure CSV (a939aef7) still holds rows for 2 DOIs dropped in round 2.",
+    "cluster_11: ROUTE-2 saturation route unbounded; 8 preprint/published pairs merged (240 -> 232)."
+  ],
+  "coordinator_reported_total_pre_dedup_after_2V_round4": 2717,
+  "phase2V_round3_reports": {
+    "A": "d57f1886-f0b5-4b4b-bb48-7e71c5d7e7f2",
+    "B": "88aa29b6-69ce-4e97-87b5-1e01b9937773",
+    "C": "ca92ded3-5634-4a79-8cbf-a5246eb6dab2",
+    "D": "b8845a96-5af3-43b4-ae6d-c6c543fc9dc7"
+  },
+  "known_open_issues_after_round4": [
+    "cluster_06 finding 97: claim still states '12 of 14 seizures', a figure found in no retrieved text.",
+    "cluster_05 conflict #25: the paper_a_claim sentence is a general alignment-strategy claim, not specific to test-time training.",
+    "cluster_08 figure CSV a939aef7 still lists 2 DOIs dropped in round 2.",
+    "cluster_02 braindecode finding (10.5281/zenodo.8214376): code_public/weights_public fields reported by the agent are absent from the saved record.",
+    "Replication-status vocabulary differs across clusters ('replication_unknown' vs 'single-study'); harmonise before use.",
+    "EEGDINO missing (closed access, no retrievable text).",
+    "Evidence version histories were pruned to the latest version for at least cluster_01; only the latest version of each evidence artifact is retrievable."
+  ],
+  "phase2V_round4_reports": {
+    "A": "292963a1-9bdc-47e9-b736-86c251db726b",
+    "B": "fa670ce4-31c5-4285-85ae-708f416c9507",
+    "C": "2901ba89-4893-4a25-bf46-b45275236743",
+    "D": "2c550555-7598-4776-a17d-edb42c0cba63"
+  },
+  "gate_evidence_compliance_version_id": "d6ef4be0-6fc0-4d75-8c1e-5daa1d992e1a",
+  "quarantine": {
+    "source": "gate_evidence_compliance.json quarantine_findings",
+    "count": 29
+  }
+}

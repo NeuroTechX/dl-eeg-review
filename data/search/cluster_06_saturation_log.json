@@ -1,0 +1,308 @@
+{
+ "caveat": "New-unique rates are measured against the union of the 160 previously extracted DOIs, the 826-DOI frame-4 shortlist and both anchor corpora (3,039 DOIs at frame start). 740 screened-in DOIs from frames 1-3 were never written out and so cannot be deduplicated against; the true new-unique rates are therefore upper bounds. | Frame 6: new-unique was measured against the union of the 200 previously extracted DOIs, the 1,685-DOI frame-5 shortlist, the frame-5 seen-DOI list (7,374) and both anchor corpora (8,988 DOIs at frame start). The frame-6 relevance screen was a rule-based title/abstract keyword screen (EEG term AND learning/automation term AND clinical term), not a manual read, so frame-6 rates are an upper bound on truly relevant new records.",
+ "cluster_id": "cluster_06",
+ "criterion": "<2% new unique in last 100 screened (must fire twice consecutively)",
+ "fired": false,
+ "frame_index": 6,
+ "passes": [
+  {
+   "new_unique_rate": 0.3171,
+   "new_unique_relevant": 26,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::wearable subscalp ultra-long-term EEG seizure detection deep learning",
+   "records_examined": 82
+  },
+  {
+   "new_unique_rate": 0.24,
+   "new_unique_relevant": 48,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::EEG deep learning calibration uncertainty clinical decision support",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.395,
+   "new_unique_relevant": 79,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::epilepsy surgery outcome prediction EEG deep learning",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.24,
+   "new_unique_relevant": 48,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::intracranial EEG seizure detection implanted neurostimulation deep learning",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.115,
+   "new_unique_relevant": 23,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::large language model EEG report generation clinical interpretation",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.145,
+   "new_unique_relevant": 29,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::domain shift site generalization clinical EEG deep learning",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.1624,
+   "new_unique_relevant": 19,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::paediatric neonatal EEG foundation model pretraining 2026",
+   "records_examined": 117
+  },
+  {
+   "new_unique_rate": 0.1,
+   "new_unique_relevant": 20,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "openalex_keyword::sleep arousal apnea event detection deep learning polysomnography challenge",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.205,
+   "new_unique_relevant": 41,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "europepmc::(EEG AND \"deep learning\" AND (wearable OR subscalp OR \"ultra long-term\")) 2018-2026",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.225,
+   "new_unique_relevant": 45,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "europepmc::(EEG AND (seizure OR sleep) AND \"deep learning\" AND (calibration OR uncertainty OR \"decision curve\")) 2018-2026",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.115,
+   "new_unique_relevant": 23,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "europepmc::(EEG AND \"deep learning\" AND (dementia OR Alzheimer OR encephalopathy) AND (screening OR classification)) 2018-2026",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.055,
+   "new_unique_relevant": 11,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "europepmc::(EEG AND (\"large language model\" OR LLM) AND (report OR interpretation)) 2023-2026",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.095,
+   "new_unique_relevant": 19,
+   "pass_type": "expansion_frame5",
+   "query_or_method": "europepmc::(epilepsy AND \"machine learning\" AND (\"randomised\" OR \"randomized\" OR \"clinical trial\") AND EEG) 2018-2026",
+   "records_examined": 200
+  },
+  {
+   "new_unique_rate": 0.1402,
+   "new_unique_relevant": 146,
+   "pass_type": "snowball_round_4_backward",
+   "query_or_method": "referenced_works of 20 top-cited extracted papers",
+   "records_examined": 1041
+  },
+  {
+   "new_unique_rate": 0.2097,
+   "new_unique_relevant": 839,
+   "pass_type": "snowball_round_4_forward",
+   "query_or_method": "cited_by of 20 top-cited extracted papers (<=200/seed)",
+   "records_examined": 4000
+  },
+  {
+   "cumulative_candidates_this_frame": 11,
+   "cumulative_unique_seen": 9004,
+   "new_unique_rate": 0.11,
+   "new_unique_relevant": 11,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "cross-dataset seizure detection generalization CHB-MIT TUSZ",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 19,
+   "cumulative_unique_seen": 9019,
+   "new_unique_rate": 0.1311,
+   "new_unique_relevant": 8,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": false,
+   "query_or_method": "SzCORE seizure detection evaluation framework event scoring",
+   "records_examined": 61
+  },
+  {
+   "cumulative_candidates_this_frame": 22,
+   "cumulative_unique_seen": 9040,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 3,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "sleep staging inter-rater variability deep learning scorer uncertainty",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 24,
+   "cumulative_unique_seen": 9045,
+   "new_unique_rate": 0.0513,
+   "new_unique_relevant": 2,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": false,
+   "query_or_method": "EEG pathology decoding label noise TUAB age",
+   "records_examined": 39
+  },
+  {
+   "cumulative_candidates_this_frame": 30,
+   "cumulative_unique_seen": 9098,
+   "new_unique_rate": 0.06,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "point-of-care rapid EEG seizure burden algorithm emergency",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 47,
+   "cumulative_unique_seen": 9125,
+   "new_unique_rate": 0.17,
+   "new_unique_relevant": 17,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "SCORE-AI automated EEG interpretation normal abnormal",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 70,
+   "cumulative_unique_seen": 9171,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "home sleep EEG headband automatic sleep staging validation",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 82,
+   "cumulative_unique_seen": 9218,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "seizure forecasting long-term cycles deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 100,
+   "cumulative_unique_seen": 9287,
+   "new_unique_rate": 0.18,
+   "new_unique_relevant": 18,
+   "pass_type": "expansion_frame6_openalex",
+   "qualifying_window": true,
+   "query_or_method": "shortcut learning confounders clinical EEG deep learning",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 106,
+   "cumulative_unique_seen": 9303,
+   "new_unique_rate": 0.03,
+   "new_unique_relevant": 6,
+   "pass_type": "expansion_frame6_europepmc",
+   "qualifying_window": true,
+   "query_or_method": "(EEG AND seizure AND \"deep learning\" AND (generaliz* OR \"cross-dataset\" OR \"cross-database\")) AND (FIRST_PDATE:[2018-01-01 TO 2026-12-31])",
+   "records_examined": 200
+  },
+  {
+   "cumulative_candidates_this_frame": 124,
+   "cumulative_unique_seen": 9361,
+   "new_unique_rate": 0.09,
+   "new_unique_relevant": 18,
+   "pass_type": "expansion_frame6_europepmc",
+   "qualifying_window": true,
+   "query_or_method": "(\"sleep staging\" AND (wearable OR headband OR \"in-ear\" OR \"single-channel\") AND (\"deep learning\" OR \"neural network\")) AND (FIRST_PDATE:[2018-01-01 TO 2026-12-31])",
+   "records_examined": 200
+  },
+  {
+   "cumulative_candidates_this_frame": 215,
+   "cumulative_unique_seen": 9516,
+   "dedup_note": "51 arXiv preprints removed as duplicates of already-seen published versions (title match via OpenAlex)",
+   "new_unique_rate": 0.2,
+   "new_unique_relevant": 40,
+   "pass_type": "expansion_frame6_arxiv",
+   "qualifying_window": true,
+   "query_or_method": "all:EEG AND (all:seizure OR all:epilepsy OR all:epileptic) AND (all:deep OR all:neural OR all:transformer)",
+   "records_examined": 200
+  },
+  {
+   "cumulative_candidates_this_frame": 215,
+   "cumulative_unique_seen": 9516,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame6_arxiv",
+   "qualifying_window": false,
+   "query_or_method": "all:EEG AND abs:\"sleep staging\"",
+   "records_examined": 0,
+   "status": "failed: arXiv API returned empty/non-XML responses after 5 exponential-backoff retries (throttled); not a saturation window"
+  },
+  {
+   "cumulative_candidates_this_frame": 215,
+   "cumulative_unique_seen": 9516,
+   "new_unique_rate": null,
+   "new_unique_relevant": 0,
+   "pass_type": "expansion_frame6_arxiv",
+   "qualifying_window": false,
+   "query_or_method": "all:EEG AND (abs:abnormal OR abs:pathology OR abs:clinical) AND (abs:foundation OR abs:pretraining OR abs:pretrained)",
+   "records_examined": 0,
+   "status": "failed: arXiv API returned empty/non-XML responses after 5 exponential-backoff retries (throttled); not a saturation window"
+  },
+  {
+   "cumulative_candidates_this_frame": 176,
+   "cumulative_unique_seen": 9562,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame6_semanticscholar_citations",
+   "qualifying_window": true,
+   "query_or_method": "citations of 10.3389/fnhum.2021.653659 (limit 100)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 188,
+   "cumulative_unique_seen": 9607,
+   "new_unique_rate": 0.12,
+   "new_unique_relevant": 12,
+   "pass_type": "expansion_frame6_semanticscholar_citations",
+   "qualifying_window": true,
+   "query_or_method": "citations of 10.1088/1741-2552/abca18 (limit 100)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 228,
+   "cumulative_unique_seen": 9660,
+   "new_unique_rate": 0.4,
+   "new_unique_relevant": 40,
+   "pass_type": "expansion_frame6_semanticscholar_citations",
+   "qualifying_window": true,
+   "query_or_method": "citations of 10.1109/jsen.2021.3057076 (limit 100)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 250,
+   "cumulative_unique_seen": 9707,
+   "new_unique_rate": 0.22,
+   "new_unique_relevant": 22,
+   "pass_type": "expansion_frame6_semanticscholar_citations",
+   "qualifying_window": true,
+   "query_or_method": "citations of 10.1088/1361-6579/ac6049 (limit 100)",
+   "records_examined": 100
+  },
+  {
+   "cumulative_candidates_this_frame": 273,
+   "cumulative_unique_seen": 9755,
+   "new_unique_rate": 0.23,
+   "new_unique_relevant": 23,
+   "pass_type": "expansion_frame6_semanticscholar_citations",
+   "qualifying_window": true,
+   "query_or_method": "citations of 10.1109/jbhi.2021.3100297 (limit 100)",
+   "records_examined": 100
+  }
+ ],
+ "summary": "frame-3 per-pass new-unique rates: openalex keyword 0.15-0.35; openalex venue sweeps 0.00-0.30 (record counts 2-26, below the 100-record window the criterion specifies); europepmc passes 0.09-0.47; snowball_round_3 backward 0.278, forward 0.155. Minimum rate across the 35 full 100-record windows this frame was 0.03. The criterion never fired. | frame-4 per-pass new-unique-relevant rates: OpenAlex keyword 0.000-0.325 (the 0.000 window had only 31 records, below the 100-record window the criterion specifies); Europe PMC 0.055-0.315; OpenAlex title-field sweeps 0.475-0.540. Lowest qualifying (>=100-record) window this frame: 0.055. The <2% criterion did not fire in any window and never twice consecutively. Saturation is not observed after four frames. | frame-5 per-pass new-unique-relevant rates across 15 passes: min 0.055, max 0.395 over 14 qualifying (>=100-record) windows. Lowest qualifying window this frame: 0.055 (Europe PMC LLM/foundation-model report query, 200 records, 11 new). The snowball round-4 forward pass examined 4,000 records and still returned 21.0% new unique relevant. The <2% criterion did not fire in any window and never twice consecutively. Saturation is not observed after five frames. | frame-6 per-pass new-unique-relevant rates across 19 passes (15 qualifying >=100-record windows): min 0.030, max 0.400. Lowest qualifying windows 0.030 (OpenAlex sleep-staging inter-rater query, 100 records, 3 new; Europe PMC cross-dataset seizure query, 200 records, 6 new). The Semantic Scholar per-paper citation windows returned 0.12-0.40 and the arXiv window 0.20 after title-deduplication against published versions. Two arXiv passes failed (API throttled) and are not counted as windows. The <2% criterion did not fire in any window and never twice consecutively. Saturation is not observed after six frames."
+}

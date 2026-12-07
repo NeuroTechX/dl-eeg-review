@@ -1,0 +1,1330 @@
+{
+ "candidate_pool_artifact_id": "dbeecf15-e168-48c4-ab78-b9c8b2687a93",
+ "candidates_screened_in_not_extracted": 1968,
+ "candidates_unique_titles": 1933,
+ "cluster_id": "cluster_10",
+ "contradiction_queries": {
+  "conflicts_added": [
+   "10.48550/arxiv.2609.15687 vs 10.3389/fnrgo.2026.1804143",
+   "10.48550/arxiv.2605.26434 vs 10.64898/2026.11.05.764629"
+  ],
+  "note": "explicit contradiction / failure-to-replicate searches for gate_scope topics flagged by Phase 2V; CrossRef total-results counts are relevance-ranked totals, not topic-specific hit counts",
+  "openalex_status": "HTTP 429 daily_budget at remediation time; CrossRef substituted",
+  "queries": [
+   {
+    "checked_utc": "2026-11-28T21:41:25Z",
+    "db": "CrossRef",
+    "frame": "5-remediation",
+    "hit_count": 2725754,
+    "in_evidence": [],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "EEG deep learning topographic source interpretation misleading",
+    "records_examined": 50,
+    "topic": "topographic and source-level interpretation of learned features"
+   },
+   {
+    "checked_utc": "2026-11-28T21:41:27Z",
+    "db": "arXiv",
+    "frame": "5-remediation",
+    "hit_count": 3,
+    "in_evidence": [
+     "10.48550/arxiv.2609.15687"
+    ],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "abs:EEG AND (abs:topographic OR abs:\"source localization\" OR abs:\"source imaging\") AND (abs:misleading OR abs:pitfall OR abs:spurious OR abs:fail)",
+    "records_examined": 3,
+    "topic": "topographic and source-level interpretation of learned features"
+   },
+   {
+    "checked_utc": "2026-11-28T21:41:36Z",
+    "db": "Europe PMC",
+    "frame": "5-remediation",
+    "hit_count": 1819,
+    "in_evidence": [
+     "10.1162/imag.a.1463",
+     "10.3389/fnrgo.2026.1804143"
+    ],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"source localization\" OR \"source imaging\") AND (misleading OR pitfall OR spurious OR fail*) AND PUB_YEAR:[2017 TO 2026]",
+    "records_examined": 50,
+    "topic": "topographic and source-level interpretation of learned features"
+   },
+   {
+    "checked_utc": "2026-11-28T21:41:39Z",
+    "db": "CrossRef",
+    "frame": "5-remediation",
+    "hit_count": 2052209,
+    "in_evidence": [
+     "10.64898/2026.11.05.764629"
+    ],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "EEG foundation model embeddings probing representation fail",
+    "records_examined": 50,
+    "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+   },
+   {
+    "checked_utc": "2026-11-28T21:44:57Z",
+    "db": "arXiv",
+    "frame": "5-remediation",
+    "hit_count": 16,
+    "in_evidence": [
+     "10.48550/arxiv.2605.26434",
+     "10.48550/arxiv.2609.15687",
+     "10.48550/arxiv.2602.13473",
+     "10.48550/arxiv.2609.34466",
+     "10.48550/arxiv.2609.33487"
+    ],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "abs:EEG AND abs:\"foundation model\" AND (abs:fail OR abs:overestimat* OR abs:misleading OR abs:spurious OR abs:inflated)",
+    "records_examined": 16,
+    "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+   },
+   {
+    "checked_utc": "2026-11-28T21:45:02Z",
+    "db": "Europe PMC",
+    "frame": "5-remediation",
+    "hit_count": 549,
+    "in_evidence": [],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "(EEG OR electroencephalography) AND (\"foundation model\" OR \"self-supervised\") AND (probing OR representation OR embedding) AND (fail* OR overestimat* OR inflated OR misleading) AND PUB_YEAR:[2019 TO 2026]",
+    "records_examined": 50,
+    "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+   },
+   {
+    "checked_utc": "2026-11-28T21:45:07Z",
+    "db": "CrossRef",
+    "frame": "5-remediation",
+    "hit_count": 530611,
+    "in_evidence": [],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "physiologically informed hybrid neural mass deep learning EEG fail limitations challenge",
+    "records_examined": 50,
+    "topic": "physiologically-informed and hybrid models"
+   },
+   {
+    "checked_utc": "2026-11-28T21:45:11Z",
+    "db": "arXiv",
+    "frame": "5-remediation",
+    "hit_count": 9,
+    "in_evidence": [],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "abs:EEG AND (abs:\"neural mass\" OR abs:\"physics-informed\" OR abs:\"physiologically informed\" OR abs:biophysical) AND (abs:fail OR abs:challenge OR abs:misleading OR abs:pitfall)",
+    "records_examined": 9,
+    "topic": "physiologically-informed and hybrid models"
+   },
+   {
+    "checked_utc": "2026-11-28T21:45:17Z",
+    "db": "Europe PMC",
+    "frame": "5-remediation",
+    "hit_count": 1094,
+    "in_evidence": [],
+    "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+    "query": "(EEG OR electroencephalography) AND (\"neural mass\" OR \"physics-informed\" OR \"physiologically informed\" OR biophysical) AND (\"deep learning\" OR \"neural network\") AND (fail* OR challeng* OR pitfall* OR misleading) AND PUB_YEAR:[2017 TO 2026]",
+    "records_examined": 50,
+    "topic": "physiologically-informed and hybrid models"
+   }
+  ],
+  "topics_without_new_conflict": [
+   "physiologically-informed and hybrid models (9 arXiv, 50 CrossRef, 50 Europe PMC records examined; no hit in the evidence set and no contradicting pair identified among extracted papers)"
+  ]
+ },
+ "databases_covered": {
+  "DBLP": "unavailable: HTTP 202 bot-challenge page, single probe, not circumvented",
+  "Europe PMC": "3 passes",
+  "OpenAlex": "12 keyword passes + 3 venue-filtered passes (NeurIPS/ICLR/ICML/AAAI; TNSRE/TBME/JNE) + 2 snowball rounds",
+  "PubMed": "1 pass (esummary, title-only screen; 609 total hits, first 200 examined)",
+  "Semantic Scholar": "1 of 4 venue-filtered queries succeeded; 3 failed HTTP 429 after 6 backoff attempts",
+  "arXiv": "7 passes (first attempt HTTP 429; retried with backoff)",
+  "frame_2": "OpenAlex 14 keyword passes; arXiv 7; Europe PMC 3; Semantic Scholar 3 venue-filtered retries (all HTTP 200 after 1/7/3 tries); PubMed none new; DBLP not re-probed (frame-1 HTTP 202 bot-challenge evidence stands; not circumvented)",
+  "frame_3": "OpenAlex 8 keyword passes; arXiv 3 passes; PubMed records 201-609 of the frame-1 XAI query (409 PMIDs via esearch; 398 abstracts via Europe PMC EXT_ID lookup, 11 not returned); Semantic Scholar not queried this frame; DBLP not re-probed (frame-1 HTTP 202 bot-challenge evidence stands; not circumvented)",
+  "frame_4": "OpenAlex 3 keyword passes; Europe PMC 2; arXiv 1; Semantic Scholar per-paper citations for 4 of 6 seeds (snowball round 3, partial); PubMed none new; DBLP not re-probed (frame-1 HTTP 202 bot-challenge evidence retained, not circumvented)",
+  "frame_5": "OpenAlex 7 keyword passes; arXiv 3; Europe PMC 2; PubMed 1 (esummary, title-only screen, 257 hits, 200 examined); Semantic Scholar per-paper citations (6 seeds) + references (6 seeds), all 17 calls HTTP 200 on first try; DBLP not re-probed (frame-1 HTTP 202 bot-challenge evidence stands)"
+ },
+ "dblp_evidence": {
+  "body_prefix": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><meta name=\"robots\" content=\"noindex,nofollow\"><style>\n   ",
+  "content_type": "text/html; charset=utf-8",
+  "status": 202,
+  "timestamp_utc": "2026-11-28T02:22:33.691873",
+  "url": "https://dblp.org/search/publ/api?q=EEG+interpretability&format=json&h=10"
+ },
+ "evidence_artifact": "4c4e5f32-db28-4467-97aa-639cac87e162",
+ "evidence_artifact_id": "875a7c46-eb9f-49a4-8fe2-4e939c2c3f2e",
+ "excluded_this_frame": {
+  "10.3390/sci1010020": "quantum calcium-ion model of EEG; no neural network / deep model in body text",
+  "10.48550/arxiv.2607.18923": "electrocorticography (intracranial), not scalp EEG",
+  "10.48550/arxiv.2609.36087": "intracranial EEG (stereo-EEG/ECoG) foundation model; not scalp EEG (excluded after extraction for consistency with the ECoG exclusion)"
+ },
+ "exit_reason": "saturation",
+ "figure_data_artifact_ids": [
+  "634f5e46-4a79-471d-a10b-f4517e159df6",
+  "8166c1a2-dc1d-423d-9ace-4f8bcceaf75e",
+  "fb5955ef-7cac-4d98-a3d4-7d0a58fe01ae",
+  "a288b40d-2350-4ccf-8c05-2ead7d93f414",
+  "069b243f-a383-4ba0-a2ae-1d143a9c46ac",
+  "ccbfb82a-97cc-46e4-926a-c26fb9c2c337",
+  "e980afff-f688-405b-9b30-21cf1eb02c8d",
+  "2201fe16-6d99-45d8-8cc7-baf63426b070"
+ ],
+ "figure_data_artifact_map": {
+  "artefact-handling-effect-on-deep-decoding": "634f5e46-4a79-471d-a10b-f4517e159df6",
+  "attribution-agreement-with-reference": "fb5955ef-7cac-4d98-a3d4-7d0a58fe01ae",
+  "attribution-method-faithfulness-on-eeg": "ccbfb82a-97cc-46e4-926a-c26fb9c2c337",
+  "confound-inflation-of-decoding-accuracy": "8166c1a2-dc1d-423d-9ace-4f8bcceaf75e",
+  "protocol-tightening-effect-on-reported-performance": "a288b40d-2350-4ccf-8c05-2ead7d93f414",
+  "sex-decodability-from-eeg-deep-models": "e980afff-f688-405b-9b30-21cf1eb02c8d",
+  "spectral-correspondence-of-learned-features": "2201fe16-6d99-45d8-8cc7-baf63426b070",
+  "subject-identity-decodability-from-eeg": "069b243f-a383-4ba0-a2ae-1d143a9c46ac"
+ },
+ "figure_data_superseded_files": {
+  "cluster_10_fig_confound_inflation_v2.csv (6ce7a1e7)": "superseded by figure_data_cluster_10_confound_inflation_of_decoding_accuracy.csv v4 (8166c1a2), regenerated from evidence",
+  "cluster_10_fig_sex_decodability_v2.csv (d696b7c1)": "superseded by figure_data_cluster_10_sex_decodability_from_eeg_deep_models.csv v2 (e980afff), regenerated from evidence"
+ },
+ "frame": 5,
+ "frame3_fulltext_note": "publisher domains (iopscience, ieeexplore, sciencedirect, springer, acm) blocked in-kernel; fulltext came from PMC efetch, arXiv HTML/PDF, bioRxiv PDFs and fetch_article_fulltext (8 calls: 6 found, 2 abstract only)",
+ "frame4_fulltext_note": "fulltext via NCBI PMC efetch (23), Europe PMC OA fullTextXML (6), arXiv HTML (13 incl. 2611.26929 for FM record), arXiv PDF (1), fetch_article_fulltext (4 found: 3 arXiv author PDFs + 1 PMC text that was 4.2KB and so counted abstract_only; 2 not found)",
+ "frame5_fulltext_note": "fulltext via arXiv HTML (31 merged), NCBI PMC efetch (7), arXiv PDF (2); 4 retrieval failures (2 network errors, 2 PMC without body); publisher APIs (tiers 1-2) unavailable; fetch_article_fulltext not needed for the merged set",
+ "llm_screening_note": "frame 5: about 499k tokens screening (utility tier), 734k extraction and 101k second-rater (reasoning tier); total about 1335k",
+ "next_extraction_priority": [
+  "10.1145/3264959",
+  "10.1109/iww-bci.2018.8311491",
+  "10.1109/cw52790.2021.00041",
+  "10.1109/iww-bci.2018.8311531",
+  "10.1109/jbhi.2020.2971610",
+  "10.1109/tamd.2015.2431497",
+  "10.1088/1741-2552/ab0ab5",
+  "10.1088/1741-2552/ab260c",
+  "10.1109/access.2023.3329678",
+  "10.1016/j.artmed.2023.102738",
+  "10.1007/s00521-020-05624-w",
+  "10.1016/j.neucom.2020.07.072",
+  "10.1145/3264959",
+  "10.1016/j.expneurol.2022.113993",
+  "10.1109/access.2022.3176367",
+  "10.1002/hbm.24724",
+  "10.1088/1741-2552/ab3a0a",
+  "10.1109/bhi.2018.8333405",
+  "10.1016/j.compbiomed.2023.107419",
+  "10.1177/15500594211063662",
+  "10.1109/tnsre.2021.3112167",
+  "10.1016/j.compbiomed.2023.107323",
+  "10.1016/j.eswa.2023.121658",
+  "arxiv:2304.10755",
+  "10.1109/bhi.2018.8333380",
+  "10.1016/j.compbiomed.2022.105703",
+  "10.1109/iww-bci.2018.8311491",
+  "10.3390/app152212036",
+  "10.1109/tfuzz.2024.3434709",
+  "10.1109/cw52790.2021.00041",
+  "10.1109/iww-bci.2018.8311531",
+  "10.31083/j.jin2004083",
+  "title:interpretableepilepsydetectioninroutineinterictaleegdatausingdeeplearning",
+  "10.1007/978-3-031-61140-7_13",
+  "10.1109/jbhi.2020.2971610",
+  "10.1109/jbhi.2022.3205436",
+  "10.1016/j.ijhcs.2023.103009",
+  "10.1109/access.2025.3606966",
+  "10.1109/bibe55377.2022.00068",
+  "10.14279/depositonce-7942",
+  "10.1088/1741-2552/acae07",
+  "10.1016/j.bspc.2024.107484",
+  "10.1109/tim.2024.3370799",
+  "10.3390/app13158747",
+  "10.1007/s10916-025-02211-1",
+  "10.1016/j.compbiomed.2024.109558",
+  "10.1109/bibe66822.2025.00107",
+  "10.18502/fbt.v11i1.14507",
+  "10.1145/3637528.3671459",
+  "10.1016/j.eij.2025.100734",
+  "arxiv:2110.09955",
+  "10.1109/embc48229.2022.9871720",
+  "10.1007/s12539-024-00634-x",
+  "10.1109/access.2025.3549436",
+  "10.3389/fneur.2023.1183810",
+  "10.1016/j.jneumeth.2021.109367",
+  "10.3390/bioengineering12060628",
+  "10.1109/ijcnn55064.2022.9892567",
+  "10.1016/j.yebeh.2023.109500",
+  "10.1177/20552076251325411",
+  "10.1109/indicon56171.2022.10039816",
+  "10.3390/sci1010020",
+  "10.1186/s12888-025-07589-3",
+  "10.3390/math13203286",
+  "10.1109/tim.2025.3551994",
+  "10.23919/eusipco54536.2021.9616195",
+  "10.3233/shti210538",
+  "10.3390/ai7030095",
+  "10.1007/s12559-025-10447-9",
+  "10.1109/tmi.2025.3594724",
+  "10.1109/ssci47803.2020.9308230",
+  "10.1088/1741-2552/ac6ca9",
+  "10.1111/ejn.14936",
+  "10.3390/math11061424",
+  "arxiv:1803.09702",
+  "10.3390/ai7020050",
+  "10.1109/tbme.2022.3218116",
+  "10.1109/bibe52308.2021.9635460",
+  "10.1109/jbhi.2025.3604638",
+  "arxiv:2009.12566",
+  "10.1109/jbhi.2024.3404664",
+  "10.1016/j.bea.2025.100156",
+  "10.1109/bci53720.2022.9734822",
+  "10.1101/2021.05.12.443594",
+  "10.1007/s11571-025-10392-1",
+  "10.1109/smc.2018.00106",
+  "arxiv:2309.07156",
+  "10.1109/bci57258.2023.10078676",
+  "10.1109/icmctc62214.2025.11196271",
+  "10.3390/app12031695",
+  "10.1109/ner49283.2021.9441217",
+  "10.3390/a18080453",
+  "10.1142/s0129065725500017",
+  "10.1016/j.ijpsycho.2023.01.009",
+  "10.3390/ai6060112",
+  "10.3390/signals7010017",
+  "10.67231/smjcrk47",
+  "10.3390/app15148036",
+  "10.1088/1741-2552/addd4a",
+  "10.1109/jbhi.2025.3610742",
+  "10.1111/ejn.70376",
+  "10.1109/isbi56570.2024.10635115",
+  "10.3233/idt-228040",
+  "10.1016/j.hest.2026.01.002",
+  "10.3389/frvir.2025.1468971",
+  "10.5772/intechopen.1013834",
+  "10.1088/2057-1976/aeb67a",
+  "10.1145/3535508.3545533",
+  "10.56578/ataiml040304",
+  "10.1016/j.aap.2025.108251",
+  "10.1109/jbhi.2022.3174771",
+  "10.1016/j.cmpb.2024.108448",
+  "10.1109/access.2024.3492673",
+  "10.1109/embc44109.2020.9175338",
+  "10.1109/jbhi.2025.3610433",
+  "10.1016/j.compbiomed.2024.108188",
+  "10.3233/shti220801"
+ ],
+ "papers_so_far": 200,
+ "passes_completed": [
+  "anchor_forward_corpus: cluster_10-assigned + uncertain + rule-score>=3 records, ordered by rule score",
+  "anchor_backward_corpus: all 256 baseline records",
+  "openalex:EEG deep learning interpretability",
+  "openalex:EEG explainable artificial intelligence saliency",
+  "openalex:EEG layer-wise relevance propagation",
+  "openalex:EEG Grad-CAM convolutional neural network",
+  "openalex:EEG SHAP deep learning",
+  "openalex:EEG neural network learned filters spectral interpretation",
+  "openalex:EEG decoding confound eye movement muscle artifact deep learning",
+  "openalex:EEG foundation model representation probing",
+  "openalex:saliency map evaluation EEG simulated ground truth",
+  "openalex:neural mass model deep learning EEG",
+  "openalex:EEG deep learning topographic source interpretation",
+  "openalex:EEG deep learning shortcut spurious correlation",
+  "europepmc:(EEG OR electroencephalography) AND \"deep learning\" AND (interpretab* OR explainab* OR saliency) AND PUB_YEAR:[2019 TO 2026]",
+  "europepmc:(EEG OR electroencephalography) AND (\"Grad-CAM\" OR \"relevance propagation\" OR SHAP OR \"integrated gradients\") AND PUB_YEAR:[2019 TO 2026]",
+  "europepmc:(EEG OR electroencephalography) AND \"neural network\" AND (confound OR artifact OR artefact) AND (decoding OR classification) AND interpretation AND PUB_YEAR:[2019 TO 2026]",
+  "pubmed:(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp] (title-only screen; esummary carries no abstract)",
+  "arxiv:abs:EEG AND (abs:interpretability OR abs:explainability OR abs:saliency)",
+  "arxiv:abs:EEG AND abs:\"relevance propagation\"",
+  "arxiv:abs:EEG AND abs:\"foundation model\" AND (abs:probing OR abs:interpretability OR abs:representations)",
+  "arxiv:abs:EEG AND (abs:shortcut OR abs:confound OR abs:spurious)",
+  "arxiv:abs:EEG AND abs:\"deep learning\" AND (abs:artifacts OR abs:artefacts) AND abs:decoding",
+  "arxiv:abs:EEG AND (abs:\"neural mass\" OR abs:biophysical OR abs:\"physiologically informed\")",
+  "arxiv:abs:EEG AND abs:attribution AND abs:neural",
+  "semanticscholar:EEG interpretability explainability deep learning [venue filter: DBLP venues]",
+  "openalex-venue[ML conferences (NeurIPS/ICLR/ICML/AAAI)]:EEG",
+  "openalex-venue[TNSRE/TBME/JNE]:EEG interpretability OR explainability OR saliency OR attribution",
+  "openalex-venue[TNSRE/TBME/JNE]:EEG deep learning visualization learned features",
+  "OpenAlex referenced_works of top-50 most-cited pool papers",
+  "OpenAlex cited-by of top-50 most-cited pool papers (cap 400/seed, most-cited first)",
+  "OpenAlex referenced_works of top-50 most-cited pool papers",
+  "OpenAlex cited-by of top-50 most-cited pool papers (cap 400/seed, most-cited first)",
+  "openalex:EEG integrated gradients",
+  "openalex:EEG occlusion sensitivity deep learning",
+  "openalex:EEG transformer attention weights interpretation",
+  "openalex:interpretable prototype EEG neural network",
+  "openalex:EEG counterfactual explanation",
+  "openalex:EEG subject identification deep learning biometric",
+  "openalex:EEG foundation model linear probing",
+  "openalex:representational similarity analysis EEG deep neural network",
+  "openalex:EEG saliency explanation unreliable",
+  "openalex:EMG contamination EEG decoding",
+  "openalex:EEG convolutional network learned kernels frequency bands",
+  "openalex:EEG deep learning ERP component interpretation",
+  "openalex:concept-based explanation EEG",
+  "openalex:explainability evaluation faithfulness EEG",
+  "arxiv:abs:EEG AND abs:\"integrated gradients\"",
+  "arxiv:abs:EEG AND abs:attention AND (abs:interpretation OR abs:visualization OR abs:interpretable)",
+  "arxiv:abs:EEG AND (abs:\"linear probing\" OR abs:\"linear probe\")",
+  "arxiv:abs:EEG AND (abs:CKA OR abs:\"representational similarity\")",
+  "arxiv:abs:EEG AND (abs:prototype OR abs:concept) AND abs:interpretable",
+  "arxiv:abs:EEG AND abs:counterfactual",
+  "arxiv:abs:EEG AND (abs:\"subject identification\" OR abs:fingerprint OR abs:fingerprinting) AND abs:deep",
+  "europepmc:(EEG OR electroencephalography) AND (occlusion OR \"perturbation analysis\") AND (\"deep learning\" OR convolutional) AND PUB_YEAR:[2019 TO 2026]",
+  "europepmc:(EEG OR electroencephalography) AND (EMG OR \"muscle artifact\" OR \"eye movement\") AND \"deep learning\" AND (decoding OR classification) AND (confound OR contamination) AND PUB_YEAR:[2019 TO 2026]",
+  "europepmc:(EEG OR electroencephalography) AND (\"representational similarity\" OR \"linear probing\" OR probing) AND (\"neural network\" OR \"foundation model\") AND PUB_YEAR:[2019 TO 2026]",
+  "semanticscholar:EEG saliency attribution neural network [venue filter: DBLP venues]",
+  "semanticscholar:EEG foundation model representations analysis [venue filter: DBLP venues]",
+  "semanticscholar:EEG decoding artifacts confounds [venue filter: DBLP venues]",
+  "openalex:EEG convolutional network spatial activation patterns forward model weights interpretation",
+  "openalex:EEG source space deep learning interpretation cortical",
+  "openalex:simulation-based inference neural mass model EEG",
+  "openalex:physics-informed neural network EEG",
+  "openalex:EEG transformer attention explanation faithfulness",
+  "openalex:EEG foundation model explainability attribution",
+  "openalex:EEG deep learning clever hans",
+  "openalex:EEG decoding ocular artifact deep network attribution",
+  "arxiv:abs:EEG AND (abs:\"simulation-based inference\" OR abs:\"neural posterior\" OR abs:\"physics-informed\")",
+  "arxiv:abs:EEG AND abs:\"foundation model\" AND (abs:explainab* OR abs:attribution OR abs:saliency OR abs:\"attention map\")",
+  "arxiv:abs:EEG AND (abs:\"spatial pattern\" OR abs:\"activation pattern\" OR abs:\"forward model\") AND (abs:\"neural network\" OR abs:convolutional)",
+  "pubmed:(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp] [records 201-609]",
+  "openalex:EEG deep learning sex age confound",
+  "openalex:EEG deep learning frequency band importance perturbation",
+  "openalex:self-supervised EEG representations neurophysiological interpretation",
+  "epmc:(EEG OR electroencephalography) AND (\"Grad-CAM\" OR saliency OR SHAP) AND (sleep OR seizure OR epilepsy) AND \"deep learning\" AND PUB_YEAR:[2019 TO 2026]",
+  "epmc:(EEG OR electroencephalography) AND (\"deep learning\" OR \"convolutional neural network\") AND (filters OR kernels) AND (visualiz* OR visualis*) AND (alpha OR spindle OR P300 OR \"sensorimotor rhythm\") AND PUB_YEAR:[2019 TO 2026]",
+  "arxiv:abs:EEG AND abs:explanation AND (abs:evaluation OR abs:benchmark OR abs:faithful*)",
+  "s2:per-paper citations of 4 core extracted papers (snowball round 3, partial)",
+  "openalex:EEG neural network gradient saliency sanity check randomization",
+  "openalex:EEG deep learning alpha rhythm explanation spectral relevance",
+  "openalex:interpretable EEG sinc convolution learned band-pass",
+  "openalex:EEG deep learning brain age explanation",
+  "openalex:EEG decoding electrode artifact line noise neural network shortcut",
+  "openalex:EEG pretrained encoder embeddings neurophysiological features analysis",
+  "openalex:EEG explainable artificial intelligence review",
+  "arxiv:abs:EEG AND (abs:SincNet OR abs:sinc)",
+  "arxiv:abs:EEG AND (abs:\"Grad-CAM\" OR abs:GradCAM)",
+  "arxiv:abs:EEG AND abs:SHAP",
+  "epmc:(EEG OR electroencephalography) AND (\"explainable artificial intelligence\" OR XAI) AND (\"brain age\" OR dementia OR Alzheimer OR depression OR schizophrenia) AND PUB_YEAR:[2019 TO 2026]",
+  "epmc:(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"scalp map\") AND (relevance OR saliency OR attribution) AND PUB_YEAR:[2019 TO 2026]",
+  "pubmed:(EEG[tiab] OR electroencephalogra*[tiab]) AND (relevance propagation[tiab] OR Grad-CAM[tiab] OR integrated gradients[tiab] OR occlusion[tiab]) AND 2019:2026[dp]",
+  "s2:per-paper citations of 6 extracted core papers (snowball round 3 continuation)",
+  "s2:per-paper references of 6 extracted core papers (snowball round 3 backward)",
+  "CrossRef:EEG deep learning topographic source interpretation misleading",
+  "arXiv:abs:EEG AND (abs:topographic OR abs:\"source localization\" OR abs:\"source imaging\") AND (abs:misleading OR abs:pitfall OR abs:spurious OR abs:fail)",
+  "Europe PMC:(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"source localization\" OR \"source imaging\") AND (misleading OR pitfall OR spurious OR fail*) AND PUB_YEAR:[2017 TO 2026]",
+  "CrossRef:EEG foundation model embeddings probing representation fail",
+  "arXiv:abs:EEG AND abs:\"foundation model\" AND (abs:fail OR abs:overestimat* OR abs:misleading OR abs:spurious OR abs:inflated)",
+  "Europe PMC:(EEG OR electroencephalography) AND (\"foundation model\" OR \"self-supervised\") AND (probing OR representation OR embedding) AND (fail* OR overestimat* OR inflated OR misleading) AND PUB_YEAR:[2019 TO 2026]",
+  "CrossRef:physiologically informed hybrid neural mass deep learning EEG fail limitations challenge",
+  "arXiv:abs:EEG AND (abs:\"neural mass\" OR abs:\"physics-informed\" OR abs:\"physiologically informed\" OR abs:biophysical) AND (abs:fail OR abs:challenge OR abs:misleading OR abs:pitfall)",
+  "Europe PMC:(EEG OR electroencephalography) AND (\"neural mass\" OR \"physics-informed\" OR \"physiologically informed\" OR biophysical) AND (\"deep learning\" OR \"neural network\") AND (fail* OR challeng* OR pitfall* OR misleading) AND PUB_YEAR:[2017 TO 2026]"
+ ],
+ "passes_remaining": [
+  "exit conditions met (floor 200>=150; saturation fired) - no further passes required for the exit rule",
+  "extraction backlog (optional): 1968 screened-in candidates not extracted (about 1,500 screened only by rule_v1, precision 0.671; 57 reviews)",
+  "5 complete unmerged extraction drafts (artifact 0e47fac5) held back by the 40-per-frame budget: 10.1145/3264959, 10.1109/iww-bci.2018.8311491, 10.1109/cw52790.2021.00041, 10.1109/iww-bci.2018.8311531, 10.1109/jbhi.2020.2971610",
+  "FM-checklist re-audit of 13 prior-frame records that mention pretraining/foundation models but have no checklist record (carried over, not done in frame 5)"
+ ],
+ "phase2v_remediation": {
+  "effect_size_provenance_fix": "effect-size sentence location recorded for all findings; 108 table dump nulled; 37 markup removed; 82/6/9/17 body provenance recorded",
+  "evidence_version": "875a7c46-eb9f-49a4-8fe2-4e939c2c3f2e",
+  "report": "9a3fa493-dcd3-4bee-ba32-dfcf664361e1",
+  "run_utc": "2026-11-28T21:46:52Z"
+ },
+ "prior_counts_for_append_only_check": {
+  "conflicts": 13,
+  "figure_data": 8,
+  "findings": 200
+ },
+ "queries_issued": [
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG deep learning interpretability",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG explainable artificial intelligence saliency",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG layer-wise relevance propagation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG Grad-CAM convolutional neural network",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG SHAP deep learning",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG SHAP deep learning",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG neural network learned filters spectral interpretation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG decoding confound eye movement muscle artifact deep learning",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG foundation model representation probing",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "saliency map evaluation EEG simulated ground truth",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "neural mass model deep learning EEG",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG deep learning topographic source interpretation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "query": "EEG deep learning shortcut spurious correlation",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "query": "(EEG OR electroencephalography) AND \"deep learning\" AND (interpretab* OR explainab* OR saliency) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "query": "(EEG OR electroencephalography) AND (\"Grad-CAM\" OR \"relevance propagation\" OR SHAP OR \"integrated gradients\") AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "query": "(EEG OR electroencephalography) AND \"neural network\" AND (confound OR artifact OR artefact) AND (decoding OR classification) AND interpretation AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "PubMed",
+   "query": "(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp]",
+   "returned": 200,
+   "total_hits": 609
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND (abs:interpretability OR abs:explainability OR abs:saliency)",
+   "retries": 3,
+   "returned": 150
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND abs:\"relevance propagation\"",
+   "retries": 0,
+   "returned": 5
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND abs:\"foundation model\" AND (abs:probing OR abs:interpretability OR abs:representations)",
+   "retries": 0,
+   "returned": 150
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND (abs:shortcut OR abs:confound OR abs:spurious)",
+   "retries": 0,
+   "returned": 71
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND abs:\"deep learning\" AND (abs:artifacts OR abs:artefacts) AND abs:decoding",
+   "retries": 0,
+   "returned": 11
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND (abs:\"neural mass\" OR abs:biophysical OR abs:\"physiologically informed\")",
+   "retries": 0,
+   "returned": 36
+  },
+  {
+   "db": "arXiv",
+   "query": "abs:EEG AND abs:attribution AND abs:neural",
+   "retries": 0,
+   "returned": 28
+  },
+  {
+   "db": "Semantic Scholar",
+   "query": "EEG interpretability explainability deep learning",
+   "returned": 100,
+   "venue_filter": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "db": "Semantic Scholar",
+   "query": "EEG saliency attribution neural network",
+   "returned": 0,
+   "status": {
+    "query": "EEG saliency attribution neural network",
+    "status": 429,
+    "tries": 6,
+    "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+   },
+   "venue_filter": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "db": "Semantic Scholar",
+   "query": "EEG foundation model representations analysis",
+   "returned": 0,
+   "status": {
+    "query": "EEG foundation model representations analysis",
+    "status": 429,
+    "tries": 6,
+    "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+   },
+   "venue_filter": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "db": "Semantic Scholar",
+   "query": "EEG decoding artifacts confounds",
+   "returned": 0,
+   "status": {
+    "query": "EEG decoding artifacts confounds",
+    "status": 429,
+    "tries": 6,
+    "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+   },
+   "venue_filter": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "db": "OpenAlex (DBLP-venue substitute)",
+   "filter": "publication_year:2019-2026,source:ML conferences (NeurIPS/ICLR/ICML/AAAI)",
+   "query": "EEG",
+   "returned": 400
+  },
+  {
+   "db": "OpenAlex (DBLP-venue substitute)",
+   "filter": "publication_year:2019-2026,source:TNSRE/TBME/JNE",
+   "query": "EEG interpretability OR explainability OR saliency OR attribution",
+   "returned": 400
+  },
+  {
+   "db": "OpenAlex (DBLP-venue substitute)",
+   "filter": "publication_year:2019-2026,source:TNSRE/TBME/JNE",
+   "query": "EEG deep learning visualization learned features",
+   "returned": 318
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG integrated gradients",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG occlusion sensitivity deep learning",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG transformer attention weights interpretation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "interpretable prototype EEG neural network",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG counterfactual explanation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG subject identification deep learning biometric",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG foundation model linear probing",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "representational similarity analysis EEG deep neural network",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG saliency explanation unreliable",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EMG contamination EEG decoding",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG convolutional network learned kernels frequency bands",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "EEG deep learning ERP component interpretation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "concept-based explanation EEG",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 2,
+   "query": "explainability evaluation faithfulness EEG",
+   "returned": 200
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND abs:\"integrated gradients\"",
+   "returned": 6
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND abs:attention AND (abs:interpretation OR abs:visualization OR abs:interpretable)",
+   "returned": 150
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND (abs:\"linear probing\" OR abs:\"linear probe\")",
+   "returned": 26
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND (abs:CKA OR abs:\"representational similarity\")",
+   "returned": 15
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND (abs:prototype OR abs:concept) AND abs:interpretable",
+   "returned": 42
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND abs:counterfactual",
+   "returned": 2
+  },
+  {
+   "db": "arXiv",
+   "filter": "",
+   "frame": 2,
+   "query": "abs:EEG AND (abs:\"subject identification\" OR abs:fingerprint OR abs:fingerprinting) AND abs:deep",
+   "returned": 5
+  },
+  {
+   "db": "Europe PMC",
+   "filter": "",
+   "frame": 2,
+   "query": "(EEG OR electroencephalography) AND (occlusion OR \"perturbation analysis\") AND (\"deep learning\" OR convolutional) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "filter": "",
+   "frame": 2,
+   "query": "(EEG OR electroencephalography) AND (EMG OR \"muscle artifact\" OR \"eye movement\") AND \"deep learning\" AND (decoding OR classification) AND (confound OR contamination) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "filter": "",
+   "frame": 2,
+   "query": "(EEG OR electroencephalography) AND (\"representational similarity\" OR \"linear probing\" OR probing) AND (\"neural network\" OR \"foundation model\") AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Semantic Scholar",
+   "filter": "venue: NeurIPS/ICLR/ICML/AAAI/TNSRE/TBME/JNE",
+   "frame": 2,
+   "query": "EEG saliency attribution neural network",
+   "returned": 13
+  },
+  {
+   "db": "Semantic Scholar",
+   "filter": "venue: NeurIPS/ICLR/ICML/AAAI/TNSRE/TBME/JNE",
+   "frame": 2,
+   "query": "EEG foundation model representations analysis",
+   "returned": 100
+  },
+  {
+   "db": "Semantic Scholar",
+   "filter": "venue: NeurIPS/ICLR/ICML/AAAI/TNSRE/TBME/JNE",
+   "frame": 2,
+   "query": "EEG decoding artifacts confounds",
+   "returned": 31
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG convolutional network spatial activation patterns forward model weights interpretation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG source space deep learning interpretation cortical",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "simulation-based inference neural mass model EEG",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "physics-informed neural network EEG",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG transformer attention explanation faithfulness",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG foundation model explainability attribution",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG deep learning clever hans",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 3,
+   "query": "EEG decoding ocular artifact deep network attribution",
+   "returned": 200
+  },
+  {
+   "db": "arXiv",
+   "filter": null,
+   "frame": 3,
+   "query": "abs:EEG AND (abs:\"simulation-based inference\" OR abs:\"neural posterior\" OR abs:\"physics-informed\")",
+   "returned": 8
+  },
+  {
+   "db": "arXiv",
+   "filter": null,
+   "frame": 3,
+   "query": "abs:EEG AND abs:\"foundation model\" AND (abs:explainab* OR abs:attribution OR abs:saliency OR abs:\"attention map\")",
+   "returned": 8
+  },
+  {
+   "db": "arXiv",
+   "filter": null,
+   "frame": 3,
+   "query": "abs:EEG AND (abs:\"spatial pattern\" OR abs:\"activation pattern\" OR abs:\"forward model\") AND (abs:\"neural network\" OR abs:convolutional)",
+   "returned": 36
+  },
+  {
+   "db": "PubMed",
+   "filter": null,
+   "frame": 3,
+   "query": "(EEG[tiab] OR electroencephalograph*[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (explainab*[tiab] OR interpretab*[tiab] OR saliency[tiab]) AND 2019:2026[dp] [records 201-609]",
+   "returned": 398
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 4,
+   "query": "EEG deep learning sex age confound",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 4,
+   "query": "EEG deep learning frequency band importance perturbation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "filter": "publication_year:2019-2026",
+   "frame": 4,
+   "query": "self-supervised EEG representations neurophysiological interpretation",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "filter": null,
+   "frame": 4,
+   "query": "(EEG OR electroencephalography) AND (\"Grad-CAM\" OR saliency OR SHAP) AND (sleep OR seizure OR epilepsy) AND \"deep learning\" AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "filter": null,
+   "frame": 4,
+   "query": "(EEG OR electroencephalography) AND (\"deep learning\" OR \"convolutional neural network\") AND (filters OR kernels) AND (visualiz* OR visualis*) AND (alpha OR spindle OR P300 OR \"sensorimotor rhythm\") AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "arXiv",
+   "filter": null,
+   "frame": 4,
+   "query": "abs:EEG AND abs:explanation AND (abs:evaluation OR abs:benchmark OR abs:faithful*)",
+   "returned": 22
+  },
+  {
+   "db": "Semantic Scholar",
+   "filter": null,
+   "frame": 4,
+   "query": "per-paper citations of 4 core extracted papers (snowball round 3, partial)",
+   "returned": 213
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG neural network gradient saliency sanity check randomization",
+   "returned": 168
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG deep learning alpha rhythm explanation spectral relevance",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "interpretable EEG sinc convolution learned band-pass",
+   "returned": 116
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG deep learning brain age explanation",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG decoding electrode artifact line noise neural network shortcut",
+   "returned": 170
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG pretrained encoder embeddings neurophysiological features analysis",
+   "returned": 200
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "query": "EEG explainable artificial intelligence review",
+   "returned": 200
+  },
+  {
+   "db": "arXiv",
+   "frame": 5,
+   "query": "abs:EEG AND (abs:SincNet OR abs:sinc)",
+   "returned": 146
+  },
+  {
+   "db": "arXiv",
+   "frame": 5,
+   "query": "abs:EEG AND (abs:\"Grad-CAM\" OR abs:GradCAM)",
+   "returned": 8
+  },
+  {
+   "db": "arXiv",
+   "frame": 5,
+   "query": "abs:EEG AND abs:SHAP",
+   "returned": 22
+  },
+  {
+   "db": "Europe PMC",
+   "frame": 5,
+   "query": "(EEG OR electroencephalography) AND (\"explainable artificial intelligence\" OR XAI) AND (\"brain age\" OR dementia OR Alzheimer OR depression OR schizophrenia) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "Europe PMC",
+   "frame": 5,
+   "query": "(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"scalp map\") AND (relevance OR saliency OR attribution) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 200
+  },
+  {
+   "db": "PubMed",
+   "frame": 5,
+   "query": "(EEG[tiab] OR electroencephalogra*[tiab]) AND (relevance propagation[tiab] OR Grad-CAM[tiab] OR integrated gradients[tiab] OR occlusion[tiab]) AND 2019:2026[dp]",
+   "returned": 200
+  },
+  {
+   "db": "Semantic Scholar",
+   "frame": 5,
+   "query": "per-paper citations of 6 extracted core papers (snowball round 3 continuation)",
+   "returned": 253
+  },
+  {
+   "db": "Semantic Scholar",
+   "frame": 5,
+   "query": "per-paper references of 6 extracted core papers (snowball round 3 backward)",
+   "returned": 208
+  },
+  {
+   "db": "CrossRef",
+   "frame": "5-remediation",
+   "hit_count": 2725754,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "EEG deep learning topographic source interpretation misleading",
+   "returned": 50,
+   "topic": "topographic and source-level interpretation of learned features"
+  },
+  {
+   "db": "arXiv",
+   "frame": "5-remediation",
+   "hit_count": 3,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "abs:EEG AND (abs:topographic OR abs:\"source localization\" OR abs:\"source imaging\") AND (abs:misleading OR abs:pitfall OR abs:spurious OR abs:fail)",
+   "returned": 3,
+   "topic": "topographic and source-level interpretation of learned features"
+  },
+  {
+   "db": "Europe PMC",
+   "frame": "5-remediation",
+   "hit_count": 1819,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "(EEG OR electroencephalography) AND (\"deep learning\" OR \"neural network\") AND (topograph* OR \"source localization\" OR \"source imaging\") AND (misleading OR pitfall OR spurious OR fail*) AND PUB_YEAR:[2017 TO 2026]",
+   "returned": 50,
+   "topic": "topographic and source-level interpretation of learned features"
+  },
+  {
+   "db": "CrossRef",
+   "frame": "5-remediation",
+   "hit_count": 2052209,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "EEG foundation model embeddings probing representation fail",
+   "returned": 50,
+   "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+  },
+  {
+   "db": "arXiv",
+   "frame": "5-remediation",
+   "hit_count": 16,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "abs:EEG AND abs:\"foundation model\" AND (abs:fail OR abs:overestimat* OR abs:misleading OR abs:spurious OR abs:inflated)",
+   "returned": 16,
+   "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+  },
+  {
+   "db": "Europe PMC",
+   "frame": "5-remediation",
+   "hit_count": 549,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "(EEG OR electroencephalography) AND (\"foundation model\" OR \"self-supervised\") AND (probing OR representation OR embedding) AND (fail* OR overestimat* OR inflated OR misleading) AND PUB_YEAR:[2019 TO 2026]",
+   "returned": 50,
+   "topic": "probing and representation-similarity analysis of foundation-model embeddings"
+  },
+  {
+   "db": "CrossRef",
+   "frame": "5-remediation",
+   "hit_count": 530611,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "physiologically informed hybrid neural mass deep learning EEG fail limitations challenge",
+   "returned": 50,
+   "topic": "physiologically-informed and hybrid models"
+  },
+  {
+   "db": "arXiv",
+   "frame": "5-remediation",
+   "hit_count": 9,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "abs:EEG AND (abs:\"neural mass\" OR abs:\"physics-informed\" OR abs:\"physiologically informed\" OR abs:biophysical) AND (abs:fail OR abs:challenge OR abs:misleading OR abs:pitfall)",
+   "returned": 9,
+   "topic": "physiologically-informed and hybrid models"
+  },
+  {
+   "db": "Europe PMC",
+   "frame": "5-remediation",
+   "hit_count": 1094,
+   "purpose": "contradiction / failure-to-replicate search (Phase 2V remediation)",
+   "query": "(EEG OR electroencephalography) AND (\"neural mass\" OR \"physics-informed\" OR \"physiologically informed\" OR biophysical) AND (\"deep learning\" OR \"neural network\") AND (fail* OR challeng* OR pitfall* OR misleading) AND PUB_YEAR:[2017 TO 2026]",
+   "returned": 50,
+   "topic": "physiologically-informed and hybrid models"
+  }
+ ],
+ "saturation_curve_artifact_id": "664895a0-dbeb-4570-8754-8362348b801d",
+ "saturation_log_artifact_id": "58dad373-db2b-4eb5-9d4f-7f34e8065c9f",
+ "saturation_status": "Frame 5: 15 passes (80-94), 2491 records examined, 1115 new after dedup against 27,429 seen keys, 50 screened in. Pass-level rule (<2% new unique in a pass, two consecutive passes) FIRED: passes 90-94 were all below 2% (0.0%, 0.5%, 0.0%, 1.19%, 0.96%), including both snowball-round-3 continuation passes (S2 citations of 6 seeds 1.19%; S2 references of 6 seeds 0.96%). Per-record trailing-100 window at stream end 0/100; the preceding non-overlapping 100-record block was 2/100 (=2%, not strictly below), so the record-level reading fires on the last window only. Caveats: pass 92 (PubMed) was screened on titles only (esummary carries no abstract); yield depends on query choice; the screened-in backlog (about 2,000 candidates, most screened by rule_v1 at precision 0.671) is not extracted.",
+ "section_id": "section_10",
+ "seen_dois_artifact_id": "f7013176-76e0-43f5-9d9e-b96ebb1d91bb",
+ "semantic_scholar_log": [
+  {
+   "query": "EEG interpretability explainability deep learning",
+   "status": 200,
+   "tries": 1,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "query": "EEG saliency attribution neural network",
+   "status": 429,
+   "tries": 6,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "query": "EEG foundation model representations analysis",
+   "status": 429,
+   "tries": 6,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "query": "EEG decoding artifacts confounds",
+   "status": 429,
+   "tries": 6,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "frame": 2,
+   "query": "EEG saliency attribution neural network",
+   "status": 200,
+   "tries": 1,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "frame": 2,
+   "query": "EEG foundation model representations analysis",
+   "status": 200,
+   "tries": 7,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "frame": 2,
+   "query": "EEG decoding artifacts confounds",
+   "status": 200,
+   "tries": 3,
+   "venue": "Neural Information Processing Systems,International Conference on Learning Representations,International Conference on Machine Learning,AAAI Conference on Artificial Intelligence,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE Transactions on Biomedical Engineering,Journal of Neural Engineering"
+  },
+  {
+   "endpoint": "paper/DOI:{doi}/citations",
+   "frame": 4,
+   "http_status_counts": {
+    "200": 4,
+    "404": 14
+   },
+   "note": "2 seeds returned HTTP 404 (DOI not indexed): 10.3389/fneur.2019.00806, 10.1016/j.ebiom.2024.105259; no 429 this frame",
+   "seeds": [
+    "10.3389/fneur.2019.00806",
+    "10.1038/s41598-023-43871-8",
+    "10.1088/1741-2552/ad2214",
+    "10.1088/1741-2552/ad6593",
+    "10.1109/cvpr46437.2021.00384",
+    "10.1016/j.ebiom.2024.105259"
+   ]
+  },
+  {
+   "calls": 17,
+   "elided_reference_lists": [
+    "10.1088/1741-2552/acbb2c"
+   ],
+   "frame": 5,
+   "status_counts": {
+    "200": 17
+   }
+  }
+ ],
+ "snowball_round_3": "continued in frame 5: S2 citations of 6 more seeds and S2 references of 6 seeds (1 elided); round 3 remains partial (16 of 200 extracted papers used as round-3 seeds)",
+ "snowball_rounds_done": 2,
+ "snowball_seeds_used": [
+  "10.1088/1741-2552/aace8c",
+  "10.1002/hbm.23730",
+  "10.1109/tamd.2015.2431497",
+  "10.1088/1741-2552/ab0ab5",
+  "10.1088/1741-2552/ab260c",
+  "10.1109/tnsre.2022.3230250",
+  "10.1109/tbme.2022.3147187",
+  "10.1016/j.jneumeth.2016.10.008",
+  "arXiv:1610.01683",
+  "arXiv:2104.01233",
+  "10.1109/tnsre.2021.3110665",
+  "10.1109/spmb.2017.8257015",
+  "10.1109/tpami.2020.2995909",
+  "10.1109/tnnls.2022.3147208",
+  "10.1109/mlsp.2017.8168133",
+  "10.1109/access.2022.3161489",
+  "10.1038/s41598-018-21495-7",
+  "10.1109/access.2023.3329678",
+  "10.1088/1741-2552/ab6a67",
+  "10.1109/jtehm.2021.3050925",
+  "10.1016/j.ymeth.2021.04.017",
+  "10.1088/1741-2552/ab4af6",
+  "10.52202/085713-0760",
+  "10.1038/s41467-022-28451-0",
+  "10.1016/j.neunet.2020.05.032",
+  "arXiv:2302.14367",
+  "10.1109/tnsre.2023.3346955",
+  "10.3390/brainsci15010017",
+  "10.1016/j.artmed.2023.102738",
+  "10.1016/j.artmed.2021.102084",
+  "10.1007/s00521-020-05624-w",
+  "10.1073/pnas.2201128119",
+  "10.1088/1741-2552/abbfef",
+  "10.3389/fnins.2024.1320645",
+  "10.1016/j.neucom.2020.07.072",
+  "10.1145/3264959",
+  "10.1016/j.expneurol.2022.113993",
+  "10.1109/access.2022.3176367",
+  "10.1088/1741-2552/ab3bb4",
+  "10.1109/tnsre.2024.3438610",
+  "10.1007/s00521-022-07809-x",
+  "10.1109/icassp.2019.8683229",
+  "arXiv:2401.10278",
+  "10.1016/j.artmed.2023.102545",
+  "10.1002/hbm.24724",
+  "10.1109/bhi.2018.8333405",
+  "10.1088/1741-2552/ab3a0a",
+  "10.1109/tbme.2023.3294242",
+  "10.1109/tnsre.2022.3229330",
+  "10.1088/1741-2552/ac63eb",
+  "arXiv:1312.6199",
+  "arXiv:1412.6806",
+  "10.1017/s0140525x16001837",
+  "10.3390/electronics8080832",
+  "arXiv:1506.06579",
+  "10.1016/j.patcog.2016.11.008",
+  "10.1109/tnnls.2016.2599820",
+  "10.1016/j.neuroimage.2013.10.067",
+  "10.1109/iccv.2017.73",
+  "arXiv:1605.09304",
+  "10.1109/iccv.2015.38",
+  "10.1109/tii.2022.3197419",
+  "10.1109/tcds.2021.3071170",
+  "10.1109/embc.2015.7319296",
+  "10.1126/scirobotics.aaw6844",
+  "10.1038/s41467-019-08725-w",
+  "10.1109/tnnls.2023.3236635",
+  "10.3934/mfc.2018008",
+  "10.1371/journal.pone.0182578",
+  "10.1109/tnsre.2018.2884641",
+  "10.1145/3343031.3350871",
+  "10.2139/ssrn.3513433",
+  "10.3389/fnins.2019.00076",
+  "10.1016/j.neuroimage.2023.120209",
+  "10.1109/jbhi.2024.3504604",
+  "10.1109/tnnls.2020.3048385",
+  "10.1109/iccvw.2017.191",
+  "10.1109/tcds.2020.2976112",
+  "10.1109/access.2019.2928691",
+  "10.1109/embc44109.2020.9175874",
+  "10.1016/j.cub.2020.04.074",
+  "10.3390/ijerph17114152",
+  "10.1109/cvpr42600.2020.01472",
+  "10.1109/icecce47252.2019.8940725",
+  "10.1109/taffc.2017.2768030",
+  "10.1109/tnnls.2022.3225855",
+  "10.1088/1741-2552/ac05d8",
+  "10.1109/jbhi.2020.3037693",
+  "10.5281/zenodo.3377910",
+  "10.1038/s41598-019-55369-3",
+  "10.1186/s12911-024-02582-4",
+  "10.1109/tnsre.2019.2913400",
+  "10.1109/tnsre.2020.3038718",
+  "10.1109/tpami.2023.3299568",
+  "10.1109/ner.2019.8716943",
+  "10.1016/j.bspc.2022.104429",
+  "10.1109/jbhi.2022.3199206",
+  "10.3389/fnins.2021.569918",
+  "10.1016/j.compbiomed.2024.108705",
+  "10.3389/fncom.2024.1416494",
+  "10.3389/fneur.2019.00806",
+  "10.1038/s41598-023-43871-8",
+  "10.1088/1741-2552/ad2214",
+  "10.1088/1741-2552/ad6593",
+  "10.1109/cvpr46437.2021.00384",
+  "10.1016/j.ebiom.2024.105259",
+  "10.1038/s41746-023-00983-9",
+  "10.2196/28659",
+  "10.1007/s11571-023-10028-2",
+  "10.3389/fmed.2025.1590201",
+  "10.1093/brain/awac340",
+  "10.3389/fncom.2023.1232925",
+  "10.1109/embc46164.2021.9630427",
+  "10.1145/3394486.3403289",
+  "10.1109/iww-bci.2018.8311493",
+  "10.1038/s41598-022-14894-4",
+  "10.1088/1741-2552/acbb2c",
+  "10.1109/tnsre.2023.3330922"
+ ],
+ "unmerged_drafts_artifact_id": "0e47fac5-f789-4cb1-8fb5-5ff54c4fcccd",
+ "version_pairs_in_pool": {
+  "arXiv:2205.14976": "10.1109/tbme.2022.3218116 (published version; extracted under arXiv key)"
+ }
+}

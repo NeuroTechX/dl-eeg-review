@@ -1,0 +1,42 @@
+{
+  "Gate A": {
+    "status": "running",
+    "gate": null,
+    "report": null,
+    "failures": null,
+    "aggregate": null,
+    "supp": null,
+    "dev": null,
+    "notes": null
+  },
+  "Gate B": {
+    "status": "running",
+    "gate": null,
+    "report": null,
+    "failures": null,
+    "aggregate": null,
+    "supp": null,
+    "dev": null,
+    "notes": null
+  },
+  "Gate C": {
+    "status": "running",
+    "gate": null,
+    "report": null,
+    "failures": null,
+    "aggregate": null,
+    "supp": null,
+    "dev": null,
+    "notes": null
+  },
+  "Gate D": {
+    "status": "running",
+    "gate": null,
+    "report": null,
+    "failures": null,
+    "aggregate": null,
+    "supp": null,
+    "dev": null,
+    "notes": null
+  }
+}

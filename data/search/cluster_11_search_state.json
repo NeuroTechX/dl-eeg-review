@@ -1,0 +1,3322 @@
+{
+ "candidates_screened_in_identified": 1297,
+ "candidates_screened_in_not_extracted": 1053,
+ "checkpoint_frame5_190": "c9466894-8d59-4028-913e-ca3628dbc3e1",
+ "checkpoint_frame6_230": "63d6c658-4f04-4de1-ae58-8a901f363aac",
+ "cluster_id": "cluster_11",
+ "contradiction_queries_by_topic": {
+  "baseline availability (public code and weights) and baseline strength": [
+   {
+    "db": "arXiv export API",
+    "hit_count": 15,
+    "query": "all:EEG AND all:baseline AND (all:\"does not outperform\" OR all:\"did not outperform\" OR all:\"fails to outperform\" OR all:\"weak baselines\" OR all:\"strong baseline\")"
+   },
+   {
+    "db": "EuropePMC",
+    "hit_count": 1340,
+    "query": "(EEG OR \"brain-computer interface\") AND \"deep learning\" AND (\"did not outperform\" OR \"failed to outperform\" OR \"no significant difference\" OR \"weak baseline\" OR \"simple baseline\") AND baseline"
+   },
+   {
+    "db": "PubMed",
+    "hit_count": 14,
+    "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND deep learning[tiab] AND baseline*[tiab] AND (did not outperform[tiab] OR no significant difference[tiab] OR comparable performance[tiab] OR simple[tiab])"
+   }
+  ],
+  "hyperparameter, seed, variance and training-budget reporting": [
+   {
+    "db": "arXiv export API",
+    "hit_count": 9,
+    "query": "all:\"random seed\" AND all:\"deep learning\" AND (all:irreproducible OR all:\"not reproducible\" OR all:\"fail to reproduce\" OR all:\"failed to reproduce\")"
+   },
+   {
+    "db": "EuropePMC",
+    "hit_count": 1086,
+    "query": "(EEG OR \"brain-computer interface\") AND (\"random seed\" OR \"seed variance\" OR \"run-to-run\" OR \"training budget\" OR hyperparameter) AND (\"not reproducible\" OR \"failed to reproduce\" OR \"could not reproduce\" OR inconsistent OR \"overestimat*\")"
+   },
+   {
+    "db": "PubMed",
+    "hit_count": 12,
+    "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (random seed*[tiab] OR hyperparameter*[tiab] OR variance[tiab]) AND (reproducib*[tiab] OR overestimat*[tiab] OR inconsisten*[tiab])"
+   }
+  ],
+  "model weight and licence release for EEG foundation models": [
+   {
+    "db": "arXiv export API",
+    "hit_count": 35,
+    "query": "all:EEG AND all:\"foundation model\" AND (all:\"not publicly available\" OR all:\"not released\" OR all:unavailable OR all:licen*)"
+   },
+   {
+    "db": "EuropePMC",
+    "hit_count": 365,
+    "query": "(EEG OR electroencephalography) AND (\"foundation model\" OR \"pretrained model\") AND (\"not publicly available\" OR \"not released\" OR \"unavailable\" OR \"could not reproduce\" OR \"failed to reproduce\")"
+   },
+   {
+    "db": "PubMed",
+    "hit_count": 15,
+    "query": "(EEG[tiab] OR electroencephalograph*[tiab]) AND (foundation model*[tiab] OR pretrained[tiab] OR pre-trained[tiab]) AND (reproducib*[tiab] OR \"not publicly available\"[tiab] OR licen*[tiab] OR weights[tiab])"
+   }
+  ],
+  "preprint-only and conference-only reporting norms in ML venues": [
+   {
+    "db": "arXiv export API",
+    "hit_count": 16,
+    "query": "all:preprint AND all:\"peer review\" AND (all:\"machine learning\" OR all:\"artificial intelligence\") AND (all:discrepanc* OR all:changes OR all:retract* OR all:spin)"
+   },
+   {
+    "db": "EuropePMC",
+    "hit_count": 17651,
+    "query": "preprint AND \"peer review\" AND (\"machine learning\" OR \"artificial intelligence\" OR \"deep learning\") AND (discrepanc* OR \"changes between\" OR spin OR retraction OR \"conclusions changed\")"
+   },
+   {
+    "db": "PubMed",
+    "hit_count": 8,
+    "query": "preprint*[tiab] AND peer review*[tiab] AND (machine learning[tiab] OR artificial intelligence[tiab] OR deep learning[tiab]) AND (discrepanc*[tiab] OR changes[tiab] OR spin[tiab] OR retract*[tiab])"
+   }
+  ],
+  "statistical reporting and multiple-comparison practice across datasets": [
+   {
+    "db": "arXiv export API",
+    "hit_count": 4,
+    "query": "all:\"multiple comparisons\" AND all:classifier AND (all:benchmark OR all:datasets) AND (all:spurious OR all:\"false positive\" OR all:\"not significant\" OR all:overstated)"
+   },
+   {
+    "db": "EuropePMC",
+    "hit_count": 3840,
+    "query": "(EEG OR BCI OR \"brain-computer interface\") AND (classifier OR \"machine learning\" OR \"deep learning\") AND (\"multiple comparison\" OR \"multiple testing\" OR \"chance level\") AND (\"not significant\" OR spurious OR \"false positive\" OR overestimat*)"
+   },
+   {
+    "db": "PubMed",
+    "hit_count": 6,
+    "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND (classif*[tiab] OR decoding[tiab]) AND (multiple comparison*[tiab] OR chance level[tiab] OR permutation test*[tiab]) AND (overestimat*[tiab] OR spurious[tiab] OR false positive*[tiab] OR inflat*[tiab])"
+   }
+  ]
+ },
+ "cumulative_screened_in": 1323,
+ "cumulative_unique_screened": 21055,
+ "cumulative_unique_screened_reconstructed_seen_list": 21097,
+ "databases_covered": [
+  "DataCite",
+  "Europe PMC",
+  "OpenAlex",
+  "OpenAlex arXiv source",
+  "OpenAlex venue filters (NeurIPS, ICLR, ICML, AAAI, TNSRE, TBME, JNE)",
+  "PMC efetch",
+  "PubMed",
+  "Zenodo record API",
+  "arXiv HTML/PDF (fulltext only)",
+  "arXiv export API"
+ ],
+ "databases_unavailable": {
+  "DBLP": {
+   "frame1": {
+    "body_head": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><meta name=\"robots\" content=\"noindex,nofollow\"><style>\n   ",
+    "content_type": "text/html; charset=utf-8",
+    "status": 202,
+    "time_utc": "2026-11-28T02:24:32Z",
+    "url": "https://dblp.org/search/publ/api?q=EEG+reproducibility&format=json&h=5"
+   },
+   "frame2": {
+    "body_head_title": "Making sure you're not a bot!",
+    "content_type": "text/html; charset=utf-8",
+    "note": "bot challenge not circumvented; DBLP venues covered via OpenAlex venue filters (frame 1)",
+    "status": 202,
+    "url": "https://dblp.org/search/publ/api?q=EEG+benchmark&format=json&h=5"
+   },
+   "frame4": "not re-probed in frame 4 (HTTP 202 bot-challenge recorded in frames 1-3; not circumvented); DBLP venues covered via OpenAlex venue filters (frames 1-3)",
+   "frame5": {
+    "body_head": "<!doctype html><html lang=\"en\"><head><title>Making sure you&#39;re not a bot!</title><link rel=\"stylesheet\" href=\"/.within.website/x/xess/xess.min.css?cachebuster=v1.27.0\"><meta name=\"viewport\" conten",
+    "content_type": "text/html; charset=utf-8",
+    "status": 202,
+    "url": "https://dblp.org/search/publ/api?q=EEG+reproducibility&format=json&h=5"
+   },
+   "frame6": {
+    "content_type": "text/html; charset=utf-8",
+    "status": 202,
+    "time_utc": "2026-11-28T17:45:59Z",
+    "title": "Making sure you&#39;re not a bot!",
+    "url": "https://dblp.org/search/publ/api?q=EEG+reproducible+benchmark&format=json&h=5"
+   }
+  },
+  "OpenAlex_frame5": {
+   "message_head": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request costs $0.001 but you only have $0.0005 remaining. Resets at midnight UTC. Need more? Add funds at https://openalex.org/pricing\",\"reason\":\"daily_budget\",\"retryAfter\":23963,\"costUsd\":0.001,\"dailyRemainingUsd\":0.0005,\"prepaidRe",
+   "observed_frame": 5,
+   "reason": "daily_budget",
+   "retry_after_s": 23963,
+   "status": 429
+  },
+  "OpenAlex_frame6": {
+   "body_head": "{\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request costs $0.001 but you only have $0.0005 remaining. Resets at midnight UTC. Need more? Add funds at https://openalex.org/pricing\",\"reason\":\"daily_budget\",\"retryAfter\":22441,\"costUsd\":0.001,\"dailyRemainingUsd\":0.0005,\"prepaidRe",
+   "count": null,
+   "status": 429,
+   "time_utc": "2026-11-28T17:45:59Z"
+  },
+  "SemanticScholar": {
+   "frame4": "both keyword_s2 retries failed with HTTP 429 after ~98 s exponential backoff each"
+  },
+  "SemanticScholar_frame6": {
+   "body_head": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-k",
+   "status": 429,
+   "time_utc": "2026-11-28T17:45:59Z"
+  },
+  "SemanticScholar_search": "HTTP 429 (frames 1 and 2)"
+ },
+ "dedup_key": "normalised lowercase DOI (prefix https://doi.org/ stripped); arXiv DOIs as 10.48550/arxiv.<id>",
+ "evidence_artifact_id": "97b31f52-8c7c-4488-9e89-5e535ffe45bb",
+ "exit_reason": "frame_budget_reached",
+ "extracted_dois": [
+  "10.1001/jamanetworkopen.2023.1671",
+  "10.1002/epi4.70194",
+  "10.1002/epi4.70343",
+  "10.1002/hbm.25726",
+  "10.1002/hbm.26144",
+  "10.1007/s11571-026-10464-w",
+  "10.1016/j.bspc.2026.110020",
+  "10.1016/j.compbiomed.2024.109097",
+  "10.1016/j.compbiomed.2025.110608",
+  "10.1016/j.compbiomed.2026.111896",
+  "10.1016/j.cortex.2021.03.013",
+  "10.1016/j.dcn.2021.101036",
+  "10.1016/j.dcn.2025.101567",
+  "10.1016/j.jisa.2024.103832",
+  "10.1016/j.media.2020.101694",
+  "10.1016/j.mex.2025.103574",
+  "10.1016/j.neunet.2024.106847",
+  "10.1016/j.neuroimage.2020.117020",
+  "10.1016/j.neuroimage.2021.118331",
+  "10.1016/j.neuroimage.2022.119056",
+  "10.1016/j.neuroimage.2022.119348",
+  "10.1016/j.neuroimage.2022.119521",
+  "10.1016/j.softx.2025.102140",
+  "10.1016/j.ynirp.2023.100169",
+  "10.1038/s41380-025-03336-y",
+  "10.1038/s41386-024-01960-w",
+  "10.1038/s41398-026-04315-9",
+  "10.1038/s41467-024-46150-w",
+  "10.1038/s41598-021-87157-3",
+  "10.1038/s41598-025-98389-y",
+  "10.1038/s41598-026-41358-w",
+  "10.1038/s41598-026-50997-y",
+  "10.1038/s41746-025-02237-2",
+  "10.1038/s42256-024-00897-5",
+  "10.1088/1741-2552/aadea0",
+  "10.1088/1741-2552/ac2bf8",
+  "10.1088/1741-2552/ac74e0",
+  "10.1088/1741-2552/ad171a",
+  "10.1088/1741-2552/ad4f18",
+  "10.1088/1741-2552/ad6793",
+  "10.1088/1741-2552/ad9682",
+  "10.1088/1741-2552/adbfbd",
+  "10.1088/1741-2552/ae2714",
+  "10.1088/1741-2552/ae4455",
+  "10.1088/1741-2552/aea4f7",
+  "10.1088/1873-4030/aea852",
+  "10.1088/2057-1976/ae8fdb",
+  "10.1093/brain/awy210",
+  "10.1093/nsr/nwag460",
+  "10.1093/nsr/nwag466",
+  "10.1101/2020.12.17.423197",
+  "10.1101/2025.03.20.644276",
+  "10.1101/2025.09.30.679683",
+  "10.1109/embc58623.2025.11254038",
+  "10.1109/imsa70415.2026.11700278",
+  "10.1109/mcs.2024.3402888",
+  "10.1109/smc.2018.00185",
+  "10.1109/spmb47826.2019.9037840",
+  "10.1109/taffc.2025.3605833",
+  "10.1109/tbme.2026.3686229",
+  "10.1109/tnsre.2020.2980223",
+  "10.1109/tnsre.2024.3451010",
+  "10.1111/epi.18113",
+  "10.1111/psyp.70187",
+  "10.1145/3630106.3658983",
+  "10.1186/s13040-025-00516-y",
+  "10.1186/s13195-020-00632-3",
+  "10.1186/s40708-022-00167-3",
+  "10.1186/s44147-025-00821-7",
+  "10.1192/j.eurpsy.2026.12262",
+  "10.14428/esann/2024.es2024-4",
+  "10.1609/aaai.v39i27.35093",
+  "10.17605/osf.io/k792a",
+  "10.18653/v1/2025.emnlp-main.289",
+  "10.18653/v1/2026.acl-long.61",
+  "10.21203/rs.3.rs-10475933/v1",
+  "10.2147/nss.s602114",
+  "10.31219/osf.io/a8dhx",
+  "10.3389/fnhum.2022.898300",
+  "10.3389/fninf.2026.1930795",
+  "10.3389/fninf.2026.1953177",
+  "10.3389/fnins.2018.00530",
+  "10.3389/fnins.2020.610388",
+  "10.3389/fnins.2024.1237245",
+  "10.3389/fnins.2024.1373515",
+  "10.3389/fnins.2024.1509358",
+  "10.3389/fnins.2026.1925266",
+  "10.3389/fnrgo.2022.838342",
+  "10.3389/fnrgo.2024.1346794",
+  "10.3389/fpsyg.2022.1028824",
+  "10.3390/bioengineering13040430",
+  "10.3390/bioengineering13111390",
+  "10.3390/diagnostics16203312",
+  "10.3390/e28111275",
+  "10.3390/s20164629",
+  "10.3390/s21093225",
+  "10.3390/s21175740",
+  "10.3390/s25247426",
+  "10.3390/s26031027",
+  "10.3390/s26175327",
+  "10.3390/s26175562",
+  "10.3390/s26196180",
+  "10.3390/technologies14050301",
+  "10.3929/ethz-c-000790426",
+  "10.47297/taposatwsp2633-456921.20260704",
+  "10.48550/arxiv.1602.00904",
+  "10.48550/arxiv.1606.04316",
+  "10.48550/arxiv.1903.07825",
+  "10.48550/arxiv.2003.12206",
+  "10.48550/arxiv.2109.04463",
+  "10.48550/arxiv.2109.08203",
+  "10.48550/arxiv.2111.05100",
+  "10.48550/arxiv.2203.10009",
+  "10.48550/arxiv.2204.07610",
+  "10.48550/arxiv.2204.09016",
+  "10.48550/arxiv.2210.13393",
+  "10.48550/arxiv.2302.04054",
+  "10.48550/arxiv.2302.12691",
+  "10.48550/arxiv.2303.11338",
+  "10.48550/arxiv.2304.04273",
+  "10.48550/arxiv.2306.12292",
+  "10.48550/arxiv.2308.07832",
+  "10.48550/arxiv.2312.09379",
+  "10.48550/arxiv.2312.10987",
+  "10.48550/arxiv.2401.05405",
+  "10.48550/arxiv.2404.15319",
+  "10.48550/arxiv.2406.07151",
+  "10.48550/arxiv.2410.09767",
+  "10.48550/arxiv.2410.19842",
+  "10.48550/arxiv.2412.19725",
+  "10.48550/arxiv.2501.09700",
+  "10.48550/arxiv.2501.17871",
+  "10.48550/arxiv.2504.10752",
+  "10.48550/arxiv.2504.20069",
+  "10.48550/arxiv.2505.13021",
+  "10.48550/arxiv.2505.18175",
+  "10.48550/arxiv.2505.18191",
+  "10.48550/arxiv.2505.21507",
+  "10.48550/arxiv.2506.01867",
+  "10.48550/arxiv.2506.10165",
+  "10.48550/arxiv.2506.19141",
+  "10.48550/arxiv.2507.01196",
+  "10.48550/arxiv.2507.09882",
+  "10.48550/arxiv.2507.11783",
+  "10.48550/arxiv.2507.13716",
+  "10.48550/arxiv.2507.14141",
+  "10.48550/arxiv.2508.02417",
+  "10.48550/arxiv.2508.17742",
+  "10.48550/arxiv.2509.09695",
+  "10.48550/arxiv.2509.19330",
+  "10.48550/arxiv.2509.25095",
+  "10.48550/arxiv.2510.00725",
+  "10.48550/arxiv.2511.08861",
+  "10.48550/arxiv.2512.02978",
+  "10.48550/arxiv.2512.08959",
+  "10.48550/arxiv.2512.22656",
+  "10.48550/arxiv.2601.00573",
+  "10.48550/arxiv.2601.17883",
+  "10.48550/arxiv.2601.21215",
+  "10.48550/arxiv.2602.02511",
+  "10.48550/arxiv.2602.03269",
+  "10.48550/arxiv.2602.11558",
+  "10.48550/arxiv.2602.16072",
+  "10.48550/arxiv.2602.16626",
+  "10.48550/arxiv.2602.22895",
+  "10.48550/arxiv.2603.12296",
+  "10.48550/arxiv.2603.25923",
+  "10.48550/arxiv.2604.23091",
+  "10.48550/arxiv.2604.23114",
+  "10.48550/arxiv.2605.00865",
+  "10.48550/arxiv.2605.08192",
+  "10.48550/arxiv.2605.08495",
+  "10.48550/arxiv.2605.10337",
+  "10.48550/arxiv.2605.14698",
+  "10.48550/arxiv.2605.15433",
+  "10.48550/arxiv.2605.16616",
+  "10.48550/arxiv.2605.17562",
+  "10.48550/arxiv.2605.26910",
+  "10.48550/arxiv.2605.28563",
+  "10.48550/arxiv.2605.29754",
+  "10.48550/arxiv.2605.29786",
+  "10.48550/arxiv.2606.00815",
+  "10.48550/arxiv.2606.06647",
+  "10.48550/arxiv.2606.08226",
+  "10.48550/arxiv.2606.08594",
+  "10.48550/arxiv.2606.09189",
+  "10.48550/arxiv.2606.16041",
+  "10.48550/arxiv.2606.20074",
+  "10.48550/arxiv.2606.22925",
+  "10.48550/arxiv.2606.30104",
+  "10.48550/arxiv.2607.22778",
+  "10.48550/arxiv.2607.22980",
+  "10.48550/arxiv.2607.24519",
+  "10.48550/arxiv.2607.27268",
+  "10.48550/arxiv.2607.27655",
+  "10.48550/arxiv.2608.10295",
+  "10.48550/arxiv.2609.09433",
+  "10.48550/arxiv.2609.17886",
+  "10.48550/arxiv.2609.18104",
+  "10.48550/arxiv.2609.22064",
+  "10.48550/arxiv.2609.22092",
+  "10.48550/arxiv.2609.23924",
+  "10.48550/arxiv.2609.29820",
+  "10.48550/arxiv.2609.31632",
+  "10.48550/arxiv.2609.32743",
+  "10.48550/arxiv.2609.34801",
+  "10.48550/arxiv.2610.00421",
+  "10.48550/arxiv.2610.07420",
+  "10.48550/arxiv.2610.07484",
+  "10.48550/arxiv.2610.13894",
+  "10.48550/arxiv.2610.20942",
+  "10.48550/arxiv.2610.20954",
+  "10.48550/arxiv.2610.28422",
+  "10.48550/arxiv.2610.29367",
+  "10.48550/arxiv.2610.32067",
+  "10.48550/arxiv.2610.34047",
+  "10.48550/arxiv.2611.06356",
+  "10.48550/arxiv.2611.07192",
+  "10.48550/arxiv.2611.11149",
+  "10.48550/arxiv.2611.14585",
+  "10.48550/arxiv.2611.18598",
+  "10.48550/arxiv.2611.21399",
+  "10.48550/arxiv.2611.26929",
+  "10.48550/arxiv.2611.27783",
+  "10.48550/arxiv.2611.28299",
+  "10.48550/arxiv.2611.28648",
+  "10.48550/arxiv.2611.30061",
+  "10.48550/arxiv.2611.31436",
+  "10.52202/079017-2439",
+  "10.5281/zenodo.19698863",
+  "10.5281/zenodo.23060565",
+  "10.5281/zenodo.23423535",
+  "10.5281/zenodo.24377196",
+  "10.63688/neurodata2026183",
+  "10.64898/2026.03.06.710103",
+  "10.64898/2026.03.11.711230",
+  "10.64898/2026.08.06.743425",
+  "10.64898/2026.08.12.743255",
+  "10.64898/2026.10.07.757228",
+  "10.64898/2026.11.10.26367449"
+ ],
+ "figure_data_artifact_ids": [
+  "d0fe6637-1aad-4583-b05a-cf11fe335c03",
+  "727357e6-62bb-4c2e-a0f6-f147ace6dc45",
+  "b8192a66-d0ce-4056-a6fc-8b0fd8ecbf81",
+  "496b39bd-2603-47de-b3fc-a13f46b4d9f8",
+  "f0aecd16-f1ff-4176-8b0f-5bb412fbafd2",
+  "add97a1f-dcab-4537-8d88-5dfceceb5163",
+  "2a7a9d98-eee6-4fda-9052-4eb26c6c77fb",
+  "42e9cb89-2733-48ad-81ce-c2a20e83a03e",
+  "e2675844-705a-45b0-a18c-f7a26c246535",
+  "38610dbb-985f-4fef-9f06-b6f207a8fdfb",
+  "96725d65-e285-4762-b020-51dfd4707cfa",
+  "eb655d1f-2d4d-4e5a-833c-937ea0d72dc8",
+  "50b55afb-28bc-4c3b-979a-1892d59d5e6d",
+  "67e901c0-effc-47d0-8627-4c707222399d",
+  "9a00b967-dd0c-4168-ba31-54ddeb08b6e6"
+ ],
+ "frame": 6,
+ "held_back_extracted_not_merged": [],
+ "notes": "Frame 6: 40 new complete records (240 total; 37 fulltext: 23 arXiv HTML/PDF, 4 Europe PMC OA XML, 10 Unpaywall PDFs of which 3 are preprint versions of the DOI; 3 abstract_only). 4 arXiv/medRxiv duplicates of already-extracted journal papers dropped. 20 passes, 1610 records, 71 new screened-in. Saturation not fired. Host LLM tokens in/out 1151253/275373. replication_unknown cumulative 0.785 (>0.70).",
+ "papers_so_far": 240,
+ "passes_attempted_failed": [
+  "arXiv export API:all:EEG AND all:reproducibility (HTTP 429)",
+  "arXiv export API:all:EEG AND all:benchmark AND all:\"foundation model\" (HTTP 429)",
+  "arXiv export API:all:EEG AND all:\"data leakage\" (HTTP 429)",
+  "arXiv export API:all:EEG AND all:benchmark AND all:\"deep learning\" (HTTP 429)",
+  "arXiv export API:all:\"brain-computer interface\" AND all:benchmark AND all:reproducib* (HTTP 429)",
+  "arXiv export API:all:EEG AND all:\"open-source\" AND all:library AND all:\"deep learning\" (HTTP 429)",
+  "arXiv export API:all:EEG AND all:\"foundation models\" AND all:\"fine-tuning\" AND all:evaluation (HTTP 429)",
+  "arXiv export API:all:EEG AND all:\"linear probing\" (HTTP 429)",
+  "arXiv export API:all:EEG AND all:\"random initialization\" AND all:pretraining (HTTP 429)",
+  "SemanticScholar keyword search (HTTP 429 x6)",
+  "DBLP publ search (HTTP 202 bot challenge)",
+  "zenodo.org record API HTTP 410 for 10.5281/zenodo.24377196 and 10.5281/zenodo.24369426 (fulltext only; abstract held)",
+  "SemanticScholar keyword search HTTP 429 (frame-2 probe)",
+  "DBLP publ search HTTP 202 bot challenge (frame-2 probe)",
+  "SemanticScholar keyword search HTTP 429 after 6 back-offs (frame 3): EEG foundation model benchmark reproducibility",
+  "SemanticScholar keyword search HTTP 429 after 6 back-offs (frame 3): brain-computer interface deep learning evaluation protocol cross-subject",
+  "DBLP publ search HTTP 202 bot challenge (frame-3 probe)",
+  "arXiv HTML fulltext unavailable for 10.48550/arxiv.2506.01867 (crossref 404; dropped)",
+  "COBIDAS MEEG 10.1038/s41593-020-00709-0: no fulltext, no abstract (search_failures)",
+  "SemanticScholar:EEG foundation model benchmark reproducibility (HTTP 429 / no response after exponential backoff, frame 4)",
+  "SemanticScholar:brain-computer interface deep learning evaluation protocol cross-subject (HTTP 429 / no response after exponential backoff, frame 4)",
+  "OpenAlex:benchmark lottery dataset selection changes model ranking machine learning (HTTP 429 daily_budget, frame 5)",
+  "OpenAlex:stereo-EEG intracranial deep learning public dataset code release evaluation (HTTP 429 daily_budget, frame 5)",
+  "OpenAlex:medical imaging AI reporting checklist CLAIM adherence deep learning studies (HTTP 429 daily_budget, frame 5)",
+  "OpenAlex:EEG emotion recognition SEED DEAP evaluation protocol inconsistent comparison (interrupted during 429 backoff, frame 5)",
+  "OpenAlex probe frame 6: HTTP 429 daily_budget (retryAfter 22441 s at 2026-11-28T17:46Z)",
+  "Semantic Scholar probe frame 6: HTTP 429"
+ ],
+ "passes_completed": [
+  "OpenAlex:anchor forward corpus (1938, all provisional clusters)",
+  "OpenAlex:anchor backward corpus (256)",
+  "OpenAlex:EEG deep learning reproducibility",
+  "OpenAlex:EEG benchmark open science reproducibility",
+  "OpenAlex:MOABB benchmark brain-computer interface",
+  "OpenAlex:EEG data leakage cross-validation deep learning",
+  "OpenAlex:EEG foundation model benchmark evaluation",
+  "OpenAlex:EEG deep learning hyperparameter random seed variance",
+  "OpenAlex:EEG machine learning reporting guidelines checklist",
+  "OpenAlex:braindecode deep learning EEG toolbox",
+  "OpenAlex:EEG pretrained model open weights code release",
+  "OpenAlex:brain-computer interface replication deep learning re-implementation",
+  "OpenAlex:Open EEG Bench foundation models fine-tuning",
+  "OpenAlex:Benchopt benchmark reproducible optimization",
+  "OpenAlex:EEG deep learning overestimated accuracy inflated results",
+  "OpenAlex:EEG classification subject-independent evaluation pitfalls",
+  "OpenAlex:EEG deep learning baseline comparison fair evaluation",
+  "OpenAlex:EEG decoding statistical significance multiple comparisons chance level",
+  "OpenAlex:neuroimaging deep learning reproducibility code availability",
+  "EuropePMC:EEG AND \"deep learning\" AND (reproducibility OR replicability)",
+  "EuropePMC:EEG AND (\"data leakage\" OR \"information leakage\") AND classification",
+  "EuropePMC:EEG AND \"deep learning\" AND (checklist OR \"reporting guidelines\")",
+  "EuropePMC:EEG AND benchmark AND (\"open source\" OR \"open-source\") AND decoding",
+  "EuropePMC:\"brain-computer interface\" AND reproducibility AND \"machine learning\"",
+  "EuropePMC:EEG AND \"foundation model\" AND benchmark",
+  "PubMed:EEG[tiab] AND deep learning[tiab] AND (reproducib*[tiab] OR replicab*[tiab])",
+  "PubMed:EEG[tiab] AND (data leakage[tiab] OR cross-validation[tiab]) AND deep learning[tiab]",
+  "PubMed:EEG[tiab] AND benchmark*[tiab] AND deep learning[tiab]",
+  "PubMed:brain-computer interface[tiab] AND reproducib*[tiab]",
+  "OpenAlex:EEG benchmark reproducibility evaluation [venue=NeurIPS]",
+  "OpenAlex:EEG benchmark reproducibility evaluation [venue=ICLR]",
+  "OpenAlex:EEG benchmark reproducibility evaluation [venue=ICML]",
+  "OpenAlex:EEG benchmark reproducibility evaluation [venue=AAAI]",
+  "OpenAlex:EEG deep learning reproducibility benchmark open-source evaluation [venue=TNSRE]",
+  "OpenAlex:EEG deep learning reproducibility benchmark open-source evaluation [venue=TBME]",
+  "OpenAlex:EEG deep learning reproducibility benchmark open-source evaluation [venue=JNE]",
+  "OpenAlex[arXiv]:EEG reproducibility deep learning",
+  "OpenAlex[arXiv]:EEG foundation model benchmark",
+  "OpenAlex[arXiv]:EEG data leakage evaluation",
+  "OpenAlex[arXiv]:EEG foundation models linear probing random initialization",
+  "OpenAlex[arXiv]:brain-computer interface benchmark open-source library",
+  "OpenAlex[arXiv]:EEG pretraining evaluation subject split",
+  "OpenAlex[arXiv]:EEG decoding hyperparameter seed variance benchmark",
+  "OpenAlex:doi:10.5281/zenodo.19698863",
+  "OpenAlex:backward refs of top-50 seeds",
+  "OpenAlex:forward citers (top-100 by citations per seed) of top-50 seeds",
+  "snowball_round_1 (backward full; forward top-100 citers per seed)",
+  "OpenAlex:EEG foundation model weights license release",
+  "OpenAlex:EEG deep learning preprint peer review reporting practice",
+  "OpenAlex:EEG deep learning benchmark multiple datasets statistical comparison correction",
+  "OpenAlex:neural network training variability random seeds EEG classification",
+  "OpenAlex:EEG Foundation Challenge 2025 cross-task cross-subject",
+  "OpenAlex:BEETL benchmark transfer learning EEG competition",
+  "OpenAlex:NeuralBench neural decoding benchmark",
+  "OpenAlex:MNE-Python open-source MEG EEG analysis software",
+  "OpenAlex:failure to replicate EEG decoding deep learning results",
+  "OpenAlex:EEG deep learning reproducibility crisis critique",
+  "OpenAlex:EEG model card datasheet documentation transparency",
+  "OpenAlex:EEG self-supervised pretraining ablation no pretraining baseline",
+  "arXiv export API:all:EEG AND all:reproducibility",
+  "arXiv export API:all:EEG AND all:\"data leakage\"",
+  "arXiv export API:all:EEG AND all:benchmark AND all:\"foundation model\"",
+  "arXiv export API:all:EEG AND all:\"linear probing\"",
+  "arXiv export API:all:EEG AND all:\"random initialization\" AND all:pretraining",
+  "EuropePMC:EEG AND (\"code availability\" OR \"publicly available code\" OR github) AND \"deep learning\" AND (reproducib* OR replicat*)",
+  "EuropePMC:EEG AND \"foundation model\" AND (licence OR license OR \"open weights\" OR \"model weights\")",
+  "EuropePMC:EEG AND \"deep learning\" AND (\"random seed\" OR \"random seeds\" OR \"hyperparameter tuning\") AND variance",
+  "OpenAlex:backward refs of top-50 unused seeds (round 2)",
+  "OpenAlex:forward citers (top-100 by citations per seed) of top-50 unused seeds (round 2)",
+  "RE-SCREEN frame-2 queue (4,771 records; 96 screened in)",
+  "OpenAlex:forward citations of Open EEG Bench (cites:W7155199211)",
+  "OpenAlex:EEG EMG Foundation Challenge 2026",
+  "OpenAlex:Hugging Face EEG foundation model pretrained weights",
+  "OpenAlex:EEG foundation model open-source pretrained checkpoints reproducibility",
+  "OpenAlex:EEG decoding permutation test chance level classification accuracy small sample",
+  "OpenAlex:sleep staging deep learning reproducibility benchmark open-source",
+  "OpenAlex:seizure detection deep learning benchmark reproducible evaluation",
+  "OpenAlex:EEG emotion recognition subject-independent leave-one-subject-out evaluation leakage",
+  "OpenAlex:MEG decoding deep learning benchmark reproducible",
+  "OpenAlex:machine learning reproducibility checklist NeurIPS",
+  "OpenAlex:EEG deep learning code availability systematic review reporting quality",
+  "OpenAlex:EEG foundation model linear probing fine-tuning benchmark baselines",
+  "OpenAlex:brain decoding benchmark open dataset leaderboard",
+  "OpenAlex:EEG classifier comparison statistical test critical difference multiple datasets",
+  "OpenAlex:EEG deep learning random seeds variance reported results",
+  "OpenAlex:EEG transfer learning benchmark cross-dataset evaluation protocol",
+  "OpenAlex:brain-computer interface deep learning open-source code GitHub available",
+  "OpenAlex:EEG pathology detection TUH abnormal deep learning benchmark",
+  "OpenAlex:EEG foundation model negative results pretraining does not help",
+  "OpenAlex:EEG data leakage window overlap segment-level split inflated accuracy",
+  "OpenAlex:replicability neuroimaging machine learning prediction sample size",
+  "OpenAlex:auditory attention decoding EEG evaluation pitfalls trial split",
+  "OpenAlex:EEG speech decoding reproducibility evaluation",
+  "arXiv export API:all:EEG AND all:\"open-source\" AND all:library AND all:\"deep learning\"",
+  "arXiv export API:all:EEG AND all:benchmark AND all:\"deep learning\"",
+  "arXiv export API:all:\"brain-computer interface\" AND all:benchmark AND all:reproducib*",
+  "arXiv export API:all:EEG AND all:\"foundation models\" AND all:\"fine-tuning\" AND all:evaluation",
+  "arXiv export API:all:EEG AND all:\"leave-one-subject-out\"",
+  "arXiv export API:all:EEG AND all:\"cross-subject\" AND all:benchmark",
+  "EuropePMC:EEG AND \"foundation model\" AND (\"linear probing\" OR \"fine-tuning\")",
+  "EuropePMC:EEG AND \"deep learning\" AND (\"leave-one-subject-out\" OR \"subject-independent\") AND (reproducib* OR \"open source\")",
+  "EuropePMC:(EEG OR MEG) AND benchmark AND \"statistical significance\" AND \"deep learning\"",
+  "EuropePMC:(\"sleep staging\" OR \"sleep scoring\") AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+  "PubMed:EEG[tiab] AND foundation model[tiab]",
+  "PubMed:EEG[tiab] AND open source[tiab] AND deep learning[tiab]",
+  "PubMed:EEG[tiab] AND deep learning[tiab] AND leakage[tiab]",
+  "SemanticScholar:EEG deep learning open-source code release reproducible",
+  "OpenAlex:EEG deep learning reporting quality TRIPOD prediction model",
+  "OpenAlex:EEG large brain model pretrained open-source release licence",
+  "OpenAlex:deep learning random seed sensitivity performance variance reporting",
+  "OpenAlex:hyperparameter tuning budget fair comparison baselines deep learning",
+  "OpenAlex:EEGNet ShallowConvNet baseline reimplementation comparison",
+  "OpenAlex:simple baseline outperforms deep learning EEG classification",
+  "OpenAlex:statistical comparison of classifiers over multiple data sets Bayesian",
+  "OpenAlex:EEG deep learning library PyTorch open-source toolbox benchmark models",
+  "OpenAlex:reproduction study EEG classification paper results could not be reproduced",
+  "OpenAlex:EEG foundation models critique overestimated evaluation",
+  "OpenAlex:preprint arXiv machine learning peer review reproducibility conference",
+  "OpenAlex:leakage reproducibility crisis machine learning based science",
+  "OpenAlex:machine learning reproducibility checklist NeurIPS [page 2]",
+  "OpenAlex:seizure detection deep learning benchmark reproducible evaluation [page 2]",
+  "OpenAlex:motor imagery deep learning cross-session evaluation reproducibility open dataset",
+  "OpenAlex:EEG dataset standardization BIDS deep learning reproducible pipeline",
+  "OpenAlex:intracranial EEG neural decoding benchmark open-source",
+  "OpenAlex:P300 ERP deep learning benchmark open datasets evaluation",
+  "arXiv export API:all:EEG AND all:benchmark AND all:\"deep learning\" [page 2]",
+  "arXiv export API:all:EEG AND all:\"pretrained\" AND all:\"open-source\" AND all:weights",
+  "arXiv export API:all:MEG AND all:decoding AND all:benchmark",
+  "EuropePMC:(MEG OR magnetoencephalography) AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+  "EuropePMC:EEG AND \"deep learning\" AND (\"baseline\" OR \"baselines\") AND (\"re-implementation\" OR reimplementation OR \"reproduced\")",
+  "PubMed:brain-computer interface[tiab] AND open-source[tiab] AND deep learning[tiab]",
+  "OpenAlex:EEG classification nested cross-validation hyperparameter selection test set",
+  "OpenAlex:deep learning nondeterminism GPU reproducibility of training results",
+  "EuropePMC:(EEG OR electroencephalography) AND \"deep learning\" AND (GitHub OR Zenodo) AND (\"pretrained\" OR checkpoint)",
+  "arXiv export API:all:EEG AND all:\"foundation model\" AND all:reproduc*",
+  "PubMed:EEG[tiab] AND machine learning[tiab] AND (reporting[tiab] OR guideline*[tiab] OR checklist[tiab])",
+  "EuropePMC:(EEG OR electroencephalogra*) AND \"transfer learning\" AND (\"cross-dataset\" OR \"leave-one-subject-out\") AND benchmark",
+  "arXiv export API:all:\"machine learning\" AND all:reproducibility AND all:checklist",
+  "arXiv export API:all:\"brain-computer interface\" AND all:\"open-source\" AND all:pretrained",
+  "EuropePMC:\"machine learning\" AND (reproducibility OR replicability) AND (\"code availability\" OR \"data availability\") AND neuroimaging",
+  "PubMed:(magnetoencephalography[tiab] OR MEG[tiab]) AND (machine learning[tiab] OR deep learning[tiab]) AND (benchmark*[tiab] OR reproducib*[tiab])",
+  "arXiv export API:all:\"random seeds\" AND all:\"deep learning\" AND all:variance",
+  "EuropePMC:(ECoG OR \"intracranial EEG\" OR sEEG) AND (\"deep learning\" OR \"machine learning\") AND (\"open source\" OR \"publicly available\") AND decoding",
+  "PubMed:machine learning[tiab] AND data leakage[tiab]",
+  "arXiv export API:all:\"sleep staging\" AND all:benchmark AND all:\"deep learning\"",
+  "EuropePMC:\"seizure detection\" AND \"deep learning\" AND (\"cross-patient\" OR \"patient-independent\") AND (benchmark OR reproducib*)",
+  "arXiv export API:all:EEG AND all:\"self-supervised\" AND all:benchmark",
+  "EuropePMC:EEG AND \"foundation model\" AND (PUB_YEAR:[2024 TO 2026])",
+  "arXiv export API:all:\"data leakage\" AND all:\"machine learning\" AND all:evaluation",
+  "PubMed:EEG[tiab] AND (public dataset*[tiab] OR open dataset*[tiab]) AND deep learning[tiab]",
+  "EuropePMC:\"machine learning\" AND (\"reporting guideline\" OR checklist) AND (\"CLAIM\" OR \"TRIPOD-AI\" OR \"CONSORT-AI\" OR \"DOME\")",
+  "arXiv export API:all:\"brain foundation model\"",
+  "EuropePMC:\"emotion recognition\" AND EEG AND (\"subject-independent\" OR \"cross-subject\") AND (\"leakage\" OR \"evaluation protocol\" OR \"data partition\")",
+  "PubMed:machine learning[tiab] AND reproducibility[tiab] AND (code[tiab] OR software[tiab]) AND (availability[tiab] OR sharing[tiab])",
+  "arXiv export API:all:ECoG AND all:\"deep learning\" AND all:decoding",
+  "EuropePMC:\"brain-computer interface\" AND (\"public dataset\" OR \"open dataset\" OR \"publicly available dataset\") AND \"deep learning\" AND (benchmark OR comparison)",
+  "arXiv export API:all:EEG AND all:transformer AND all:\"cross-subject\"",
+  "EuropePMC:EEG AND \"deep learning\" AND (\"random initialization\" OR \"from scratch\" OR \"without pretraining\") AND pretrain*",
+  "PubMed:electroencephalography[mh] AND deep learning[mh] AND reproducibility of results[mh]",
+  "arXiv export API:all:EEG AND all:\"open-source\"",
+  "EuropePMC:(EEG OR electroencephalography) AND (\"Temple University Hospital\" OR TUAB OR TUEG) AND \"deep learning\"",
+  "PubMed:EEG[tiab] AND transformer[tiab] AND (cross-subject[tiab] OR subject-independent[tiab])",
+  "arXiv export API:all:\"motor imagery\" AND all:\"deep learning\" AND all:dataset",
+  "EuropePMC:EEG AND \"deep learning\" AND (\"hyperparameter\" OR \"hyper-parameter\") AND (\"not reported\" OR \"rarely reported\" OR \"reporting\")",
+  "arXiv export API:all:\"statistical significance\" AND all:\"machine learning\" AND all:benchmark",
+  "EuropePMC:\"machine learning\" AND (neuroimaging OR MRI) AND (\"data leakage\" OR \"information leakage\")",
+  "arXiv export API:contradiction:all:EEG AND all:\"foundation model\" AND (all:\"not publicly available\" OR all:\"not released\" OR all:unavailable OR all:licen*)",
+  "EuropePMC:contradiction:(EEG OR electroencephalography) AND (\"foundation model\" OR \"pretrained model\") AND (\"not publicly available\" OR \"not released\" OR \"unavailable\" OR \"could not reproduce\" OR \"failed to reproduce\")",
+  "arXiv export API:contradiction:all:\"random seed\" AND all:\"deep learning\" AND (all:irreproducible OR all:\"not reproducible\" OR all:\"fail to reproduce\" OR all:\"failed to reproduce\")",
+  "EuropePMC:contradiction:(EEG OR \"brain-computer interface\") AND (\"random seed\" OR \"seed variance\" OR \"run-to-run\" OR \"training budget\" OR hyperparameter) AND (\"not reproducible\" OR \"failed to reproduce\" OR \"could not reproduce\" OR inconsistent OR \"overestimat*\")",
+  "arXiv export API:contradiction:all:EEG AND all:baseline AND (all:\"does not outperform\" OR all:\"did not outperform\" OR all:\"fails to outperform\" OR all:\"weak baselines\" OR all:\"strong baseline\")",
+  "EuropePMC:contradiction:(EEG OR \"brain-computer interface\") AND \"deep learning\" AND (\"did not outperform\" OR \"failed to outperform\" OR \"no significant difference\" OR \"weak baseline\" OR \"simple baseline\") AND baseline",
+  "arXiv export API:contradiction:all:\"multiple comparisons\" AND all:classifier AND (all:benchmark OR all:datasets) AND (all:spurious OR all:\"false positive\" OR all:\"not significant\" OR all:overstated)",
+  "EuropePMC:contradiction:(EEG OR BCI OR \"brain-computer interface\") AND (classifier OR \"machine learning\" OR \"deep learning\") AND (\"multiple comparison\" OR \"multiple testing\" OR \"chance level\") AND (\"not significant\" OR spurious OR \"false positive\" OR overestimat*)",
+  "arXiv export API:contradiction:all:preprint AND all:\"peer review\" AND (all:\"machine learning\" OR all:\"artificial intelligence\") AND (all:discrepanc* OR all:changes OR all:retract* OR all:spin)",
+  "EuropePMC:contradiction:preprint AND \"peer review\" AND (\"machine learning\" OR \"artificial intelligence\" OR \"deep learning\") AND (discrepanc* OR \"changes between\" OR spin OR retraction OR \"conclusions changed\")",
+  "PubMed:contradiction:(EEG[tiab] OR electroencephalograph*[tiab]) AND (foundation model*[tiab] OR pretrained[tiab] OR pre-trained[tiab]) AND (reproducib*[tiab] OR \"not publicly available\"[tiab] OR licen*[tiab] OR weights[tiab])",
+  "PubMed:contradiction:(EEG[tiab] OR brain-computer interface[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (random seed*[tiab] OR hyperparameter*[tiab] OR variance[tiab]) AND (reproducib*[tiab] OR overestimat*[tiab] OR inconsisten*[tiab])",
+  "PubMed:contradiction:(EEG[tiab] OR brain-computer interface[tiab]) AND deep learning[tiab] AND baseline*[tiab] AND (did not outperform[tiab] OR no significant difference[tiab] OR comparable performance[tiab] OR simple[tiab])",
+  "PubMed:contradiction:(EEG[tiab] OR brain-computer interface[tiab]) AND (classif*[tiab] OR decoding[tiab]) AND (multiple comparison*[tiab] OR chance level[tiab] OR permutation test*[tiab]) AND (overestimat*[tiab] OR spurious[tiab] OR false positive*[tiab] OR inflat*[tiab])",
+  "PubMed:contradiction:preprint*[tiab] AND peer review*[tiab] AND (machine learning[tiab] OR artificial intelligence[tiab] OR deep learning[tiab]) AND (discrepanc*[tiab] OR changes[tiab] OR spin[tiab] OR retract*[tiab])"
+ ],
+ "passes_remaining": [
+  "COORDINATOR DECISION REQUIRED (repeated from frame 5): bound ROUTE 2 (general ML meta-research). Frame-6: ROUTE-1 passes 1.0% new over ~1100 records with transient sub-2% block pairs; ROUTE-2 passes 4-27%. Saturation is unattainable under the current ROUTE-1 OR ROUTE-2 criterion.",
+  "retry failed OpenAlex passes after budget reset (midnight UTC): benchmark lottery dataset selection; stereo-EEG intracranial public dataset code release; medical imaging AI CLAIM checklist; replication of ML papers code availability; EEG emotion SEED DEAP evaluation protocol",
+  "snowball_round_1_forward_remainder (15,061 citers available; 4,750 fetched) - OpenAlex required",
+  "snowball_round_2_forward_remainder (45,884 citers available; 5,000 fetched) - OpenAlex required",
+  "Semantic Scholar retries (429 frames 3-6)",
+  "extract from pending queue (1053 screened-in), prioritising ROUTE-1 OA records; reserve 10.31234/osf.io/mq5sy already extracted (evidence reserve_extracted_not_merged_frame6)"
+ ],
+ "pending_candidates_artifact_id": "864bd0ec-a317-4496-9f4b-e890c2f464a9",
+ "phase2v_remediation_round1": {
+  "false_consensus_entries": 4,
+  "findings_dropped": [
+   {
+    "doi": "10.5281/zenodo.23060565",
+    "finding_index_v13": 157,
+    "reason": "electrode-location-robustness result was sourced from a docx fulltext (not an accepted jats_xml/html/pdf route) and is absent from the DataCite abstract"
+   }
+  ],
+  "new_conflicts": 5,
+  "note": "append-only counts reset after one remediation drop requested by the send-back (findings 860 -> 859); finding 829 restored as abstract_only",
+  "replication_unknown_rate": 0.7811,
+  "validator_report": "9a3fa493-dcd3-4bee-ba32-dfcf664361e1"
+ },
+ "prior_counts_for_append_only_assertions": {
+  "conflicts": 24,
+  "figure_data": 18,
+  "findings": 859
+ },
+ "queries_issued": [
+  {
+   "db": "OpenAlex",
+   "pass_type": "corpus_rescreen",
+   "query": "anchor forward corpus (1938, all provisional clusters)"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "corpus_rescreen",
+   "query": "anchor backward corpus (256)"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG deep learning reproducibility"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG benchmark open science reproducibility"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "MOABB benchmark brain-computer interface"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG data leakage cross-validation deep learning"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG foundation model benchmark evaluation"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG deep learning hyperparameter random seed variance"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG machine learning reporting guidelines checklist"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "braindecode deep learning EEG toolbox"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG pretrained model open weights code release"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "brain-computer interface replication deep learning re-implementation"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "Open EEG Bench foundation models fine-tuning"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "Benchopt benchmark reproducible optimization"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG deep learning overestimated accuracy inflated results"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG classification subject-independent evaluation pitfalls"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG deep learning baseline comparison fair evaluation"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "EEG decoding statistical significance multiple comparisons chance level"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword",
+   "query": "neuroimaging deep learning reproducibility code availability"
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (reproducibility OR replicability)"
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "EEG AND (\"data leakage\" OR \"information leakage\") AND classification"
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (checklist OR \"reporting guidelines\")"
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "EEG AND benchmark AND (\"open source\" OR \"open-source\") AND decoding"
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "\"brain-computer interface\" AND reproducibility AND \"machine learning\""
+  },
+  {
+   "db": "EuropePMC",
+   "pass_type": "keyword",
+   "query": "EEG AND \"foundation model\" AND benchmark"
+  },
+  {
+   "db": "PubMed",
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND deep learning[tiab] AND (reproducib*[tiab] OR replicab*[tiab])"
+  },
+  {
+   "db": "PubMed",
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND (data leakage[tiab] OR cross-validation[tiab]) AND deep learning[tiab]"
+  },
+  {
+   "db": "PubMed",
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND benchmark*[tiab] AND deep learning[tiab]"
+  },
+  {
+   "db": "PubMed",
+   "pass_type": "keyword",
+   "query": "brain-computer interface[tiab] AND reproducib*[tiab]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG benchmark reproducibility evaluation [venue=NeurIPS]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG benchmark reproducibility evaluation [venue=ICLR]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG benchmark reproducibility evaluation [venue=ICML]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG benchmark reproducibility evaluation [venue=AAAI]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG deep learning reproducibility benchmark open-source evaluation [venue=TNSRE]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG deep learning reproducibility benchmark open-source evaluation [venue=TBME]"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "keyword_venue",
+   "query": "EEG deep learning reproducibility benchmark open-source evaluation [venue=JNE]"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG reproducibility deep learning"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG foundation model benchmark"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG data leakage evaluation"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG foundation models linear probing random initialization"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "brain-computer interface benchmark open-source library"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG pretraining evaluation subject split"
+  },
+  {
+   "db": "OpenAlex[arXiv]",
+   "pass_type": "keyword_arxiv_via_openalex",
+   "query": "EEG decoding hyperparameter seed variance benchmark"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "required_coverage_lookup",
+   "query": "doi:10.5281/zenodo.19698863"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "snowball_round_1_backward",
+   "query": "backward refs of top-50 seeds"
+  },
+  {
+   "db": "OpenAlex",
+   "pass_type": "snowball_round_1_forward",
+   "query": "forward citers (top-100 by citations per seed) of top-50 seeds"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG foundation model weights license release"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG deep learning preprint peer review reporting practice"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG deep learning benchmark multiple datasets statistical comparison correction"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "neural network training variability random seeds EEG classification"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG Foundation Challenge 2025 cross-task cross-subject"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "BEETL benchmark transfer learning EEG competition"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "NeuralBench neural decoding benchmark"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "MNE-Python open-source MEG EEG analysis software"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "failure to replicate EEG decoding deep learning results"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG deep learning reproducibility crisis critique"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG model card datasheet documentation transparency"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG self-supervised pretraining ablation no pretraining baseline"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 2,
+   "pass_type": "keyword_arxiv_retry",
+   "query": "all:EEG AND all:reproducibility"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 2,
+   "pass_type": "keyword_arxiv_retry",
+   "query": "all:EEG AND all:\"data leakage\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 2,
+   "pass_type": "keyword_arxiv_retry",
+   "query": "all:EEG AND all:benchmark AND all:\"foundation model\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 2,
+   "pass_type": "keyword_arxiv_retry",
+   "query": "all:EEG AND all:\"linear probing\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 2,
+   "pass_type": "keyword_arxiv_retry",
+   "query": "all:EEG AND all:\"random initialization\" AND all:pretraining"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG AND (\"code availability\" OR \"publicly available code\" OR github) AND \"deep learning\" AND (reproducib* OR replicat*)"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG AND \"foundation model\" AND (licence OR license OR \"open weights\" OR \"model weights\")"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 2,
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (\"random seed\" OR \"random seeds\" OR \"hyperparameter tuning\") AND variance"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "snowball_round_2_backward",
+   "query": "backward refs of top-50 unused seeds (round 2)"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 2,
+   "pass_type": "snowball_round_2_forward",
+   "query": "forward citers (top-100 by citations per seed) of top-50 unused seeds (round 2)"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "required_coverage_forward",
+   "query": "forward citations of Open EEG Bench (cites:W7155199211)"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG EMG Foundation Challenge 2026"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "Hugging Face EEG foundation model pretrained weights"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG foundation model open-source pretrained checkpoints reproducibility"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG decoding permutation test chance level classification accuracy small sample"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "sleep staging deep learning reproducibility benchmark open-source"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "seizure detection deep learning benchmark reproducible evaluation"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG emotion recognition subject-independent leave-one-subject-out evaluation leakage"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "MEG decoding deep learning benchmark reproducible"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "machine learning reproducibility checklist NeurIPS"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG deep learning code availability systematic review reporting quality"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG foundation model linear probing fine-tuning benchmark baselines"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "brain decoding benchmark open dataset leaderboard"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG classifier comparison statistical test critical difference multiple datasets"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG deep learning random seeds variance reported results"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG transfer learning benchmark cross-dataset evaluation protocol"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "brain-computer interface deep learning open-source code GitHub available"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG pathology detection TUH abnormal deep learning benchmark"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG foundation model negative results pretraining does not help"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG data leakage window overlap segment-level split inflated accuracy"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "replicability neuroimaging machine learning prediction sample size"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "auditory attention decoding EEG evaluation pitfalls trial split"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG speech decoding reproducibility evaluation"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:\"open-source\" AND all:library AND all:\"deep learning\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:benchmark AND all:\"deep learning\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:\"brain-computer interface\" AND all:benchmark AND all:reproducib*"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:\"foundation models\" AND all:\"fine-tuning\" AND all:evaluation"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:\"leave-one-subject-out\""
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 3,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:\"cross-subject\" AND all:benchmark"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG AND \"foundation model\" AND (\"linear probing\" OR \"fine-tuning\")"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (\"leave-one-subject-out\" OR \"subject-independent\") AND (reproducib* OR \"open source\")"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "(EEG OR MEG) AND benchmark AND \"statistical significance\" AND \"deep learning\""
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "(\"sleep staging\" OR \"sleep scoring\") AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)"
+  },
+  {
+   "db": "PubMed",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND foundation model[tiab]"
+  },
+  {
+   "db": "PubMed",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND open source[tiab] AND deep learning[tiab]"
+  },
+  {
+   "db": "PubMed",
+   "frame": 3,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND deep learning[tiab] AND leakage[tiab]"
+  },
+  {
+   "db": "SemanticScholar",
+   "frame": 3,
+   "pass_type": "keyword_s2",
+   "query": "EEG deep learning open-source code release reproducible"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG deep learning reporting quality TRIPOD prediction model",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG large brain model pretrained open-source release licence",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "deep learning random seed sensitivity performance variance reporting",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "hyperparameter tuning budget fair comparison baselines deep learning",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEGNet ShallowConvNet baseline reimplementation comparison",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "simple baseline outperforms deep learning EEG classification",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "statistical comparison of classifiers over multiple data sets Bayesian",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG deep learning library PyTorch open-source toolbox benchmark models",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "reproduction study EEG classification paper results could not be reproduced",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG foundation models critique overestimated evaluation",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "preprint arXiv machine learning peer review reproducibility conference",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "leakage reproducibility crisis machine learning based science",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword_page2",
+   "query": "machine learning reproducibility checklist NeurIPS [page 2]",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword_page2",
+   "query": "seizure detection deep learning benchmark reproducible evaluation [page 2]",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "motor imagery deep learning cross-session evaluation reproducibility open dataset",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG dataset standardization BIDS deep learning reproducible pipeline",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "intracranial EEG neural decoding benchmark open-source",
+   "status": "ok"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "P300 ERP deep learning benchmark open datasets evaluation",
+   "status": "ok"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 4,
+   "pass_type": "keyword_arxiv_page2",
+   "query": "all:EEG AND all:benchmark AND all:\"deep learning\" [page 2]",
+   "status": "ok"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 4,
+   "pass_type": "keyword_arxiv",
+   "query": "all:EEG AND all:\"pretrained\" AND all:\"open-source\" AND all:weights",
+   "status": "ok"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 4,
+   "pass_type": "keyword_arxiv",
+   "query": "all:MEG AND all:decoding AND all:benchmark",
+   "status": "ok"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "(MEG OR magnetoencephalography) AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+   "status": "ok"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (\"baseline\" OR \"baselines\") AND (\"re-implementation\" OR reimplementation OR \"reproduced\")",
+   "status": "ok"
+  },
+  {
+   "db": "PubMed",
+   "frame": 4,
+   "pass_type": "keyword",
+   "query": "brain-computer interface[tiab] AND open-source[tiab] AND deep learning[tiab]",
+   "status": "ok"
+  },
+  {
+   "db": "SemanticScholar",
+   "frame": 4,
+   "pass_type": "keyword_s2",
+   "query": "EEG foundation model benchmark reproducibility",
+   "status": "failed"
+  },
+  {
+   "db": "SemanticScholar",
+   "frame": 4,
+   "pass_type": "keyword_s2",
+   "query": "brain-computer interface deep learning evaluation protocol cross-subject",
+   "status": "failed"
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "EEG classification nested cross-validation hyperparameter selection test set",
+   "route_tag": 1
+  },
+  {
+   "db": "OpenAlex",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "deep learning nondeterminism GPU reproducibility of training results",
+   "route_tag": 2
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "(EEG OR electroencephalography) AND \"deep learning\" AND (GitHub OR Zenodo) AND (\"pretrained\" OR checkpoint)",
+   "route_tag": 1
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "all:EEG AND all:\"foundation model\" AND all:reproduc*",
+   "route_tag": 1
+  },
+  {
+   "db": "PubMed",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND machine learning[tiab] AND (reporting[tiab] OR guideline*[tiab] OR checklist[tiab])",
+   "route_tag": 1
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "(EEG OR electroencephalogra*) AND \"transfer learning\" AND (\"cross-dataset\" OR \"leave-one-subject-out\") AND benchmark",
+   "route_tag": 1
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "all:\"machine learning\" AND all:reproducibility AND all:checklist",
+   "route_tag": 2
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "all:\"brain-computer interface\" AND all:\"open-source\" AND all:pretrained",
+   "route_tag": 1
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "\"machine learning\" AND (reproducibility OR replicability) AND (\"code availability\" OR \"data availability\") AND neuroimaging",
+   "route_tag": 2
+  },
+  {
+   "db": "PubMed",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "(magnetoencephalography[tiab] OR MEG[tiab]) AND (machine learning[tiab] OR deep learning[tiab]) AND (benchmark*[tiab] OR reproducib*[tiab])",
+   "route_tag": 1
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "all:\"random seeds\" AND all:\"deep learning\" AND all:variance",
+   "route_tag": 2
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "(ECoG OR \"intracranial EEG\" OR sEEG) AND (\"deep learning\" OR \"machine learning\") AND (\"open source\" OR \"publicly available\") AND decoding",
+   "route_tag": 1
+  },
+  {
+   "db": "PubMed",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "machine learning[tiab] AND data leakage[tiab]",
+   "route_tag": 2
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "all:\"sleep staging\" AND all:benchmark AND all:\"deep learning\"",
+   "route_tag": 1
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 5,
+   "pass_type": "keyword",
+   "query": "\"seizure detection\" AND \"deep learning\" AND (\"cross-patient\" OR \"patient-independent\") AND (benchmark OR reproducib*)",
+   "route_tag": 1
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:EEG AND all:\"self-supervised\" AND all:benchmark"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "EEG AND \"foundation model\" AND (PUB_YEAR:[2024 TO 2026])"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:\"data leakage\" AND all:\"machine learning\" AND all:evaluation"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND (public dataset*[tiab] OR open dataset*[tiab]) AND deep learning[tiab]"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "\"machine learning\" AND (\"reporting guideline\" OR checklist) AND (\"CLAIM\" OR \"TRIPOD-AI\" OR \"CONSORT-AI\" OR \"DOME\")"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:\"brain foundation model\""
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "\"emotion recognition\" AND EEG AND (\"subject-independent\" OR \"cross-subject\") AND (\"leakage\" OR \"evaluation protocol\" OR \"data partition\")"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "machine learning[tiab] AND reproducibility[tiab] AND (code[tiab] OR software[tiab]) AND (availability[tiab] OR sharing[tiab])"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:ECoG AND all:\"deep learning\" AND all:decoding"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "\"brain-computer interface\" AND (\"public dataset\" OR \"open dataset\" OR \"publicly available dataset\") AND \"deep learning\" AND (benchmark OR comparison)"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:EEG AND all:transformer AND all:\"cross-subject\""
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (\"random initialization\" OR \"from scratch\" OR \"without pretraining\") AND pretrain*"
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "electroencephalography[mh] AND deep learning[mh] AND reproducibility of results[mh]"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:EEG AND all:\"open-source\""
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "(EEG OR electroencephalography) AND (\"Temple University Hospital\" OR TUAB OR TUEG) AND \"deep learning\""
+  },
+  {
+   "db": "PubMed",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "EEG[tiab] AND transformer[tiab] AND (cross-subject[tiab] OR subject-independent[tiab])"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:\"motor imagery\" AND all:\"deep learning\" AND all:dataset"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "EEG AND \"deep learning\" AND (\"hyperparameter\" OR \"hyper-parameter\") AND (\"not reported\" OR \"rarely reported\" OR \"reporting\")"
+  },
+  {
+   "db": "arXiv export API",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "all:\"statistical significance\" AND all:\"machine learning\" AND all:benchmark"
+  },
+  {
+   "db": "EuropePMC",
+   "frame": 6,
+   "pass_type": "keyword",
+   "query": "\"machine learning\" AND (neuroimaging OR MRI) AND (\"data leakage\" OR \"information leakage\")"
+  },
+  {
+   "db": "arXiv export API",
+   "hit_count": 35,
+   "hits_already_in_evidence": [
+    "10.48550/arxiv.2611.06356",
+    "10.48550/arxiv.2512.08959",
+    "10.48550/arxiv.2508.17742",
+    "10.48550/arxiv.2609.32743",
+    "10.48550/arxiv.2610.32067",
+    "10.48550/arxiv.2606.09189",
+    "10.48550/arxiv.2606.22925",
+    "10.48550/arxiv.2611.27783",
+    "10.48550/arxiv.2601.00573",
+    "10.48550/arxiv.2507.09882",
+    "10.48550/arxiv.2605.08495"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "all:EEG AND all:\"foundation model\" AND (all:\"not publicly available\" OR all:\"not released\" OR all:unavailable OR all:licen*)",
+   "records_examined": 35,
+   "time_utc": "2026-11-28T21:59:29Z",
+   "topic": "model weight and licence release for EEG foundation models"
+  },
+  {
+   "db": "EuropePMC",
+   "hit_count": 365,
+   "hits_already_in_evidence": [
+    "10.3390/s25247426",
+    "10.3390/s26175562",
+    "10.3390/s26175327",
+    "10.1038/s41398-026-04315-9"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG OR electroencephalography) AND (\"foundation model\" OR \"pretrained model\") AND (\"not publicly available\" OR \"not released\" OR \"unavailable\" OR \"could not reproduce\" OR \"failed to reproduce\")",
+   "records_examined": 50,
+   "time_utc": "2026-11-28T21:33:18Z",
+   "topic": "model weight and licence release for EEG foundation models"
+  },
+  {
+   "db": "arXiv export API",
+   "hit_count": 9,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "all:\"random seed\" AND all:\"deep learning\" AND (all:irreproducible OR all:\"not reproducible\" OR all:\"fail to reproduce\" OR all:\"failed to reproduce\")",
+   "records_examined": 9,
+   "time_utc": "2026-11-28T21:59:34Z",
+   "topic": "hyperparameter, seed, variance and training-budget reporting"
+  },
+  {
+   "db": "EuropePMC",
+   "hit_count": 1086,
+   "hits_already_in_evidence": [
+    "10.3390/bioengineering13111390",
+    "10.1016/j.compbiomed.2026.111896",
+    "10.1038/s41598-026-50997-y"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG OR \"brain-computer interface\") AND (\"random seed\" OR \"seed variance\" OR \"run-to-run\" OR \"training budget\" OR hyperparameter) AND (\"not reproducible\" OR \"failed to reproduce\" OR \"could not reproduce\" OR inconsistent OR \"overestimat*\")",
+   "records_examined": 50,
+   "time_utc": "2026-11-28T21:34:41Z",
+   "topic": "hyperparameter, seed, variance and training-budget reporting"
+  },
+  {
+   "db": "arXiv export API",
+   "hit_count": 15,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "all:EEG AND all:baseline AND (all:\"does not outperform\" OR all:\"did not outperform\" OR all:\"fails to outperform\" OR all:\"weak baselines\" OR all:\"strong baseline\")",
+   "records_examined": 15,
+   "time_utc": "2026-11-28T21:59:38Z",
+   "topic": "baseline availability (public code and weights) and baseline strength"
+  },
+  {
+   "db": "EuropePMC",
+   "hit_count": 1340,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG OR \"brain-computer interface\") AND \"deep learning\" AND (\"did not outperform\" OR \"failed to outperform\" OR \"no significant difference\" OR \"weak baseline\" OR \"simple baseline\") AND baseline",
+   "records_examined": 50,
+   "time_utc": "2026-11-28T21:36:07Z",
+   "topic": "baseline availability (public code and weights) and baseline strength"
+  },
+  {
+   "db": "arXiv export API",
+   "hit_count": 4,
+   "hits_already_in_evidence": [
+    "10.48550/arxiv.2610.20954"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "all:\"multiple comparisons\" AND all:classifier AND (all:benchmark OR all:datasets) AND (all:spurious OR all:\"false positive\" OR all:\"not significant\" OR all:overstated)",
+   "records_examined": 4,
+   "time_utc": "2026-11-28T21:59:43Z",
+   "topic": "statistical reporting and multiple-comparison practice across datasets"
+  },
+  {
+   "db": "EuropePMC",
+   "hit_count": 3840,
+   "hits_already_in_evidence": [
+    "10.1038/s41598-026-50997-y",
+    "10.3390/bioengineering13040430"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG OR BCI OR \"brain-computer interface\") AND (classifier OR \"machine learning\" OR \"deep learning\") AND (\"multiple comparison\" OR \"multiple testing\" OR \"chance level\") AND (\"not significant\" OR spurious OR \"false positive\" OR overestimat*)",
+   "records_examined": 50,
+   "time_utc": "2026-11-28T21:37:34Z",
+   "topic": "statistical reporting and multiple-comparison practice across datasets"
+  },
+  {
+   "db": "arXiv export API",
+   "hit_count": 16,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "all:preprint AND all:\"peer review\" AND (all:\"machine learning\" OR all:\"artificial intelligence\") AND (all:discrepanc* OR all:changes OR all:retract* OR all:spin)",
+   "records_examined": 16,
+   "time_utc": "2026-11-28T21:59:48Z",
+   "topic": "preprint-only and conference-only reporting norms in ML venues"
+  },
+  {
+   "db": "EuropePMC",
+   "hit_count": 17651,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "preprint AND \"peer review\" AND (\"machine learning\" OR \"artificial intelligence\" OR \"deep learning\") AND (discrepanc* OR \"changes between\" OR spin OR retraction OR \"conclusions changed\")",
+   "records_examined": 50,
+   "time_utc": "2026-11-28T21:38:55Z",
+   "topic": "preprint-only and conference-only reporting norms in ML venues"
+  },
+  {
+   "db": "PubMed",
+   "hit_count": 15,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG[tiab] OR electroencephalograph*[tiab]) AND (foundation model*[tiab] OR pretrained[tiab] OR pre-trained[tiab]) AND (reproducib*[tiab] OR \"not publicly available\"[tiab] OR licen*[tiab] OR weights[tiab])",
+   "records_examined": 15,
+   "time_utc": "2026-11-28T21:39:11Z",
+   "topic": "model weight and licence release for EEG foundation models"
+  },
+  {
+   "db": "PubMed",
+   "hit_count": 12,
+   "hits_already_in_evidence": [
+    "10.1016/j.compbiomed.2024.109097",
+    "10.1016/j.compbiomed.2026.111896"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND (deep learning[tiab] OR neural network*[tiab]) AND (random seed*[tiab] OR hyperparameter*[tiab] OR variance[tiab]) AND (reproducib*[tiab] OR overestimat*[tiab] OR inconsisten*[tiab])",
+   "records_examined": 12,
+   "time_utc": "2026-11-28T21:39:13Z",
+   "topic": "hyperparameter, seed, variance and training-budget reporting"
+  },
+  {
+   "db": "PubMed",
+   "hit_count": 14,
+   "hits_already_in_evidence": [
+    "10.1109/tnsre.2024.3451010"
+   ],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND deep learning[tiab] AND baseline*[tiab] AND (did not outperform[tiab] OR no significant difference[tiab] OR comparable performance[tiab] OR simple[tiab])",
+   "records_examined": 14,
+   "time_utc": "2026-11-28T21:39:15Z",
+   "topic": "baseline availability (public code and weights) and baseline strength"
+  },
+  {
+   "db": "PubMed",
+   "hit_count": 6,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "(EEG[tiab] OR brain-computer interface[tiab]) AND (classif*[tiab] OR decoding[tiab]) AND (multiple comparison*[tiab] OR chance level[tiab] OR permutation test*[tiab]) AND (overestimat*[tiab] OR spurious[tiab] OR false positive*[tiab] OR inflat*[tiab])",
+   "records_examined": 6,
+   "time_utc": "2026-11-28T21:39:17Z",
+   "topic": "statistical reporting and multiple-comparison practice across datasets"
+  },
+  {
+   "db": "PubMed",
+   "hit_count": 8,
+   "hits_already_in_evidence": [],
+   "http_status": 200,
+   "pass_type": "contradiction",
+   "query": "preprint*[tiab] AND peer review*[tiab] AND (machine learning[tiab] OR artificial intelligence[tiab] OR deep learning[tiab]) AND (discrepanc*[tiab] OR changes[tiab] OR spin[tiab] OR retract*[tiab])",
+   "records_examined": 8,
+   "time_utc": "2026-11-28T21:39:18Z",
+   "topic": "preprint-only and conference-only reporting norms in ML venues"
+  }
+ ],
+ "rescreen_completed_frame3": {
+  "frame2_expected_recovery": 122,
+  "llm_rescreened_route2_subset": 74,
+  "llm_screened_original_pass": 1215,
+  "queue_records": 4771,
+  "rule_prefilter_kept_new_rule": 1219,
+  "screened_in": 96
+ },
+ "rescreen_required_artifact_id": null,
+ "saturation_curve_summary": {
+  "fired": false,
+  "frame2": {
+   "last_100_rate": 0.0,
+   "pass_level_criterion_observed": "two consecutive sub-2% passes (0.52%, 1.95%) in snowball round 2, before the floor; not exit-qualifying",
+   "per_pass": [
+    [
+     "OpenAlex",
+     "EEG foundation model weights license release",
+     94,
+     7,
+     0.0745
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning preprint peer review reporting practice",
+     99,
+     4,
+     0.0404
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning benchmark multiple datasets statistical co",
+     95,
+     3,
+     0.0316
+    ],
+    [
+     "OpenAlex",
+     "neural network training variability random seeds EEG classif",
+     97,
+     1,
+     0.0103
+    ],
+    [
+     "OpenAlex",
+     "EEG Foundation Challenge 2025 cross-task cross-subject",
+     96,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "BEETL benchmark transfer learning EEG competition",
+     51,
+     1,
+     0.0196
+    ],
+    [
+     "OpenAlex",
+     "NeuralBench neural decoding benchmark",
+     24,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "MNE-Python open-source MEG EEG analysis software",
+     96,
+     1,
+     0.0104
+    ],
+    [
+     "OpenAlex",
+     "failure to replicate EEG decoding deep learning results",
+     92,
+     6,
+     0.0652
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning reproducibility crisis critique",
+     77,
+     3,
+     0.039
+    ],
+    [
+     "OpenAlex",
+     "EEG model card datasheet documentation transparency",
+     16,
+     1,
+     0.0625
+    ],
+    [
+     "OpenAlex",
+     "EEG self-supervised pretraining ablation no pretraining base",
+     98,
+     1,
+     0.0102
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:reproducibility",
+     100,
+     18,
+     0.18
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"data leakage\"",
+     14,
+     2,
+     0.1429
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:benchmark AND all:\"foundation model\"",
+     85,
+     7,
+     0.0824
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"linear probing\"",
+     26,
+     0,
+     0.0
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"random initialization\" AND all:pretraining",
+     3,
+     0,
+     0.0
+    ],
+    [
+     "EuropePMC",
+     "EEG AND (\"code availability\" OR \"publicly available code\" OR",
+     98,
+     3,
+     0.0306
+    ],
+    [
+     "EuropePMC",
+     "EEG AND \"foundation model\" AND (licence OR license OR \"open ",
+     94,
+     1,
+     0.0106
+    ],
+    [
+     "EuropePMC",
+     "EEG AND \"deep learning\" AND (\"random seed\" OR \"random seeds\"",
+     99,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "backward refs of top-50 unused seeds (round 2)",
+     2713,
+     14,
+     0.0052
+    ],
+    [
+     "OpenAlex",
+     "forward citers (top-100 by citations per seed) of top-50 unu",
+     4451,
+     87,
+     0.0195
+    ]
+   ]
+  },
+  "frame3": {
+   "blocks": "217-247",
+   "consecutive_sub2pct_block_pairs": 2,
+   "last_100_rate": 0.12,
+   "per_pass": [
+    [
+     "OpenAlex",
+     "forward citations of Open EEG Bench (cites:W7155199211)",
+     2,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "EEG EMG Foundation Challenge 2026",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "Hugging Face EEG foundation model pretrained weights",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "EEG foundation model open-source pretrained checkpoints repr",
+     100,
+     4,
+     0.04
+    ],
+    [
+     "OpenAlex",
+     "EEG decoding permutation test chance level classification ac",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "sleep staging deep learning reproducibility benchmark open-s",
+     100,
+     6,
+     0.06
+    ],
+    [
+     "OpenAlex",
+     "seizure detection deep learning benchmark reproducible evalu",
+     100,
+     13,
+     0.13
+    ],
+    [
+     "OpenAlex",
+     "EEG emotion recognition subject-independent leave-one-subjec",
+     100,
+     5,
+     0.05
+    ],
+    [
+     "OpenAlex",
+     "MEG decoding deep learning benchmark reproducible",
+     100,
+     7,
+     0.07
+    ],
+    [
+     "OpenAlex",
+     "machine learning reproducibility checklist NeurIPS",
+     100,
+     49,
+     0.49
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning code availability systematic review report",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "EEG foundation model linear probing fine-tuning benchmark ba",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "brain decoding benchmark open dataset leaderboard",
+     100,
+     3,
+     0.03
+    ],
+    [
+     "OpenAlex",
+     "EEG classifier comparison statistical test critical differen",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning random seeds variance reported results",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "EEG transfer learning benchmark cross-dataset evaluation pro",
+     100,
+     6,
+     0.06
+    ],
+    [
+     "OpenAlex",
+     "brain-computer interface deep learning open-source code GitH",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "EEG pathology detection TUH abnormal deep learning benchmark",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "EEG foundation model negative results pretraining does not h",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "EEG data leakage window overlap segment-level split inflated",
+     100,
+     5,
+     0.05
+    ],
+    [
+     "OpenAlex",
+     "replicability neuroimaging machine learning prediction sampl",
+     100,
+     8,
+     0.08
+    ],
+    [
+     "OpenAlex",
+     "auditory attention decoding EEG evaluation pitfalls trial sp",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "EEG speech decoding reproducibility evaluation",
+     100,
+     4,
+     0.04
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"open-source\" AND all:library AND all:\"deep ",
+     4,
+     1,
+     0.25
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:benchmark AND all:\"deep learning\"",
+     90,
+     11,
+     0.1222
+    ],
+    [
+     "arXiv export API",
+     "all:\"brain-computer interface\" AND all:benchmark AND all:rep",
+     0,
+     0,
+     0.0
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"foundation models\" AND all:\"fine-tuning\" AN",
+     39,
+     0,
+     0.0
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"leave-one-subject-out\"",
+     90,
+     6,
+     0.0667
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"cross-subject\" AND all:benchmark",
+     56,
+     1,
+     0.0179
+    ],
+    [
+     "EuropePMC",
+     "EEG AND \"foundation model\" AND (\"linear probing\" OR \"fine-tu",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "EuropePMC",
+     "EEG AND \"deep learning\" AND (\"leave-one-subject-out\" OR \"sub",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "EuropePMC",
+     "(EEG OR MEG) AND benchmark AND \"statistical significance\" AN",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "EuropePMC",
+     "(\"sleep staging\" OR \"sleep scoring\") AND \"deep learning\" AND",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "PubMed",
+     "EEG[tiab] AND foundation model[tiab]",
+     24,
+     0,
+     0.0
+    ],
+    [
+     "PubMed",
+     "EEG[tiab] AND open source[tiab] AND deep learning[tiab]",
+     43,
+     2,
+     0.0465
+    ],
+    [
+     "PubMed",
+     "EEG[tiab] AND deep learning[tiab] AND leakage[tiab]",
+     33,
+     0,
+     0.0
+    ],
+    [
+     "SemanticScholar",
+     "EEG deep learning open-source code release reproducible",
+     100,
+     12,
+     0.12
+    ]
+   ]
+  },
+  "frame4": {
+   "pass_level_fire_observed_not_counted": {
+    "consecutive": true,
+    "counts_toward_exit": false,
+    "fired_at_pass_level": true,
+    "floor_met_at_that_time": false,
+    "papers_with_complete_findings_when_observed": 120,
+    "reason": "observed before the 150-paper floor was met (consistent with the frame-2 convention); ordering-dependent: the terminal passes were neural-data-specific while ROUTE-2 passes earlier in the same frame yielded 0.50 and 0.20; per-frame budget prevents a post-floor re-test in this frame"
+   },
+   "per_pass": [
+    [
+     "OpenAlex",
+     "EEG deep learning reporting quality TRIPOD prediction model",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "EEG large brain model pretrained open-source release licence",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "deep learning random seed sensitivity performance variance reporting",
+     100,
+     11,
+     0.11
+    ],
+    [
+     "OpenAlex",
+     "hyperparameter tuning budget fair comparison baselines deep learning",
+     100,
+     8,
+     0.08
+    ],
+    [
+     "OpenAlex",
+     "EEGNet ShallowConvNet baseline reimplementation comparison",
+     4,
+     1,
+     0.25
+    ],
+    [
+     "OpenAlex",
+     "simple baseline outperforms deep learning EEG classification",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "statistical comparison of classifiers over multiple data sets Bayesian",
+     100,
+     6,
+     0.06
+    ],
+    [
+     "OpenAlex",
+     "EEG deep learning library PyTorch open-source toolbox benchmark models",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "reproduction study EEG classification paper results could not be reproduced",
+     100,
+     3,
+     0.03
+    ],
+    [
+     "OpenAlex",
+     "EEG foundation models critique overestimated evaluation",
+     100,
+     2,
+     0.02
+    ],
+    [
+     "OpenAlex",
+     "preprint arXiv machine learning peer review reproducibility conference",
+     100,
+     8,
+     0.08
+    ],
+    [
+     "OpenAlex",
+     "leakage reproducibility crisis machine learning based science",
+     100,
+     50,
+     0.5
+    ],
+    [
+     "OpenAlex",
+     "machine learning reproducibility checklist NeurIPS [page 2]",
+     100,
+     20,
+     0.2
+    ],
+    [
+     "OpenAlex",
+     "seizure detection deep learning benchmark reproducible evaluation [page 2]",
+     100,
+     4,
+     0.04
+    ],
+    [
+     "OpenAlex",
+     "motor imagery deep learning cross-session evaluation reproducibility open dataset",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "EEG dataset standardization BIDS deep learning reproducible pipeline",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "OpenAlex",
+     "intracranial EEG neural decoding benchmark open-source",
+     100,
+     1,
+     0.01
+    ],
+    [
+     "OpenAlex",
+     "P300 ERP deep learning benchmark open datasets evaluation",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:benchmark AND all:\"deep learning\" [page 2]",
+     0,
+     0,
+     null
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"pretrained\" AND all:\"open-source\" AND all:weights",
+     1,
+     0,
+     0.0
+    ],
+    [
+     "arXiv export API",
+     "all:MEG AND all:decoding AND all:benchmark",
+     19,
+     0,
+     0.0
+    ],
+    [
+     "EuropePMC",
+     "(MEG OR magnetoencephalography) AND \"deep learning\" AND (reproducib* OR \"open source\" OR benchmark)",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "EuropePMC",
+     "EEG AND \"deep learning\" AND (\"baseline\" OR \"baselines\") AND (\"re-implementation\" OR reimplementation OR \"reproduced\")",
+     100,
+     0,
+     0.0
+    ],
+    [
+     "PubMed",
+     "brain-computer interface[tiab] AND open-source[tiab] AND deep learning[tiab]",
+     10,
+     0,
+     0.0
+    ],
+    [
+     "SemanticScholar",
+     "EEG foundation model benchmark reproducibility",
+     null,
+     null,
+     null
+    ],
+    [
+     "SemanticScholar",
+     "brain-computer interface deep learning evaluation protocol cross-subject",
+     null,
+     null,
+     null
+    ]
+   ],
+   "rolling_blocks": [
+    [
+     248,
+     100,
+     2,
+     0.02
+    ],
+    [
+     249,
+     100,
+     1,
+     0.01
+    ],
+    [
+     250,
+     100,
+     11,
+     0.11
+    ],
+    [
+     251,
+     100,
+     8,
+     0.08
+    ],
+    [
+     252,
+     100,
+     2,
+     0.02
+    ],
+    [
+     253,
+     100,
+     6,
+     0.06
+    ],
+    [
+     254,
+     100,
+     1,
+     0.01
+    ],
+    [
+     255,
+     100,
+     3,
+     0.03
+    ],
+    [
+     256,
+     100,
+     2,
+     0.02
+    ],
+    [
+     257,
+     100,
+     8,
+     0.08
+    ],
+    [
+     258,
+     100,
+     49,
+     0.49
+    ],
+    [
+     259,
+     100,
+     20,
+     0.2
+    ],
+    [
+     260,
+     100,
+     5,
+     0.05
+    ],
+    [
+     261,
+     100,
+     0,
+     0.0
+    ],
+    [
+     262,
+     100,
+     0,
+     0.0
+    ],
+    [
+     263,
+     100,
+     1,
+     0.01
+    ],
+    [
+     264,
+     100,
+     0,
+     0.0
+    ],
+    [
+     265,
+     100,
+     0,
+     0.0
+    ],
+    [
+     266,
+     100,
+     0,
+     0.0
+    ],
+    [
+     267,
+     34,
+     0,
+     0.0
+    ]
+   ]
+  },
+  "frame5": {
+   "per_pass": [
+    [
+     "OpenAlex",
+     "EEG classification nested cross-validation hyperparameter se",
+     100,
+     7,
+     0.07,
+     1
+    ],
+    [
+     "OpenAlex",
+     "deep learning nondeterminism GPU reproducibility of training",
+     100,
+     33,
+     0.33,
+     2
+    ],
+    [
+     "EuropePMC",
+     "(EEG OR electroencephalography) AND \"deep learning\" AND (Git",
+     100,
+     0,
+     0.0,
+     1
+    ],
+    [
+     "arXiv export API",
+     "all:EEG AND all:\"foundation model\" AND all:reproduc*",
+     15,
+     0,
+     0.0,
+     1
+    ],
+    [
+     "PubMed",
+     "EEG[tiab] AND machine learning[tiab] AND (reporting[tiab] OR",
+     100,
+     2,
+     0.02,
+     1
+    ],
+    [
+     "EuropePMC",
+     "(EEG OR electroencephalogra*) AND \"transfer learning\" AND (\"",
+     100,
+     0,
+     0.0,
+     1
+    ],
+    [
+     "arXiv export API",
+     "all:\"machine learning\" AND all:reproducibility AND all:check",
+     39,
+     12,
+     0.3077,
+     2
+    ],
+    [
+     "arXiv export API",
+     "all:\"brain-computer interface\" AND all:\"open-source\" AND all",
+     0,
+     0,
+     null,
+     1
+    ],
+    [
+     "EuropePMC",
+     "\"machine learning\" AND (reproducibility OR replicability) AN",
+     100,
+     4,
+     0.04,
+     2
+    ],
+    [
+     "PubMed",
+     "(magnetoencephalography[tiab] OR MEG[tiab]) AND (machine lea",
+     16,
+     1,
+     0.0625,
+     1
+    ],
+    [
+     "arXiv export API",
+     "all:\"random seeds\" AND all:\"deep learning\" AND all:variance",
+     5,
+     1,
+     0.2,
+     2
+    ],
+    [
+     "EuropePMC",
+     "(ECoG OR \"intracranial EEG\" OR sEEG) AND (\"deep learning\" OR",
+     100,
+     2,
+     0.02,
+     1
+    ],
+    [
+     "PubMed",
+     "machine learning[tiab] AND data leakage[tiab]",
+     100,
+     6,
+     0.06,
+     2
+    ],
+    [
+     "arXiv export API",
+     "all:\"sleep staging\" AND all:benchmark AND all:\"deep learning",
+     16,
+     0,
+     0.0,
+     1
+    ],
+    [
+     "EuropePMC",
+     "\"seizure detection\" AND \"deep learning\" AND (\"cross-patient\"",
+     78,
+     0,
+     0.0,
+     1
+    ]
+   ],
+   "rolling_blocks": [
+    0.07,
+    0.33,
+    0.0,
+    0.02,
+    0.0,
+    0.13,
+    0.06,
+    0.03,
+    0.04
+   ]
+  },
+  "last_100_rate": 0.0,
+  "per_pass": [
+   [
+    "OpenAlex",
+    "anchor forward corpus (1938, all provisional clusters)",
+    1875,
+    149,
+    0.0795
+   ],
+   [
+    "OpenAlex",
+    "anchor backward corpus (256)",
+    236,
+    14,
+    0.0593
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning reproducibility",
+    95,
+    18,
+    0.1895
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark open science reproducibility",
+    99,
+    42,
+    0.4242
+   ],
+   [
+    "OpenAlex",
+    "MOABB benchmark brain-computer interface",
+    97,
+    24,
+    0.2474
+   ],
+   [
+    "OpenAlex",
+    "EEG data leakage cross-validation deep learning",
+    93,
+    19,
+    0.2043
+   ],
+   [
+    "OpenAlex",
+    "EEG foundation model benchmark evaluation",
+    97,
+    25,
+    0.2577
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning hyperparameter random seed variance",
+    95,
+    4,
+    0.0421
+   ],
+   [
+    "OpenAlex",
+    "EEG machine learning reporting guidelines checklist",
+    99,
+    12,
+    0.1212
+   ],
+   [
+    "OpenAlex",
+    "braindecode deep learning EEG toolbox",
+    76,
+    11,
+    0.1447
+   ],
+   [
+    "OpenAlex",
+    "EEG pretrained model open weights code release",
+    94,
+    4,
+    0.0426
+   ],
+   [
+    "OpenAlex",
+    "brain-computer interface replication deep learning re-implem",
+    97,
+    2,
+    0.0206
+   ],
+   [
+    "OpenAlex",
+    "Open EEG Bench foundation models fine-tuning",
+    95,
+    2,
+    0.0211
+   ],
+   [
+    "OpenAlex",
+    "Benchopt benchmark reproducible optimization",
+    61,
+    0,
+    0.0
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning overestimated accuracy inflated results",
+    89,
+    11,
+    0.1236
+   ],
+   [
+    "OpenAlex",
+    "EEG classification subject-independent evaluation pitfalls",
+    96,
+    8,
+    0.0833
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning baseline comparison fair evaluation",
+    93,
+    7,
+    0.0753
+   ],
+   [
+    "OpenAlex",
+    "EEG decoding statistical significance multiple comparisons c",
+    97,
+    10,
+    0.1031
+   ],
+   [
+    "OpenAlex",
+    "neuroimaging deep learning reproducibility code availability",
+    98,
+    0,
+    0.0
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"deep learning\" AND (reproducibility OR replicabilit",
+    99,
+    4,
+    0.0404
+   ],
+   [
+    "EuropePMC",
+    "EEG AND (\"data leakage\" OR \"information leakage\") AND classi",
+    96,
+    4,
+    0.0417
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"deep learning\" AND (checklist OR \"reporting guideli",
+    99,
+    2,
+    0.0202
+   ],
+   [
+    "EuropePMC",
+    "EEG AND benchmark AND (\"open source\" OR \"open-source\") AND d",
+    100,
+    7,
+    0.07
+   ],
+   [
+    "EuropePMC",
+    "\"brain-computer interface\" AND reproducibility AND \"machine ",
+    99,
+    1,
+    0.0101
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"foundation model\" AND benchmark",
+    94,
+    1,
+    0.0106
+   ],
+   [
+    "PubMed",
+    "EEG[tiab] AND deep learning[tiab] AND (reproducib*[tiab] OR ",
+    56,
+    4,
+    0.0714
+   ],
+   [
+    "PubMed",
+    "EEG[tiab] AND (data leakage[tiab] OR cross-validation[tiab])",
+    100,
+    1,
+    0.01
+   ],
+   [
+    "PubMed",
+    "EEG[tiab] AND benchmark*[tiab] AND deep learning[tiab]",
+    100,
+    3,
+    0.03
+   ],
+   [
+    "PubMed",
+    "brain-computer interface[tiab] AND reproducib*[tiab]",
+    70,
+    2,
+    0.0286
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark reproducibility evaluation [venue=NeurIPS]",
+    83,
+    3,
+    0.0361
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark reproducibility evaluation [venue=ICLR]",
+    66,
+    1,
+    0.0152
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark reproducibility evaluation [venue=ICML]",
+    42,
+    0,
+    0.0
+   ],
+   [
+    "OpenAlex",
+    "EEG benchmark reproducibility evaluation [venue=AAAI]",
+    17,
+    1,
+    0.0588
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning reproducibility benchmark open-source eval",
+    19,
+    1,
+    0.0526
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning reproducibility benchmark open-source eval",
+    8,
+    0,
+    0.0
+   ],
+   [
+    "OpenAlex",
+    "EEG deep learning reproducibility benchmark open-source eval",
+    68,
+    2,
+    0.0294
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG reproducibility deep learning",
+    100,
+    8,
+    0.08
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG foundation model benchmark",
+    100,
+    2,
+    0.02
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG data leakage evaluation",
+    100,
+    7,
+    0.07
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG foundation models linear probing random initialization",
+    100,
+    3,
+    0.03
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "brain-computer interface benchmark open-source library",
+    100,
+    3,
+    0.03
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG pretraining evaluation subject split",
+    100,
+    3,
+    0.03
+   ],
+   [
+    "OpenAlex[arXiv]",
+    "EEG decoding hyperparameter seed variance benchmark",
+    100,
+    6,
+    0.06
+   ],
+   [
+    "OpenAlex",
+    "doi:10.5281/zenodo.19698863",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "OpenAlex",
+    "backward refs of top-50 seeds",
+    3220,
+    110,
+    0.0342
+   ],
+   [
+    "OpenAlex",
+    "forward citers (top-100 by citations per seed) of top-50 see",
+    4076,
+    204,
+    0.05
+   ],
+   [
+    "arXiv export API",
+    "all:EEG AND all:\"self-supervised\" AND all:benchmark",
+    37,
+    0,
+    0.0
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"foundation model\" AND (PUB_YEAR:[2024 TO 2026])",
+    100,
+    1,
+    0.01
+   ],
+   [
+    "arXiv export API",
+    "all:\"data leakage\" AND all:\"machine learning\" AND all:evaluation",
+    100,
+    27,
+    0.27
+   ],
+   [
+    "PubMed",
+    "EEG[tiab] AND (public dataset*[tiab] OR open dataset*[tiab]) AND deep learning[tiab]",
+    100,
+    1,
+    0.01
+   ],
+   [
+    "EuropePMC",
+    "\"machine learning\" AND (\"reporting guideline\" OR checklist) AND (\"CLAIM\" OR \"TRIPOD-AI\" OR \"CONSORT-AI\" OR \"DOME\")",
+    100,
+    10,
+    0.1
+   ],
+   [
+    "arXiv export API",
+    "all:\"brain foundation model\"",
+    36,
+    4,
+    0.1111
+   ],
+   [
+    "EuropePMC",
+    "\"emotion recognition\" AND EEG AND (\"subject-independent\" OR \"cross-subject\") AND (\"leakage\" OR \"evaluation protocol\" OR \"data partition\")",
+    100,
+    1,
+    0.01
+   ],
+   [
+    "PubMed",
+    "machine learning[tiab] AND reproducibility[tiab] AND (code[tiab] OR software[tiab]) AND (availability[tiab] OR sharing[tiab])",
+    81,
+    8,
+    0.0988
+   ],
+   [
+    "arXiv export API",
+    "all:ECoG AND all:\"deep learning\" AND all:decoding",
+    11,
+    0,
+    0.0
+   ],
+   [
+    "EuropePMC",
+    "\"brain-computer interface\" AND (\"public dataset\" OR \"open dataset\" OR \"publicly available dataset\") AND \"deep learning\" AND (benchmark OR comparison)",
+    100,
+    1,
+    0.01
+   ],
+   [
+    "arXiv export API",
+    "all:EEG AND all:transformer AND all:\"cross-subject\"",
+    48,
+    0,
+    0.0
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"deep learning\" AND (\"random initialization\" OR \"from scratch\" OR \"without pretraining\") AND pretrain*",
+    100,
+    0,
+    0.0
+   ],
+   [
+    "PubMed",
+    "electroencephalography[mh] AND deep learning[mh] AND reproducibility of results[mh]",
+    47,
+    2,
+    0.0426
+   ],
+   [
+    "arXiv export API",
+    "all:EEG AND all:\"open-source\"",
+    100,
+    3,
+    0.03
+   ],
+   [
+    "EuropePMC",
+    "(EEG OR electroencephalography) AND (\"Temple University Hospital\" OR TUAB OR TUEG) AND \"deep learning\"",
+    100,
+    0,
+    0.0
+   ],
+   [
+    "PubMed",
+    "EEG[tiab] AND transformer[tiab] AND (cross-subject[tiab] OR subject-independent[tiab])",
+    90,
+    0,
+    0.0
+   ],
+   [
+    "arXiv export API",
+    "all:\"motor imagery\" AND all:\"deep learning\" AND all:dataset",
+    60,
+    1,
+    0.0167
+   ],
+   [
+    "EuropePMC",
+    "EEG AND \"deep learning\" AND (\"hyperparameter\" OR \"hyper-parameter\") AND (\"not reported\" OR \"rarely reported\" OR \"reporting\")",
+    100,
+    0,
+    0.0
+   ],
+   [
+    "arXiv export API",
+    "all:\"statistical significance\" AND all:\"machine learning\" AND all:benchmark",
+    100,
+    8,
+    0.08
+   ],
+   [
+    "EuropePMC",
+    "\"machine learning\" AND (neuroimaging OR MRI) AND (\"data leakage\" OR \"information leakage\")",
+    100,
+    4,
+    0.04
+   ]
+  ]
+ },
+ "saturation_log_artifact_id": "2377a4e5-dade-4185-97cf-54c4d72f66a4",
+ "screening_criterion": "INCLUSION CRITERION (cluster: reproducibility, reporting standards and open release practice in deep learning for EEG/MEG/BCI).\nINCLUDE a record if EITHER route holds.\nROUTE 1 (neural-data ML): it is a machine-learning / deep-learning study, benchmark, toolbox/library, dataset-resource, challenge report, or methods paper on EEG, MEG, iEEG/ECoG, BCI or neural decoding, AND it substantively addresses at least one of: reproducibility or replication / independent re-runs; reporting standards or checklists; release of code, data, model weights or licences; hyperparameter, random-seed, variance or training-budget reporting; baseline availability or baseline strength; statistical reporting or multiple-comparison practice; benchmarking harnesses or standardised evaluation (MOABB, Open EEG Bench, Benchopt, NeuralBench, BEETL, EEG Foundation Challenge, etc.); evaluation/split protocol, cross-subject validation or data leakage; scrutiny of foundation-model / pretraining claims against baselines; preprint vs peer-reviewed reporting norms; open-source pipelines explicitly built for reproducible EEG ML.\nROUTE 2 (general meta-research): it is a methodological or meta-research paper whose main subject is reproducibility, replication, data leakage, reporting standards/checklists, benchmarking practice, seed/variance reporting, or code/model/weight release in machine learning, AI, or neuroimaging in general (no neural data required).\nEXCLUDE: neuroscience/clinical EEG studies with no ML; ML application papers that merely report accuracy with no reproducibility/evaluation-protocol/open-release angle; ML papers on other data that are not about reproducibility/reporting practice; physiology, hardware, or signal-processing papers without ML evaluation content.",
+ "screening_rule_prefilter": "keep if (neural-data term AND ML term) OR (reproducibility/benchmark/reporting term AND machine-learning/deep-learning/neural-network/neuroimaging/AI term) in title + 450-char abstract; LLM screen (utility model, batch 25) on kept records",
+ "section_id": [
+  "section_11",
+  "section_12"
+ ],
+ "seen_dois_artifact_id": "c1849a09-b36e-460e-8dc3-1c6608925520",
+ "snowball_seeds_used": [
+  "https://openalex.org/W2151669316",
+  "https://openalex.org/W1525254066",
+  "https://openalex.org/W2805075551",
+  "https://openalex.org/W2599251041",
+  "https://openalex.org/W2153912116",
+  "https://openalex.org/W2956069845",
+  "https://openalex.org/W1983256092",
+  "https://openalex.org/W2804957865",
+  "https://openalex.org/W2950097344",
+  "https://openalex.org/W3088890600",
+  "https://openalex.org/W3087194435",
+  "https://openalex.org/W4321487178",
+  "https://openalex.org/W3157504026",
+  "https://openalex.org/W4396619951",
+  "https://openalex.org/W2809461164",
+  "https://openalex.org/W4286001525",
+  "https://openalex.org/W2986457194",
+  "https://openalex.org/W3099348293",
+  "https://openalex.org/W4386996783",
+  "https://openalex.org/W4283757499",
+  "https://openalex.org/W4294811288",
+  "https://openalex.org/W2536023058",
+  "https://openalex.org/W3198776139",
+  "https://openalex.org/W3141370374",
+  "https://openalex.org/W4290839372",
+  "https://openalex.org/W3012999699",
+  "https://openalex.org/W4282928097",
+  "https://openalex.org/W2099579406",
+  "https://openalex.org/W4281919143",
+  "https://openalex.org/W3049410214",
+  "https://openalex.org/W4288045497",
+  "https://openalex.org/W4402597889",
+  "https://openalex.org/W4386602382",
+  "https://openalex.org/W4311861950",
+  "https://openalex.org/W4200247865",
+  "https://openalex.org/W3027507201",
+  "https://openalex.org/W4285011618",
+  "https://openalex.org/W4390638923",
+  "https://openalex.org/W4394592354",
+  "https://openalex.org/W3160566128",
+  "https://openalex.org/W3009082884",
+  "https://openalex.org/W3107699554",
+  "https://openalex.org/W4402535853",
+  "https://openalex.org/W3180141325",
+  "https://openalex.org/W4411882852",
+  "https://openalex.org/W4220935930",
+  "https://openalex.org/W4412164873",
+  "https://openalex.org/W3157268454",
+  "https://openalex.org/W4391160633",
+  "https://openalex.org/W4382982296",
+  "https://openalex.org/W2162800060",
+  "https://openalex.org/W2015866962",
+  "https://openalex.org/W2152673832",
+  "https://openalex.org/W2571093196",
+  "https://openalex.org/W4241598993",
+  "https://openalex.org/W2985923507",
+  "https://openalex.org/W3022315685",
+  "https://openalex.org/W2421101021",
+  "https://openalex.org/W1936982107",
+  "https://openalex.org/W2990091959",
+  "https://openalex.org/W2951081425",
+  "https://openalex.org/W2345279893",
+  "https://openalex.org/W1514687927",
+  "https://openalex.org/W2119656999",
+  "https://openalex.org/W2141156380",
+  "https://openalex.org/W2912885887",
+  "https://openalex.org/W2911019338",
+  "https://openalex.org/W2963881755",
+  "https://openalex.org/W2020346648",
+  "https://openalex.org/W2011004955",
+  "https://openalex.org/W2536427815",
+  "https://openalex.org/W2899414240",
+  "https://openalex.org/W2122149860",
+  "https://openalex.org/W2796350793",
+  "https://openalex.org/W2734653885",
+  "https://openalex.org/W3211972444",
+  "https://openalex.org/W2552578398",
+  "https://openalex.org/W2080883821",
+  "https://openalex.org/W3093672414",
+  "https://openalex.org/W4283768861",
+  "https://openalex.org/W3044651858",
+  "https://openalex.org/W3015780758",
+  "https://openalex.org/W2897538384",
+  "https://openalex.org/W2038578382",
+  "https://openalex.org/W2894824109",
+  "https://openalex.org/W2895843840",
+  "https://openalex.org/W3150412685",
+  "https://openalex.org/W2981981451",
+  "https://openalex.org/W3030404085",
+  "https://openalex.org/W2300867265",
+  "https://openalex.org/W2996586346",
+  "https://openalex.org/W2954654581",
+  "https://openalex.org/W3017642177",
+  "https://openalex.org/W4223454465",
+  "https://openalex.org/W2743235517",
+  "https://openalex.org/W2911639238",
+  "https://openalex.org/W2950506791",
+  "https://openalex.org/W3157397381",
+  "https://openalex.org/W2536938474",
+  "https://openalex.org/W2602768412"
+ ]
+}
